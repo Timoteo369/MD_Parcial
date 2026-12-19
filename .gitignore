@@ -1,0 +1,40 @@
+# Datos locales
+/datos/raw/*
+/datos/manual/*
+/datos/particiones/*
+
+# Conservar directorios
+!/datos/raw/.gitkeep
+!/datos/manual/.gitkeep
+!/datos/particiones/.gitkeep
+
+# Haskell
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+/Fissal
+/Fissal.exe
+.stack-work/
+dist-newstyle/
+
+# Credenciales
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+
+# Temporales
+*.swp
+*.swo
+*.tmp
+*~
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
