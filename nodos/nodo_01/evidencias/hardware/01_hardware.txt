@@ -1,0 +1,222 @@
+ETAPA 2 — Sistema operativo y hardware del nodo_01
+Responsable: Timoteo Quispe Merma
+Fecha: 2026-12-19T14:33:25.816640-05:00
+Comandos de lectura; sin instalaciones ni cambios administrativos.
+Memoria y espacio disponible son instantáneas, no recursos reservados.
+No se consultan números de serie, UUID, credenciales ni información de pacientes.
+
+$ date --iso-8601=seconds
+2026-12-19T14:33:25-05:00
+[código de salida: 0]
+
+$ pwd
+/home/timoteo/Desktop/MD_Parcial
+[código de salida: 0]
+
+$ git branch --show-current
+nodo-01
+[código de salida: 0]
+
+$ git status --short --branch
+## nodo-01...origin/nodo-01
+ M BITACORA.md
+ M nodos/nodo_01/avance.md
+ M nodos/nodo_01/configuracion.md
+?? nodos/nodo_01/evidencias/hardware/01_hardware.txt
+?? nodos/nodo_01/evidencias/software/01_inspeccion_entorno.txt
+[código de salida: 0]
+
+$ git rev-parse HEAD
+e998bdebc8b859d1d89da3865c4c728ddc3b435a
+[código de salida: 0]
+
+$ cat /etc/os-release
+NAME="Arch Linux"
+PRETTY_NAME="Arch Linux"
+ID=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="https://archlinux.org/"
+DOCUMENTATION_URL="https://wiki.archlinux.org/"
+SUPPORT_URL="https://bbs.archlinux.org/"
+BUG_REPORT_URL="https://gitlab.archlinux.org/groups/archlinux/-/issues"
+PRIVACY_POLICY_URL="https://terms.archlinux.org/docs/privacy-policy/"
+LOGO=archlinux-logo
+[código de salida: 0]
+
+$ uname -srmo
+Linux 7.3.7-arch1-1 x86_64 GNU/Linux
+[código de salida: 0]
+
+$ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  8
+On-line CPU(s) list:                     0-7
+Vendor ID:                               GenuineIntel
+Model name:                              11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+CPU family:                              6
+Model:                                   140
+Thread(s) per core:                      2
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                1
+Microcode version:                       0xbe
+CPU(s) scaling MHz:                      32%
+CPU max MHz:                             4200.0000
+CPU min MHz:                             400.0000
+BogoMIPS:                                4838.40
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l2 cdp_l2 ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid movdiri movdir64b fsrm avx512_vp2intersect md_clear ibt flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               192 KiB (4 instances)
+L1i cache:                               128 KiB (4 instances)
+L2 cache:                                5 MiB (4 instances)
+L3 cache:                                8 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-7
+Vulnerability Gather data sampling:      Mitigation; Microcode
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+[código de salida: 0]
+
+$ lscpu -p=CPU,CORE,SOCKET,ONLINE
+# The following is the parsable format, which can be fed to other
+# programs. Each different item in every column has an unique ID
+# starting usually from zero.
+# CPU,Core,Socket,Online
+0,0,0,Y
+1,1,0,Y
+2,2,0,Y
+3,3,0,Y
+4,0,0,Y
+5,1,0,Y
+6,2,0,Y
+7,3,0,Y
+[código de salida: 0]
+
+$ nproc
+8
+[código de salida: 0]
+
+$ nproc --all
+8
+[código de salida: 0]
+
+$ free --bytes --wide
+               total        used        free      shared     buffers       cache   available
+Mem:      7985033216  6122749952   819027968   547622912    39215104  1567715328  1862283264
+Swap:     3992449024  2241859584  1750589440
+[código de salida: 0]
+
+$ free --human --wide
+               total        used        free      shared     buffers       cache   available
+Mem:           7.4Gi       5.7Gi       780Mi       522Mi        37Mi       1.5Gi       1.7Gi
+Swap:          3.7Gi       2.1Gi       1.6Gi
+[código de salida: 0]
+
+$ lsblk --bytes --nodeps --output NAME,TYPE,SIZE,ROTA,MODEL
+NAME    TYPE         SIZE ROTA MODEL
+zram0   disk   3992453120    0 
+nvme0n1 disk 512110190592    0 WDC PC SN530 SDBPNPZ-512G-1006
+[código de salida: 0]
+
+$ df --block-size=1 --print-type -- . / /home/timoteo
+Filesystem     Type    1B-blocks        Used    Available Use% Mounted on
+/dev/nvme0n1p2 ext4 500807262208 88944001024 386348421120  19% /home/timoteo/Desktop/MD_Parcial
+/dev/nvme0n1p2 ext4 500807262208 88944001024 386348421120  19% /
+/dev/nvme0n1p2 ext4 500807262208 88944001024 386348421120  19% /
+[código de salida: 0]
+
+$ df --human-readable --print-type -- . / /home/timoteo
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2 ext4  467G   83G  360G  19% /home/timoteo/Desktop/MD_Parcial
+/dev/nvme0n1p2 ext4  467G   83G  360G  19% /
+/dev/nvme0n1p2 ext4  467G   83G  360G  19% /
+[código de salida: 0]
+
+$ systemd-detect-virt
+container-other
+[código de salida: 0]
+
+$ git diff --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git diff --cached --exit-code -- Fissal.hs
+[código de salida: 0]
+
+COMPROBACIÓN INDEPENDIENTE DE TOPOLOGÍA Y RECURSOS VISIBLES
+$ python -c 'from pathlib import Path
+import os
+rows=[]
+for p in sorted(Path("/sys/devices/system/cpu").glob("cpu[0-9]*")):
+    if not p.name[3:].isdigit(): continue
+    online=p/"online"
+    if online.exists() and online.read_text().strip()!="1": continue
+    t=p/"topology"
+    rows.append((int(p.name[3:]), int((t/"physical_package_id").read_text()), int((t/"core_id").read_text())))
+print("CPU lógicas online desde sysfs:",len(rows))
+print("Núcleos físicos visibles (socket, core):",len({(s,c) for _,s,c in rows}))
+print("Sockets visibles:",len({s for _,s,_ in rows}))
+print("Afinidad del proceso:",sorted(os.sched_getaffinity(0)))
+for line in Path("/proc/meminfo").read_text().splitlines():
+    if line.split(":")[0] in {"MemTotal","MemAvailable","SwapTotal","SwapFree"}: print(line)
+for name in ["memory.max","cpu.max","cpuset.cpus.effective"]:
+    path=Path("/sys/fs/cgroup")/name
+    print(str(path)+":",path.read_text().strip() if path.exists() else "no disponible en esta ruta")
+'
+CPU lógicas online desde sysfs: 8
+Núcleos físicos visibles (socket, core): 4
+Sockets visibles: 1
+Afinidad del proceso: [0, 1, 2, 3, 4, 5, 6, 7]
+MemTotal:        7797884 kB
+MemAvailable:    1814964 kB
+SwapTotal:       3898876 kB
+SwapFree:        1710228 kB
+/sys/fs/cgroup/memory.max: no disponible en esta ruta
+/sys/fs/cgroup/cpu.max: no disponible en esta ruta
+/sys/fs/cgroup/cpuset.cpus.effective: 0-7
+[código de salida: 0]
+
+VERIFICACIÓN FINAL DE LA ETAPA 2
+
+$ git diff --check
+[código de salida: 0]
+
+$ git diff --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git diff --cached --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git status --short
+ M BITACORA.md
+ M nodos/nodo_01/avance.md
+ M nodos/nodo_01/configuracion.md
+?? nodos/nodo_01/evidencias/hardware/01_hardware.txt
+?? nodos/nodo_01/evidencias/software/01_inspeccion_entorno.txt
+[código de salida: 0]
+
+$ git diff --stat
+ BITACORA.md                    | 99 +++++++++++++++++++++++++++++++++++++++++-
+ nodos/nodo_01/avance.md        | 89 +++++++++++++++++++++++++++++++++++++
+ nodos/nodo_01/configuracion.md | 70 +++++++++++++++++++++++++++++
+ 3 files changed, 257 insertions(+), 1 deletion(-)
+[código de salida: 0]

@@ -1,0 +1,26 @@
+2026-12-19T15:07:26-05:00
+OK: parallel y deepseq; capacidades RTS: 1
+         108,528 bytes allocated in the heap
+          14,840 bytes copied during GC
+          55,864 bytes maximum residency (1 sample(s))
+          26,056 bytes maximum slop
+               6 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0001s    0.0001s
+
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+
+  SPARKS: 4 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 4 fizzled)
+
+  INIT    time    0.000s  (  0.000s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.000s  (  0.000s elapsed)
+  Total   time    0.001s  (  0.001s elapsed)
+
+  Alloc rate    771,957,777 bytes per MUT second
+
+  Productivity  17.5% of total user, 19.9% of total elapsed
+

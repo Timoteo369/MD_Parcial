@@ -1,0 +1,39 @@
+ETAPA 4 — Verificación directa de Tailscale en Arch Linux anfitrión
+Responsable del nodo: Timoteo Quispe Merma
+Consulta ejecutada por el asistente fuera del entorno aislado; solo lectura.
+Fecha real de consulta: 2026-12-19T15:28:17.550153-05:00
+Commit del proyecto: e998bdebc8b859d1d89da3865c4c728ddc3b435a
+Transcripción de la salida de esa consulta, no de una nueva ejecución.
+
+$ systemd-detect-virt
+none
+Código de salida: 1
+(En este comando, none/código 1 significa que no se detectó virtualización.)
+
+$ systemctl show tailscaled.service --property=LoadState,ActiveState,SubState,UnitFileState,Result,NRestarts,ExecMainStatus
+LoadState=loaded
+ActiveState=active
+SubState=running
+UnitFileState=enabled
+Result=success
+NRestarts=0
+ExecMainStatus=0
+Código de salida: 0
+
+$ tailscale status --json (proyección limitada a BackendState y Self.Online)
+Código de salida: 0
+BackendState: Running
+Self.Online: True
+
+La consulta JSON se procesó en memoria con Python json.loads. Solo se imprimieron
+BackendState y Self.Online. No se guardaron el JSON completo, cuentas, direcciones,
+nombres de equipos remotos ni pares.
+Código de la proyección usada después de subprocess.run(['tailscale','status','--json']):
+    data = json.loads(r.stdout)
+    print('BackendState:', data.get('BackendState'))
+    print('Self.Online:', (data.get('Self') or {}).get('Online'))
+
+Conclusión: servicio activo y estado local online en el anfitrión en ese momento.
+El asistente no instaló paquetes, no reinició ni habilitó servicios y no cambió
+la configuración. La causa y el procedimiento de recuperación previos no se
+han determinado. No se probaron comunicaciones con otros nodos ni SSH/SCP.

@@ -1,0 +1,9 @@
+2026-12-19T15:01:19-05:00
+Directorio temporal: /tmp/md_parcial_capturas_ghc_QklGBS
+Loaded package environment from /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs, /tmp/md_parcial_capturas_ghc_QklGBS/dependencias/Main.o )
+[2 of 2] Linking /tmp/md_parcial_capturas_ghc_QklGBS/prueba_dependencias
+Loaded package environment from /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_parallel.hs, /tmp/md_parcial_capturas_ghc_QklGBS/parallel/Main.o )
+[2 of 2] Linking /tmp/md_parcial_capturas_ghc_QklGBS/prueba_parallel
+Compilación de ambas pruebas: OK

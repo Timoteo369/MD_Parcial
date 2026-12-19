@@ -1,0 +1,9 @@
+2026-12-19T15:30:48-05:00
+ConditionResult=yes
+AssertResult=yes
+StatusErrno=0
+Result=success
+NRestarts=0
+ExecMainCode=0
+ExecMainStatus=0
+crw-rw-rw- 1 root root 10, 200 dic 19 15:22 /dev/net/tun

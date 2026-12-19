@@ -1,0 +1,16 @@
+2026-12-19T14:46:35-05:00
+/home/timoteo/Desktop/MD_Parcial
+nodo-01
+## nodo-01...origin/nodo-01
+ M AGENTS.md
+ M BITACORA.md
+ M nodos/nodo_01/avance.md
+ M nodos/nodo_01/configuracion.md
+?? nodos/nodo_01/evidencias/hardware/01_hardware.txt
+?? nodos/nodo_01/evidencias/software/01_inspeccion_entorno.txt
+?? nodos/nodo_01/evidencias/software/02_ghc_paquetes.txt
+?? nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+?? nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+?? nodos/nodo_01/evidencias/software/04_pruebas_ghc.txt
+?? nodos/nodo_01/evidencias/software/05_captura_entorno_git.txt
+e998bdebc8b859d1d89da3865c4c728ddc3b435a

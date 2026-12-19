@@ -1,0 +1,29 @@
+RESULTADO DE CONFIGURACIÓN LOCAL — NODO 01
+Consulta directa del anfitrión: 2026-12-19T15:42:16.461887-05:00
+Registro real para el informe; no se realizaron cambios de configuración.
+
+$ pacman -Q tailscale openssh
+tailscale 1.106.6-1
+openssh 10.6p2-1
+Código de salida: 0
+
+$ systemctl show tailscaled.service sshd.service --property=Id,ActiveState,SubState,UnitFileState
+Id=tailscaled.service
+ActiveState=active
+SubState=running
+UnitFileState=enabled
+
+Id=sshd.service
+ActiveState=active
+SubState=running
+UnitFileState=enabled
+Código de salida: 0
+
+$ tailscale status --json | proyección BackendState, Self.Online
+Código de salida: 0
+BackendState=Running
+Self.Online=True
+
+SCP: ejecutable presente en el paquete OpenSSH; transferencia y SHA-256 pendientes de evidencia.
+Conectividad entre computadoras: pendiente.
+Antes de incorporar otros nodos: revisar restricciones SSH mediante Tailscale.

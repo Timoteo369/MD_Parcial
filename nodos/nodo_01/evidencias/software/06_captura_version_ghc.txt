@@ -1,0 +1,7 @@
+2026-12-19T14:57:42-05:00
+/home/timoteo/.ghcup/bin/ghc
+The Glorious Glasgow Haskell Compilation System, version 9.10.3
+GHC package manager version 9.10.3
+runghc 9.10.3
+cabal-install version 3.16.1.0 
+compiled using version 3.16.1.0 of the Cabal library (in-tree)

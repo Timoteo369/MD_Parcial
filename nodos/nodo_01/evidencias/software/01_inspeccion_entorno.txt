@@ -1,0 +1,133 @@
+ETAPA 1 — Inspección inicial del nodo_01
+Responsable: Timoteo Quispe Merma
+Fecha: 2026-12-19T14:30:27.570390-05:00
+Alcance: lectura de fuentes y estado del proyecto; sin pruebas de hardware, GHC, Tailscale ni SSH.
+Estado Git capturado antes de escribir esta evidencia.
+
+$ pwd
+/home/timoteo/Desktop/MD_Parcial
+[código de salida: 0]
+
+$ date --iso-8601=seconds
+2026-12-19T14:30:27-05:00
+[código de salida: 0]
+
+$ git rev-parse --show-toplevel
+/home/timoteo/Desktop/MD_Parcial
+[código de salida: 0]
+
+$ git branch --show-current
+nodo-01
+[código de salida: 0]
+
+$ git status --short --branch
+## nodo-01...origin/nodo-01
+[código de salida: 0]
+
+$ git rev-parse HEAD
+e998bdebc8b859d1d89da3865c4c728ddc3b435a
+[código de salida: 0]
+
+$ git rev-parse --abbrev-ref --symbolic-full-name '@{upstream}'
+origin/nodo-01
+[código de salida: 0]
+
+$ git rev-list --left-right --count 'HEAD...@{upstream}'
+0	0
+[código de salida: 0]
+
+$ git log -1 '--format=%h %s'
+e998bde chore: initialize distributed FISSAL project for five nodes
+[código de salida: 0]
+
+$ git diff --exit-code -- Fissal.hs
+
+[código de salida: 0]
+
+$ git diff --cached --exit-code -- Fissal.hs
+
+[código de salida: 0]
+
+$ git ls-files -- docs AGENTS.md BITACORA.md README.md
+AGENTS.md
+BITACORA.md
+README.md
+docs/FORMAT_4.XLS
+docs/Formato_Metadatos_(ONCO).pdf
+docs/Terce Examen Parcial.pdf
+[código de salida: 0]
+
+$ git status --porcelain --untracked-files=all
+
+[código de salida: 0]
+
+$ wc -c nodos/nodo_01/avance.md nodos/nodo_01/configuracion.md nodos/nodo_02/avance.md nodos/nodo_02/configuracion.md nodos/nodo_03/avance.md nodos/nodo_03/configuracion.md nodos/nodo_04/avance.md nodos/nodo_04/configuracion.md nodos/nodo_05/avance.md nodos/nodo_05/configuracion.md
+0 nodos/nodo_01/avance.md
+0 nodos/nodo_01/configuracion.md
+0 nodos/nodo_02/avance.md
+0 nodos/nodo_02/configuracion.md
+0 nodos/nodo_03/avance.md
+0 nodos/nodo_03/configuracion.md
+0 nodos/nodo_04/avance.md
+0 nodos/nodo_04/configuracion.md
+0 nodos/nodo_05/avance.md
+0 nodos/nodo_05/configuracion.md
+0 total
+[código de salida: 0]
+
+$ sha256sum Fissal.hs 'docs/Terce Examen Parcial.pdf' 'docs/Formato_Metadatos_(ONCO).pdf' docs/FORMAT_4.XLS
+7a17f583c7ae1a395f384b3eda8d229abb0e0b00ef37518964d49f3db8285933  Fissal.hs
+7f6928486bf78b09af36943838fa0eb2a84d6b4366ee328dd036faadd2e0ab2b  docs/Terce Examen Parcial.pdf
+549787564dae46bbfcbccd00664afac12f66a69af9041605fe7d228d1b8109ea  docs/Formato_Metadatos_(ONCO).pdf
+faf8690607eb3ca5dc8722a9f5d17fa1d0b3fcb819fc93ad7eeca940782d6106  docs/FORMAT_4.XLS
+[código de salida: 0]
+
+$ GIT_TERMINAL_PROMPT=0 git -c credential.helper= ls-remote --heads origin
+fatal: unable to access 'https://github.com/Timoteo369/MD_Parcial.git/': Could not resolve host: github.com
+[código de salida: 128]
+
+LECTURAS REALIZADAS EN ESTA SESIÓN
+- cat AGENTS.md BITACORA.md README.md Fissal.hs: leídos completos.
+- cat nodos/nodo_01/{configuracion,avance}.md y equivalentes nodo_02 a nodo_05: archivos vacíos.
+- rg --files -g AGENTS.md -g protocolo_experimentos.md: solo AGENTS.md; protocolo no disponible.
+- file docs/*: dos PDF; FORMAT_4.XLS es un libro OOXML (Excel 2007+).
+- PDF: extracción de todas las páginas con pypdf.PdfReader (extract_text, modo layout), usando Python incluido en el runtime de Codex.
+  Intérprete: /home/timoteo/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python
+  Archivos: docs/Terce Examen Parcial.pdf (4 páginas), docs/Formato_Metadatos_(ONCO).pdf (1 página).
+- pdftoppm -scale-to 1300 -png 'docs/Terce Examen Parcial.pdf' /tmp/md_parcial_lectura_inicial/examen
+- pdftoppm -scale-to 1300 -png 'docs/Formato_Metadatos_(ONCO).pdf' /tmp/md_parcial_lectura_inicial/metadatos
+- Las cinco imágenes fueron inspeccionadas; solo son auxiliares temporales.
+- FORMAT_4.XLS: lectura completa de celdas no vacías mediante zipfile + xml.etree.ElementTree de Python, sin modificar el libro.
+- No se instalaron herramientas: se usaron lectores ya incluidos con Codex.
+
+LÍMITES E INCIDENCIAS
+- La comparación Git 0/0 corresponde a referencias locales; no prueba sincronización actual con GitHub.
+- No se verificó conectividad entre nodos.
+- Sistema operativo: Arch Linux declarado por el usuario; comprobación técnica pendiente de etapa 2.
+- No se modificó Fissal.hs ni se abrieron/procesaron datasets.
+- No se hicieron commits, push, fetch, instalaciones ni cambios administrativos.
+
+VERIFICACIÓN DESPUÉS DE DOCUMENTAR LA ETAPA
+
+$ git diff --check
+[código de salida: 0]
+
+$ git diff --stat
+ BITACORA.md                    | 50 +++++++++++++++++++++++++++++++++++++++++-
+ nodos/nodo_01/avance.md        | 45 +++++++++++++++++++++++++++++++++++++
+ nodos/nodo_01/configuracion.md | 40 +++++++++++++++++++++++++++++++++
+ 3 files changed, 134 insertions(+), 1 deletion(-)
+[código de salida: 0]
+
+$ git status --short
+ M BITACORA.md
+ M nodos/nodo_01/avance.md
+ M nodos/nodo_01/configuracion.md
+?? nodos/nodo_01/evidencias/software/01_inspeccion_entorno.txt
+[código de salida: 0]
+
+$ git diff --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git diff --cached --exit-code -- Fissal.hs
+[código de salida: 0]

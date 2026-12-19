@@ -1,0 +1,22 @@
+POLÍTICA DE RED TAILSCALE — REGISTRO DECLARADO POR EL COORDINADOR
+Fecha del registro: 19/12/2026, 15:55 (UTC-05:00).
+Nodo: nodo_01. Responsable: Timoteo Quispe Merma.
+Fuente: información comunicada por Timoteo tras consultar Access controls
+en la consola de administración de Tailscale. No es una exportación completa
+ni una lectura directa de la consola por el asistente.
+
+Fragmento del grant comunicado:
+{ "src": ["*"], "dst": ["*"], "ip": ["*"] }
+
+Interpretación: permiso general de red que incluye TCP/22; no existe en ese
+grant una restricción específica a los cinco nodos ni al puerto SSH.
+Este permiso no sustituye la autenticación del servidor OpenSSH, las reglas
+del firewall ni una prueba real de conectividad entre computadoras.
+
+Decisión de Timoteo: mantener la política y el firewall sin cambios.
+Restricción específica pendiente hasta incorporar los cinco nodos y contar
+con autorización para modificarla. Conectividad entre computadoras pendiente.
+
+Registro de configuración local cerrado con el alcance verificado en los
+TXT 17 y 18 y la captura final 11. La autenticación en el sshd principal
+del puerto 22 permanece pendiente; la prueba SCP fue local y aislada.

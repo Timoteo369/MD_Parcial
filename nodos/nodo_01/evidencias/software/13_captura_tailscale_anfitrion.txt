@@ -1,0 +1,12 @@
+2026-12-19T15:16:03-05:00
+none
+tailscale 1.106.6-1
+/usr/bin/tailscale
+1.106.6
+  tailscale commit: 30c547a207dbbdf5bf197462c568a952e7c75c9a-dirty
+  long version: 1.106.6
+  go version: go1.27.5-X:nodwarf5
+LoadState=loaded
+ActiveState=failed
+SubState=failed
+UnitFileState=enabled

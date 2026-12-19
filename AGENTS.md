@@ -269,7 +269,37 @@ El coordinador definirá el protocolo común de medición antes de ejecutar los 
 
 Cada integrante guardará sus propias evidencias dentro de nodos/nodo_XX/evidencias/.
 
-Utilizar nombres descriptivos y ordenados. Ejemplos:
+### Protocolo de captura de evidencias
+
+Este protocolo es obligatorio para los cinco nodos. Para cada actividad relevante del examen, el asistente deberá:
+
+1. Indicar qué actividad se está realizando.
+2. Proporcionar el comando exacto que debe ejecutar el integrante, adaptado a su sistema operativo y desde una ruta de trabajo indicada.
+3. Explicar brevemente qué resultados se deben observar, sin anticipar resultados no verificados.
+4. Indicar cuándo tomar la captura de pantalla, después de que el comando termine correctamente y sus resultados sean visibles y legibles.
+5. Especificar la ruta y el nombre exacto con el que debe guardarse la captura en formato PNG.
+6. Guardar también la salida textual original cuando contenga resultados, versiones, estadísticas o mediciones, incluyendo salida de error cuando forme parte de las estadísticas o del diagnóstico necesario.
+7. Esperar a que el integrante confirme que guardó la captura antes de dar por cerrada su captura de evidencia o continuar con la siguiente actividad.
+8. Verificar la existencia del archivo cuando tenga acceso a la carpeta. Si no tiene acceso, registrar la confirmación del integrante y dejar explícitamente pendiente la verificación del archivo.
+9. Registrar la evidencia en avance.md, indicando la actividad que respalda, la ruta, el título sugerido de la figura y una breve interpretación del resultado. Distinguir capturas pendientes, confirmadas por el integrante y verificadas en la carpeta; no marcar una captura como realizada si aún no existe.
+
+Las capturas deben mostrar resultados reales, legibles y correctamente ejecutados. No incluir errores transitorios innecesarios en las evidencias finales ni exponer contraseñas, claves, tokens, información de pacientes u otros datos sensibles. Conservar los registros originales de diagnóstico necesarios para la trazabilidad; seleccionar para las figuras las ejecuciones correctas, sin alterar ni fabricar resultados.
+
+Las capturas complementan los archivos TXT; no los sustituyen. Las estadísticas de +RTS -s, las mediciones y las salidas de experimentos deben conservarse en texto, completas y con sus comandos. Al capturar una salida textual ya guardada, identificarla como registro de una ejecución anterior; no presentarla como una nueva ejecución. Si se repite un comando, registrar la nueva fecha y salida sin sobrescribir la evidencia anterior.
+
+### Organización y nombres
+
+Utilizar nombres descriptivos, numerados y consistentes entre los cinco nodos. Para la misma actividad, mantener la misma subcarpeta y nombre base, cambiando únicamente nodo_XX en la ruta. El coordinador mantendrá la correspondencia común entre actividad y nombre; los comandos y los resultados se adaptarán a cada computadora.
+
+Guardar las capturas de hardware y software en sus respectivas subcarpetas y las del examen en la subcarpeta de la pregunta o escenario correspondiente. Ejemplos de rutas:
+
+- nodos/nodo_XX/evidencias/hardware/01_sistema_operativo.png
+- nodos/nodo_XX/evidencias/hardware/02_procesador_nucleos.png
+- nodos/nodo_XX/evidencias/software/01_entorno_git.png
+- nodos/nodo_XX/evidencias/software/02_version_ghc.png
+- nodos/nodo_XX/evidencias/software/03_dependencias.png
+
+Asociar cada PNG con su TXT original en avance.md. Cuando una actividad requiera varias imágenes, añadir sufijos correlativos _01, _02, etc. sin sobrescribir archivos existentes. Conservar los nombres de los TXT históricos y enlazarlos con las nuevas capturas; no renombrarlos solo para aplicar esta convención. Ejemplos de archivos textuales:
 
 - 01_hardware.txt
 - 02_version_ghc.txt
@@ -278,13 +308,9 @@ Utilizar nombres descriptivos y ordenados. Ejemplos:
 - 05_analisis_csv.txt
 - 06_conteo_escenario_A.txt
 
-Priorizar archivos de texto con los comandos y sus resultados completos frente a capturas de pantalla.
-
-Las capturas de pantalla servirán como respaldo cuando sean necesarias.
-
 Los resultados consolidados de cada pregunta se guardarán en resultados/pregunta_XX/.
 
-No presentar resultados simulados como si procedieran de computadoras reales.
+Todas las evidencias servirán posteriormente para elaborar el informe académico. No presentar resultados simulados como si procedieran de computadoras reales ni generar capturas ficticias para completar registros pendientes.
 
 ## 11. Colaboración mediante GitHub
 

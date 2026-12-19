@@ -1,0 +1,41 @@
+RESULTADO FINAL — PRUEBA LOCAL SSH/SCP
+Nodo: nodo_01; responsable: Timoteo Quispe Merma
+Fecha: 2026-12-19T15:43:54.092857-05:00
+Commit: e998bdebc8b859d1d89da3865c4c728ddc3b435a
+
+Ámbito: una computadora, servidor SSH temporal restringido a 127.0.0.1:59107.
+No se modificaron sshd.service, sshd_config del sistema ni authorized_keys del usuario.
+La identidad del servidor se comprobó contra su clave pública local, con StrictHostKeyChecking=yes.
+
+Autenticación y comando SSH: correctos; código de salida 0.
+Transferencia SCP sobre SSH/SFTP: correcta; código de salida 0.
+Bytes enviados y recibidos: 142
+SHA-256 origen:   cfeaa00482c7737fa8bb7e1916a55c3390cff5aabcd6e1bb0536da5015139da0
+SHA-256 recibido: cfeaa00482c7737fa8bb7e1916a55c3390cff5aabcd6e1bb0536da5015139da0
+Coincidencia de huellas y comparación de bytes: SÍ.
+
+Limitaciones: prueba local aislada; no verifica autenticación en el sshd principal (puerto 22),
+restricciones de acceso SSH mediante Tailscale ni conectividad entre computadoras.
+El servidor temporal se detiene y los materiales de autenticación temporales se eliminan.
+
+COMANDOS Y SALIDAS ORIGINALES DE LAS COMPROBACIONES FINALES
+
+$ /usr/bin/ssh -F /dev/null -i /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/cliente -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=/home/timoteo/.cache/md_parcial_ssh_local_i88sla95/known_hosts -o ConnectTimeout=5 -p 59107 127.0.0.1 'printf MD_PARCIAL_SSH_LOCAL_OK'
+MD_PARCIAL_SSH_LOCAL_OK
+
+Código de salida: 0
+
+$ /usr/bin/scp -F /dev/null -i /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/cliente -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=/home/timoteo/.cache/md_parcial_ssh_local_i88sla95/known_hosts -o ConnectTimeout=5 -q -P 59107 /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/origen.txt 127.0.0.1:/home/timoteo/.cache/md_parcial_ssh_local_i88sla95/recibido.txt
+
+
+Código de salida: 0
+
+$ /usr/bin/sha256sum /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/origen.txt
+cfeaa00482c7737fa8bb7e1916a55c3390cff5aabcd6e1bb0536da5015139da0  /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/origen.txt
+
+Código de salida: 0
+
+$ /usr/bin/ssh -F /dev/null -i /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/cliente -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=/home/timoteo/.cache/md_parcial_ssh_local_i88sla95/known_hosts -o ConnectTimeout=5 -p 59107 127.0.0.1 'sha256sum -- /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/recibido.txt'
+cfeaa00482c7737fa8bb7e1916a55c3390cff5aabcd6e1bb0536da5015139da0  /home/timoteo/.cache/md_parcial_ssh_local_i88sla95/recibido.txt
+
+Código de salida: 0

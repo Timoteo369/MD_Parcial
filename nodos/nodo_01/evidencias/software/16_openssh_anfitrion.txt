@@ -1,0 +1,43 @@
+ETAPA 4 — Diagnóstico directo de OpenSSH/SCP en Arch Linux anfitrión
+Fecha: 2026-12-19T15:32:30.110827-05:00
+Responsable: nodo_01, Timoteo Quispe Merma. Ejecución por el asistente fuera del entorno aislado.
+Solo consultas y conexión TCP local sin autenticación; sin cambios de servicios o configuración.
+
+$ systemd-detect-virt
+none
+Código de salida: 1
+
+$ pacman -Q openssh
+openssh 10.6p2-1
+Código de salida: 0
+
+$ ssh -V
+OpenSSH_10.6p2, OpenSSL 4.1.1 1 Dec 2026
+Código de salida: 0
+
+$ sshd -V
+OpenSSH_10.6p2, OpenSSL 4.1.1 1 Dec 2026
+Código de salida: 0
+
+$ systemctl show sshd.service --property=LoadState,ActiveState,SubState,UnitFileState,Result,ExecMainStatus
+LoadState=loaded
+ActiveState=inactive
+SubState=dead
+UnitFileState=disabled
+Result=success
+ExecMainStatus=0
+Código de salida: 0
+Ruta de ssh: /usr/bin/ssh
+Ruta de sshd: /usr/bin/sshd
+Ruta de scp: /usr/bin/scp
+Ruta de sftp: /usr/bin/sftp
+
+$ pacman -Qo /usr/bin/scp
+/usr/bin/scp is owned by openssh 10.6p2-1
+Código de salida: 0
+
+Prueba Python socket.create_connection a 127.0.0.1:22, timeout=3; solo lectura de saludo SSH.
+Conexión TCP local no completada: ConnectionRefusedError; [Errno 111] Connection refused
+
+No se realizó autenticación SSH ni transferencia SCP sobre SSH; esas verificaciones quedan pendientes.
+No se consultaron claves privadas, cuentas de Tailscale ni equipos remotos.

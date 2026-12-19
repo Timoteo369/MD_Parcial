@@ -1,0 +1,8 @@
+2026-12-19T14:55:51-05:00
+NAME    TYPE         SIZE ROTA MODEL
+zram0   disk   3992453120    0 
+nvme0n1 disk 512110190592    0 WDC PC SN530 SDBPNPZ-512G-1006
+Filesystem     Type    1B-blocks        Used    Available Use% Mounted on
+/dev/nvme0n1p2 ext4 500807262208 88953823232 386338598912  19% /
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2 ext4  467G   83G  360G  19% /

@@ -1,0 +1,17 @@
+RESULTADOS FINALES LOCALES — NODO 01
+Resumen de comprobaciones reales del 19/12/2026 (UTC-05:00).
+Servicios: 15:42:16. Transferencia de prueba: 15:43:54.
+
+Tailscale 1.106.6: active/running, enabled; Running y online.
+OpenSSH 10.6p2: sshd principal active/running, enabled.
+Prueba SSH autenticada local aislada: correcta (salida 0).
+Transferencia SCP sobre SSH/SFTP: correcta (salida 0), 142 bytes.
+SHA-256 origen:   cfeaa00482c7737fa8bb7e1916a55c3390cff5aabcd6e1bb0536da5015139da0
+SHA-256 recibido: cfeaa00482c7737fa8bb7e1916a55c3390cff5aabcd6e1bb0536da5015139da0
+Coincidencia de huellas y contenido: SI.
+
+La transferencia uso un servidor temporal en 127.0.0.1; no el sshd principal.
+Autenticacion del sshd principal: pendiente de verificar.
+Conectividad entre computadoras: pendiente.
+Antes de incorporar nodos: revisar restricciones SSH mediante Tailscale.
+Fuentes originales: 17_resultado_configuracion_local.txt y 18_transferencia_scp_local.txt.

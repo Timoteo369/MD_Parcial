@@ -1,0 +1,196 @@
+ETAPA 3 — GHC y paquetes del nodo_01
+Responsable: Timoteo Quispe Merma
+Fecha: 2026-12-19T14:36:37.435712-05:00
+Comprobaciones locales, sin instalación ni acceso a datasets.
+
+$ date --iso-8601=seconds
+2026-12-19T14:36:37-05:00
+[código de salida: 0]
+
+$ git branch --show-current
+nodo-01
+[código de salida: 0]
+
+$ git status --short --branch
+## nodo-01...origin/nodo-01
+ M BITACORA.md
+ M nodos/nodo_01/avance.md
+ M nodos/nodo_01/configuracion.md
+?? nodos/nodo_01/evidencias/hardware/01_hardware.txt
+?? nodos/nodo_01/evidencias/software/01_inspeccion_entorno.txt
+?? nodos/nodo_01/evidencias/software/02_ghc_paquetes.txt
+[código de salida: 0]
+
+$ git rev-parse HEAD
+e998bdebc8b859d1d89da3865c4c728ddc3b435a
+[código de salida: 0]
+
+$ readlink -f /home/timoteo/.ghcup/bin/ghc
+/home/timoteo/.ghcup/ghc/9.10.3/bin/ghc-9.10.3
+[código de salida: 0]
+
+$ ghc --version
+The Glorious Glasgow Haskell Compilation System, version 9.10.3
+[código de salida: 0]
+
+$ ghc --numeric-version
+9.10.3
+[código de salida: 0]
+
+$ ghc --print-libdir
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib
+[código de salida: 0]
+
+$ ghc-pkg --version
+GHC package manager version 9.10.3
+[código de salida: 0]
+
+$ runghc --version
+runghc 9.10.3
+[código de salida: 0]
+
+$ ghc-pkg list
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    Cabal-3.12.1.0
+    Cabal-syntax-3.12.1.0
+    array-0.5.8.0
+    base-4.20.2.0
+    binary-0.8.9.3
+    bytestring-0.12.2.0
+    containers-0.7
+    deepseq-1.5.0.0
+    directory-1.3.8.5
+    exceptions-0.10.9
+    filepath-1.5.4.0
+    (ghc-9.10.3)
+    ghc-bignum-1.3
+    ghc-boot-9.10.3
+    ghc-boot-th-9.10.3
+    ghc-compact-0.1.0.0
+    ghc-experimental-9.1003.0
+    ghc-heap-9.10.3
+    ghc-internal-9.1003.0
+    ghc-platform-0.1.0.0
+    ghc-prim-0.12.0
+    ghc-toolchain-0.1.0.0
+    ghci-9.10.3
+    haskeline-0.8.2.1
+    hpc-0.7.0.2
+    integer-gmp-1.1
+    mtl-2.3.1
+    os-string-2.0.7
+    parsec-3.1.18.0
+    pretty-1.1.3.6
+    process-1.6.26.1
+    rts-1.0.2
+    semaphore-compat-1.0.0
+    stm-2.5.3.1
+    system-cxx-std-lib-1.0
+    template-haskell-2.22.0.0
+    terminfo-0.4.1.7
+    text-2.1.3
+    time-1.12.2
+    transformers-0.6.1.1
+    unix-2.8.7.0
+    xhtml-3000.2.2.1
+
+[código de salida: 0]
+
+$ ghc-pkg check
+Warning: include-dirs: /home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/../lib/x86_64-linux-ghc-9.10.3/directory-1.3.8.5-fe9a/include doesn't exist or isn't a directory
+[código de salida: 0]
+
+$ ghc-pkg field base version,exposed
+version: 4.20.2.0
+exposed: True
+[código de salida: 0]
+
+$ ghc-pkg field bytestring version,exposed
+version: 0.12.2.0
+exposed: True
+[código de salida: 0]
+
+$ ghc-pkg field containers version,exposed
+version: 0.7
+exposed: True
+[código de salida: 0]
+
+$ ghc-pkg field deepseq version,exposed
+version: 1.5.0.0
+exposed: True
+[código de salida: 0]
+
+$ ghc-pkg field parallel version,exposed
+ghc-pkg-9.10.3: cannot find package parallel
+[código de salida: 1]
+
+$ ghc-pkg find-module Data.ByteString.Char8
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    bytestring-0.12.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Data.ByteString.Lazy.Char8
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    bytestring-0.12.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Data.Map.Strict
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    containers-0.7
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Data.Set
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    containers-0.7
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Control.DeepSeq
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    deepseq-1.5.0.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Control.Parallel.Strategies
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    (no packages)
+[código de salida: 0]
+
+$ ghc-pkg find-module Data.Char
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    base-4.20.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Data.List
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    base-4.20.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Data.Ord
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    base-4.20.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module System.Environment
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    base-4.20.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module System.IO
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    base-4.20.2.0
+
+[código de salida: 0]
+
+$ ghc-pkg find-module Text.Printf
+/home/timoteo/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/package.conf.d
+    base-4.20.2.0
+
+[código de salida: 0]

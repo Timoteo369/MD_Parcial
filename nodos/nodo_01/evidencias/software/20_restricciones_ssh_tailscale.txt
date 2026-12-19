@@ -1,0 +1,60 @@
+REVISIÓN DE RESTRICCIONES SSH/TAILSCALE — NODO 01
+Consulta directa del anfitrión: 2026-12-19T15:48:34.982659-05:00
+Solo lectura; sin cambios de reglas, servicios o autenticación.
+
+$ /usr/bin/sshd -T
+Código de salida: 1
+No se pudo obtener configuración efectiva sin privilegios; no se vuelca diagnóstico detallado.
+Secciones Match detectadas en configuración principal y *.conf de sshd_config.d: 0
+
+$ ss -H -ltn 'sport = :22'
+Código de salida: 0
+Escucha TCP/22: todas las direcciones IPv4
+Escucha TCP/22: todas las direcciones IPv6 o wildcard
+
+$ tailscale debug prefs
+Código de salida: 0
+RunSSH=False
+ShieldsUp=False
+NetfilterMode=2
+NoStatefulFiltering=True
+WantRunning=True
+Herramienta nft: /usr/bin/nft
+Herramienta iptables: /usr/bin/iptables
+Herramienta iptables-save: /usr/bin/iptables-save
+Herramienta ufw: None
+Herramienta firewall-cmd: None
+
+$ systemctl show nftables.service firewalld.service ufw.service --property=Id,LoadState,ActiveState,UnitFileState
+Código de salida: 0
+Id=nftables.service
+LoadState=loaded
+ActiveState=inactive
+UnitFileState=disabled
+
+Id=firewalld.service
+LoadState=not-found
+ActiveState=inactive
+UnitFileState=
+
+Id=ufw.service
+LoadState=not-found
+ActiveState=inactive
+UnitFileState=
+
+$ sudo -n /usr/bin/nft -j list ruleset
+Código de salida: 1
+Lectura del ruleset no disponible con sudo no interactivo; no se infiere ausencia de firewall.
+
+Política central ACL/grants del tailnet: no obtenida por estas consultas locales.
+No se probaron accesos desde otras computadoras ni se cambiaron restricciones.
+
+LECTURA DE DIRECTIVAS EXPLÍCITAS ACCESIBLES (no sustituye sshd -T privilegiado)
+Archivo: /etc/ssh/sshd_config
+2: Include /etc/ssh/sshd_config.d/*.conf
+Archivo: /etc/ssh/sshd_config.d/20-systemd-userdb.conf
+Archivo: /etc/ssh/sshd_config.d/99-archlinux.conf
+2: KbdInteractiveAuthentication no
+3: UsePAM yes
+Motivo reconocido de sshd -T: claves del anfitrión no disponibles para el usuario de consulta
+Sin lectura del contenido de claves privadas ni cambios al sistema.

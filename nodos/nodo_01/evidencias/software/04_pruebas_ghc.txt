@@ -1,0 +1,349 @@
+ETAPA 3 — Compilación y pruebas funcionales de dependencias
+Responsable: Timoteo Quispe Merma
+Fecha: 2026-12-19T14:37:22.621989-05:00
+Commit: e998bdebc8b859d1d89da3865c4c728ddc3b435a
+Directorio temporal: /tmp/md_parcial_ghc_etapa3_bgs4lwh3
+Pruebas auxiliares, sin datos de pacientes. No son experimentos de rendimiento.
+
+$ sha256sum nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+0d0f9b5426dd78f744e038b249c794ef0d1c2dc44521ad399be8396f1922aa16  nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+[código de salida: 0]
+
+$ sha256sum nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+df8073c0b8f2b4c9056a6d06e98fe70ec5a19eab177e5f6de16127d6108f2509  nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+[código de salida: 0]
+
+Localización de cabal (shutil.which): /home/timoteo/.ghcup/bin/cabal
+
+$ /home/timoteo/.ghcup/bin/cabal --version
+cabal-install version 3.16.1.0 
+compiled using version 3.16.1.0 of the Cabal library (in-tree)
+[código de salida: 0]
+
+$ ghc -O2 -threaded -rtsopts -outputdir /tmp/md_parcial_ghc_etapa3_bgs4lwh3/deps -o /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+Loaded package environment from /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs, /tmp/md_parcial_ghc_etapa3_bgs4lwh3/deps/Main.o )
+nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs:2:1: error: [GHC-87110]
+    Could not load module `Data.ByteString.Char8'.
+    It is a member of the hidden package `bytestring-0.12.2.0'.
+    Use -v to see a list of the files searched for.
+  |
+2 | import qualified Data.ByteString.Char8 as B
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs:3:1: error: [GHC-87110]
+    Could not load module `Data.ByteString.Lazy.Char8'.
+    It is a member of the hidden package `bytestring-0.12.2.0'.
+    Use -v to see a list of the files searched for.
+  |
+3 | import qualified Data.ByteString.Lazy.Char8 as L
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs:4:1: error: [GHC-87110]
+    Could not load module `Data.Map.Strict'.
+    It is a member of the hidden package `containers-0.7'.
+    Use -v to see a list of the files searched for.
+  |
+4 | import qualified Data.Map.Strict as M
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs:5:1: error: [GHC-87110]
+    Could not load module `Data.Set'.
+    It is a member of the hidden package `containers-0.7'.
+    Use -v to see a list of the files searched for.
+  |
+5 | import qualified Data.Set as S
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs:6:1: error: [GHC-87110]
+    Could not load module `Control.DeepSeq'.
+    It is a member of the hidden package `deepseq-1.5.0.0'.
+    Use -v to see a list of the files searched for.
+  |
+6 | import Control.DeepSeq (NFData (..), force)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[código de salida: 1]
+
+$ ghc -O2 -threaded -rtsopts -outputdir /tmp/md_parcial_ghc_etapa3_bgs4lwh3/parallel -o /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_parallel nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+Loaded package environment from /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_parallel.hs, /tmp/md_parcial_ghc_etapa3_bgs4lwh3/parallel/Main.o )
+nodos/nodo_01/evidencias/software/03_prueba_parallel.hs:2:1: error: [GHC-87110]
+    Could not load module `Control.DeepSeq'.
+    It is a member of the hidden package `deepseq-1.5.0.0'.
+    Use -v to see a list of the files searched for.
+  |
+2 | import Control.DeepSeq (force)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[código de salida: 1]
+
+No se ejecutó la prueba de parallel porque falló su compilación.
+
+$ git diff --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git diff --cached --exit-code -- Fissal.hs
+[código de salida: 0]
+
+DIAGNÓSTICO DEL ENTORNO DE PAQUETES Y PRUEBAS AISLADAS
+
+$ cat /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+clear-package-db
+global-package-db
+package-db /home/timoteo/.cabal/store/ghc-9.10.3-415c/package.db
+package-id base-4.20.2.0-127e
+package-id monad-par-0.3.6-2e91c567d23c97123e2af35810eb61e35a88b269edafc4ed0485613fb88ccba4
+package-id parallel-3.3.0.0-2f704d6139e170ab8aecaa443eabbe006b2fd40c8749f3e94d88d7ccc8a6ed6d
+[código de salida: 0]
+
+$ ghc -package-env - -O2 -threaded -rtsopts -outputdir /tmp/md_parcial_ghc_etapa3_bgs4lwh3/deps_aislado -o /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_aislado nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs, /tmp/md_parcial_ghc_etapa3_bgs4lwh3/deps_aislado/Main.o )
+[2 of 2] Linking /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_aislado
+[código de salida: 0]
+
+$ /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_aislado 1 +RTS -N1 -s -RTS
+deepseq: evaluacion profunda comprobada
+Capacidades RTS: 1
+OK: base, bytestring, containers y deepseq
+         117,960 bytes allocated in the heap
+          14,992 bytes copied during GC
+          56,016 bytes maximum residency (1 sample(s))
+          25,904 bytes maximum slop
+               6 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0002s    0.0002s
+
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+
+  SPARKS: 0 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
+
+  INIT    time    0.001s  (  0.001s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.000s  (  0.000s elapsed)
+  Total   time    0.001s  (  0.001s elapsed)
+
+  Alloc rate    472,817,787 bytes per MUT second
+
+  Productivity  17.9% of total user, 21.1% of total elapsed
+
+[código de salida: 0]
+
+$ /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_aislado 8 +RTS -N8 -s -RTS
+deepseq: evaluacion profunda comprobada
+Capacidades RTS: 8
+OK: base, bytestring, containers y deepseq
+         206,616 bytes allocated in the heap
+          78,432 bytes copied during GC
+         122,968 bytes maximum residency (1 sample(s))
+          85,928 bytes maximum slop
+              41 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0003s    0.0003s
+
+  TASKS: 18 (1 bound, 17 peak workers (17 total), using -N8)
+
+  SPARKS: 0 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
+
+  INIT    time    0.003s  (  0.001s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.002s  (  0.001s elapsed)
+  Total   time    0.005s  (  0.003s elapsed)
+
+  Alloc rate    1,385,485,049 bytes per MUT second
+
+  Productivity   2.9% of total user, 4.1% of total elapsed
+
+[código de salida: 0]
+
+$ ghc -package-env - -O2 -threaded -rtsopts -outputdir /tmp/md_parcial_ghc_etapa3_bgs4lwh3/parallel_aislado -o /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_parallel_aislado nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_parallel.hs, /tmp/md_parcial_ghc_etapa3_bgs4lwh3/parallel_aislado/Main.o )
+nodos/nodo_01/evidencias/software/03_prueba_parallel.hs:5:1: error: [GHC-87110]
+    Could not find module `Control.Parallel.Strategies'.
+    Use -v to see a list of the files searched for.
+  |
+5 | import Control.Parallel.Strategies (parMap, rdeepseq)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[código de salida: 1]
+
+parallel no probado en ejecución: compilación aislada fallida.
+
+RESOLUCIÓN: ALMACÉN CABAL Y EXPOSICIÓN EXPLÍCITA POR COMANDO
+La consulta inicial de ghc-pkg no incluía el almacén Cabal citado en el entorno predeterminado.
+No se modificó el entorno ni se instalaron paquetes.
+
+$ ghc-pkg --package-db=/home/timoteo/.cabal/store/ghc-9.10.3-415c/package.db field parallel version,exposed
+version: 3.3.0.0
+exposed: True
+[código de salida: 0]
+
+$ ghc-pkg --package-db=/home/timoteo/.cabal/store/ghc-9.10.3-415c/package.db find-module Control.Parallel.Strategies
+/home/timoteo/.cabal/store/ghc-9.10.3-415c/package.db
+    parallel-3.3.0.0
+
+[código de salida: 0]
+
+$ ghc -O2 -threaded -rtsopts -package bytestring -package containers -package deepseq -package parallel -outputdir /tmp/md_parcial_ghc_etapa3_bgs4lwh3/dependencias_explicita -o /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_explicita nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+Loaded package environment from /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs, /tmp/md_parcial_ghc_etapa3_bgs4lwh3/dependencias_explicita/Main.o )
+[2 of 2] Linking /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_explicita
+[código de salida: 0]
+
+$ /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_explicita 1 +RTS -N1 -s -RTS
+deepseq: evaluacion profunda comprobada
+Capacidades RTS: 1
+OK: base, bytestring, containers y deepseq
+         117,960 bytes allocated in the heap
+          14,992 bytes copied during GC
+          56,016 bytes maximum residency (1 sample(s))
+          25,904 bytes maximum slop
+               6 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0002s    0.0002s
+
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+
+  SPARKS: 0 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
+
+  INIT    time    0.001s  (  0.000s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.000s  (  0.000s elapsed)
+  Total   time    0.001s  (  0.001s elapsed)
+
+  Alloc rate    556,178,980 bytes per MUT second
+
+  Productivity  18.6% of total user, 21.8% of total elapsed
+
+[código de salida: 0]
+
+$ /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_dependencias_explicita 8 +RTS -N8 -s -RTS
+deepseq: evaluacion profunda comprobada
+Capacidades RTS: 8
+OK: base, bytestring, containers y deepseq
+         206,488 bytes allocated in the heap
+          78,432 bytes copied during GC
+         122,968 bytes maximum residency (1 sample(s))
+          85,928 bytes maximum slop
+              41 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0002s    0.0002s
+
+  TASKS: 18 (1 bound, 17 peak workers (17 total), using -N8)
+
+  SPARKS: 0 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
+
+  INIT    time    0.002s  (  0.001s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.001s  (  0.000s elapsed)
+  Total   time    0.003s  (  0.002s elapsed)
+
+  Alloc rate    1,745,800,113 bytes per MUT second
+
+  Productivity   3.8% of total user, 4.5% of total elapsed
+
+[código de salida: 0]
+
+$ ghc -O2 -threaded -rtsopts -package bytestring -package containers -package deepseq -package parallel -outputdir /tmp/md_parcial_ghc_etapa3_bgs4lwh3/parallel_explicita -o /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_parallel_explicita nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+Loaded package environment from /home/timoteo/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( nodos/nodo_01/evidencias/software/03_prueba_parallel.hs, /tmp/md_parcial_ghc_etapa3_bgs4lwh3/parallel_explicita/Main.o )
+[2 of 2] Linking /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_parallel_explicita
+[código de salida: 0]
+
+$ /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_parallel_explicita 1 +RTS -N1 -s -RTS
+OK: parallel y deepseq; capacidades RTS: 1
+         108,584 bytes allocated in the heap
+          14,912 bytes copied during GC
+          55,936 bytes maximum residency (1 sample(s))
+          25,984 bytes maximum slop
+               6 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0001s    0.0001s
+
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+
+  SPARKS: 4 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 4 fizzled)
+
+  INIT    time    0.000s  (  0.000s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.000s  (  0.000s elapsed)
+  Total   time    0.001s  (  0.001s elapsed)
+
+  Alloc rate    653,620,422 bytes per MUT second
+
+  Productivity  16.3% of total user, 19.4% of total elapsed
+
+[código de salida: 0]
+
+$ /tmp/md_parcial_ghc_etapa3_bgs4lwh3/prueba_parallel_explicita 8 +RTS -N8 -s -RTS
+OK: parallel y deepseq; capacidades RTS: 8
+         196,376 bytes allocated in the heap
+          78,672 bytes copied during GC
+         123,208 bytes maximum residency (1 sample(s))
+          85,688 bytes maximum slop
+              39 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         0 colls,     0 par    0.000s   0.000s     0.0000s    0.0000s
+  Gen  1         1 colls,     0 par    0.000s   0.000s     0.0003s    0.0003s
+
+  TASKS: 18 (1 bound, 17 peak workers (17 total), using -N8)
+
+  SPARKS: 4 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 4 fizzled)
+
+  INIT    time    0.002s  (  0.001s elapsed)
+  MUT     time    0.000s  (  0.000s elapsed)
+  GC      time    0.000s  (  0.000s elapsed)
+  EXIT    time    0.005s  (  0.002s elapsed)
+  Total   time    0.007s  (  0.003s elapsed)
+
+  Alloc rate    872,852,050 bytes per MUT second
+
+  Productivity   3.1% of total user, 3.4% of total elapsed
+
+[código de salida: 0]
+
+VERIFICACIÓN FINAL DE LA ETAPA 3
+
+$ git diff --check
+[código de salida: 0]
+
+$ git diff --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git diff --cached --exit-code -- Fissal.hs
+[código de salida: 0]
+
+$ git status --short
+ M BITACORA.md
+ M nodos/nodo_01/avance.md
+ M nodos/nodo_01/configuracion.md
+?? nodos/nodo_01/evidencias/hardware/01_hardware.txt
+?? nodos/nodo_01/evidencias/software/01_inspeccion_entorno.txt
+?? nodos/nodo_01/evidencias/software/02_ghc_paquetes.txt
+?? nodos/nodo_01/evidencias/software/03_prueba_dependencias.hs
+?? nodos/nodo_01/evidencias/software/03_prueba_parallel.hs
+?? nodos/nodo_01/evidencias/software/04_pruebas_ghc.txt
+[código de salida: 0]
+
+$ git diff --stat
+ BITACORA.md                    | 149 ++++++++++++++++++++++++++++++++++++++++-
+ nodos/nodo_01/avance.md        | 134 ++++++++++++++++++++++++++++++++++++
+ nodos/nodo_01/configuracion.md | 112 +++++++++++++++++++++++++++++++
+ 3 files changed, 394 insertions(+), 1 deletion(-)
+[código de salida: 0]
