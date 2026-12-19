@@ -22,3 +22,7 @@
 - 1(b) Prueba con readFile (String): funciona con locale C.UTF-8 (661 926 líneas, 2.2 s) y falla con LC_ALL=C (byte 239 = 0xEF, el BOM). Evidencia: pregunta_01/03_readfile_string.(png|txt)
 - 1(c) Las 661 926 líneas tienen 20 campos. Comillas en 10 601 filas, solo en IPRESS y TIPO_SEGURO, ninguna con ';' interno, por eso B.split ';' es seguro. Evidencia: 04_campos_comillas y 05_donde_comillas.
 - 1(d) H1 (edad) y H2 (fila) completados. fila devuelve Nothing para la cabecera y Just (paciente, canasta) para las dos primeras filas (mismo paciente, edad 59 -> EDAD40-59, G:MAMA, LIMA, SEXO:F, con S:CE y S:DX). Evidencia: 06_fila_dos_primeras.(png|txt)
+
+## Pregunta 2 y 3 (nodo_05)
+- P2: cálculo a mano de mano.csv (8 canastas, 6 ítems y 7 pares frecuentes a 3/8) verificado con `local 0.375 0 mano.csv` (8 canastas, 24 reglas) y con 0.125 para las dos reglas de bajo soporte. Evidencia: pregunta_02/.
+- P3(b): local con 5 archivos (130 973 canastas, 190 reglas, minsup 0.01 minconf 0.3). Elapsed: N1 5.651 s, N2 3.015 s, N4 2.053 s, N8 2.312 s, N16 3.013 s. Mejor aceleración 2.75 con 4 núcleos. Evidencia: pregunta_03/.
