@@ -4,3 +4,21 @@
 - Evidencias: evidencias/hardware/01 a 03 y evidencias/software/01 a 04 (cada PNG con su TXT).
 - Incidencia: bytestring oculto en el entorno de GHC; resuelto con "cabal install --lib bytestring".
 - Pendiente: captura del Administrador de tareas de Windows y prueba de SCP con otro nodo.
+
+### Pregunta 1(a) — a5.csv (2023) — 19/12/2026
+- Filas: 661 925. Pacientes distintos: 63 086. Fechas: 2022-07-20 a 2023-12-28.
+- Fuera del periodo: 45 306 atenciones de 2022 (6.8 %); 616 619 de 2023.
+- Columnas constantes: PERIODO, GRUPO_COBERTURA, FECHA_CORTE.
+- Evidencia: evidencias/pregunta_01/01_verificacion_dataset y 02_analisis_csv (.png y .txt).
+
+## Pregunta 1 (nodo_05, periodo 2023, a5.csv)
+- 1(a) Análisis del archivo: 661 925 atenciones, 63 086 pacientes distintos, fechas del 2022-07-20 al 2023-12-28 (45 306 atenciones fechadas en 2022). Columnas constantes: PERIODO, GRUPO_COBERTURA, FECHA_CORTE. Evidencia: pregunta_01/02_analisis_csv.(png|txt)
+- 1(b) Prueba con readFile (String): funciona con locale C.UTF-8 (661 926 líneas, 2.2 s) y falla con LC_ALL=C (byte 239 = 0xEF, el BOM). Evidencia: pregunta_01/03_readfile_string.(png|txt)
+- 1(c) Las 661 926 líneas tienen 20 campos. Comillas en 10 601 filas, solo en IPRESS y TIPO_SEGURO, ninguna con ';' interno, por eso B.split ';' es seguro. Evidencia: 04_campos_comillas y 05_donde_comillas.
+- 1(d) H1 (edad) y H2 (fila) completados. fila devuelve Nothing para la cabecera y Just (paciente, canasta) para las dos primeras filas (mismo paciente, edad 59 -> EDAD40-59, G:MAMA, LIMA, SEXO:F, con S:CE y S:DX). Evidencia: 06_fila_dos_primeras.(png|txt)
+
+## Pregunta 1 (nodo_05, periodo 2023, a5.csv)
+- 1(a) Análisis del archivo: 661 925 atenciones, 63 086 pacientes distintos, fechas del 2022-07-20 al 2023-12-28 (45 306 atenciones fechadas en 2022). Columnas constantes: PERIODO, GRUPO_COBERTURA, FECHA_CORTE. Evidencia: pregunta_01/02_analisis_csv.(png|txt)
+- 1(b) Prueba con readFile (String): funciona con locale C.UTF-8 (661 926 líneas, 2.2 s) y falla con LC_ALL=C (byte 239 = 0xEF, el BOM). Evidencia: pregunta_01/03_readfile_string.(png|txt)
+- 1(c) Las 661 926 líneas tienen 20 campos. Comillas en 10 601 filas, solo en IPRESS y TIPO_SEGURO, ninguna con ';' interno, por eso B.split ';' es seguro. Evidencia: 04_campos_comillas y 05_donde_comillas.
+- 1(d) H1 (edad) y H2 (fila) completados. fila devuelve Nothing para la cabecera y Just (paciente, canasta) para las dos primeras filas (mismo paciente, edad 59 -> EDAD40-59, G:MAMA, LIMA, SEXO:F, con S:CE y S:DX). Evidencia: 06_fila_dos_primeras.(png|txt)

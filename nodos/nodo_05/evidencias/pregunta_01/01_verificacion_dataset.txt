@@ -1,0 +1,4 @@
+== Verificación de a5.csv
+-rw-r--r-- 1 spark spark 199538465 Dec 19 16:46 datos/raw/a5.csv
+Líneas: 661926
+Columnas del encabezado: 20
