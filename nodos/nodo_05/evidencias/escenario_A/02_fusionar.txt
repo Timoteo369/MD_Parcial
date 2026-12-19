@@ -1,0 +1,4 @@
+== fusionar 5 .cnt
+Canastas: 226570   items distintos: 24   reglas: 172
+         181,304 bytes maximum residency (2 sample(s))
+  Total   time    0.008s  (  0.008s elapsed)

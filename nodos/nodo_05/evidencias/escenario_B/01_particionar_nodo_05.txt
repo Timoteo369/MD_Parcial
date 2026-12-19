@@ -1,0 +1,2 @@
+== nodo_05 particionar 5 a5.csv
+  tiempo: 0.710 s

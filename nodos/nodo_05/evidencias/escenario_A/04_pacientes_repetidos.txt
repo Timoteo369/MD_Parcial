@@ -1,0 +1,11 @@
+== Pacientes repetidos entre archivos
+a1: 29190 pacientes distintos
+a2: 42336 pacientes distintos
+a3: 39358 pacientes distintos
+a4: 52600 pacientes distintos
+a5: 63086 pacientes distintos
+  en 1 archivo(s): 80431 pacientes
+  en 2 archivo(s): 24199 pacientes
+  en 3 archivo(s): 11600 pacientes
+  en 4 archivo(s): 10774 pacientes
+  en 5 archivo(s): 3969 pacientes
