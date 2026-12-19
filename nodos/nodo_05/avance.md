@@ -26,3 +26,7 @@
 ## Pregunta 2 y 3 (nodo_05)
 - P2: cálculo a mano de mano.csv (8 canastas, 6 ítems y 7 pares frecuentes a 3/8) verificado con `local 0.375 0 mano.csv` (8 canastas, 24 reglas) y con 0.125 para las dos reglas de bajo soporte. Evidencia: pregunta_02/.
 - P3(b): local con 5 archivos (130 973 canastas, 190 reglas, minsup 0.01 minconf 0.3). Elapsed: N1 5.651 s, N2 3.015 s, N4 2.053 s, N8 2.312 s, N16 3.013 s. Mejor aceleración 2.75 con 4 núcleos. Evidencia: pregunta_03/.
+
+## Preguntas 4 y 5 (nodo_05)
+- P4: escenarios A y B simulados en una computadora (5 carpetas). A: 226 570 canastas, 172 reglas, .cnt 33 633 B en total. B: 130 973 canastas, 190 reglas, idéntico al modo local; 528 297 775 B por la red en un clúster real. 50 542 pacientes (38.6 %) están en más de un archivo. Evidencia: escenario_A/, escenario_B/, cnt/.
+- P5: reglas por periodo, caso G:PROSTATA -> SEXO:M (13 717 hombres, 10 mujeres), reglas negativas (63 de 190). Evidencia: pregunta_05/.

@@ -1,0 +1,15 @@
+EDAD18-39        -> S:DX               0.0781   0.5172     0.99
+LIMA             -> EDAD60+            0.2660   0.4196     0.99
+EDAD60+          -> LIMA               0.2660   0.6301     0.99
+EDAD40-59        -> REGIONES           0.1681   0.4360     0.99
+REGIONES         -> EDAD40-59          0.1681   0.3831     0.99
+S:QX_AMB         -> SEXO:F             0.1014   0.6969     0.99
+LIMA             -> SEXO:F             0.4401   0.6941     0.99
+SEXO:F           -> LIMA               0.4401   0.6267     0.99
+S:QX_INTERN      -> EDAD60+            0.0559   0.4164     0.99
+S:HOSP           -> LIMA               0.1109   0.6236     0.98
+G:COLON          -> S:CE               0.0932   0.7937     0.98
+G:PROSTATA       -> LIMA               0.0652   0.6220     0.98
+G:PROSTATA       -> REGIONES           0.0451   0.4302     0.98
+SEXO:M           -> REGIONES           0.1270   0.4265     0.97
+EDAD60+          -> REGIONES           0.1797   0.4256     0.97

@@ -1,0 +1,10 @@
+== Pacientes con diagnóstico PROSTATA (todos los periodos)
+  pacientes distintos: 13727
+  registrados con sexo (paciente;sexo distintos):
+         10 Femenino
+      13717 Masculino
+  pacientes con AMBOS sexos registrados: 0
+== Atenciones PROSTATA con sexo Femenino (ejemplo, 3 filas, columnas: grupo, sexo, edad, servicio)
+CANCER DE PROSTATA;Femenino;68;Consulta externa
+CANCER DE PROSTATA;Femenino;68;Consulta externa
+CANCER DE PROSTATA;Femenino;68;Consulta externa

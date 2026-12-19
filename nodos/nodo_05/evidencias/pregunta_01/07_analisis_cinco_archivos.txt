@@ -1,0 +1,35 @@
+=== a1.csv ===
+  Tamaño (bytes): 45911663
+  Filas de datos: 152602
+  Pacientes distintos: 29190
+  Fecha mínima: 2018-01-02   Fecha máxima: 2019-12-31
+  Atenciones con fecha fuera del periodo (año distinto de PERIODO): 9613 de 152602
+  Columnas constantes: PERIODO=2019; GRUPO_COBERTURA=ONCOLOGICAS; TIPO_SEGURO=SIN DATO; FECHA_CORTE=2026-12-14; 
+=== a2.csv ===
+  Tamaño (bytes): 141341884
+  Filas de datos: 472630
+  Pacientes distintos: 42336
+  Fecha mínima: 2018-10-05   Fecha máxima: 2020-12-30
+  Atenciones con fecha fuera del periodo (año distinto de PERIODO): 234236 de 472630
+  Columnas constantes: PERIODO=2020; GRUPO_COBERTURA=ONCOLOGICAS; FECHA_CORTE=2026-12-14; 
+=== a3.csv ===
+  Tamaño (bytes): 121013387
+  Filas de datos: 401459
+  Pacientes distintos: 39358
+  Fecha mínima: 2013-03-25   Fecha máxima: 2021-12-31
+  Atenciones con fecha fuera del periodo (año distinto de PERIODO): 24330 de 401459
+  Columnas constantes: PERIODO=2021; GRUPO_COBERTURA=ONCOLOGICAS; FECHA_CORTE=2026-12-11; 
+=== a4.csv ===
+  Tamaño (bytes): 154221031
+  Filas de datos: 513130
+  Pacientes distintos: 52600
+  Fecha mínima: 2021-07-14   Fecha máxima: 2022-12-30
+  Atenciones con fecha fuera del periodo (año distinto de PERIODO): 37135 de 513130
+  Columnas constantes: PERIODO=2022; GRUPO_COBERTURA=ONCOLOGICAS; FECHA_CORTE=2026-12-11; 
+=== a5.csv ===
+  Tamaño (bytes): 199538465
+  Filas de datos: 661925
+  Pacientes distintos: 63086
+  Fecha mínima: 2022-07-20   Fecha máxima: 2023-12-28
+  Atenciones con fecha fuera del periodo (año distinto de PERIODO): 45306 de 661925
+  Columnas constantes: PERIODO=2023; GRUPO_COBERTURA=ONCOLOGICAS; FECHA_CORTE=2026-12-10; 
