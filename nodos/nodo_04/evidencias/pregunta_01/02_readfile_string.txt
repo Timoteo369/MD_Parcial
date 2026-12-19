@@ -1,0 +1,5 @@
+# nodo_04 | 2026-12-19 18:05:20 | base a652f1f + nodos/nodo_04/Fissal.hs | 8 nucleos
+$ readFile (String): length . lines, con LANG=C.UTF-8 y LANG=C
+513131
+513131
+00000000: efbb bf44 4f43 554d                      ...DOCUM

@@ -1,0 +1,27 @@
+# nodo_04 | 2026-12-19 18:05:16 | base a652f1f + nodos/nodo_04/Fissal.hs | 8 nucleos
+$ python3 -I /private/tmp/claude-501/s/375142390751/scratchpad/prof.py datos/raw/a4.csv
+filas 513130 campos Counter({20: 513130}) comillas 12186
+0 DOCUMENTO_ANONIMIZADO 52600  
+1 PERIODO 1 ['2022'] 
+2 RENAES 75 [('00006210', 315292), ('00007277', 53285), ('00011470', 17301)] 
+3 IPRESS 75 [('INSTITUTO NACIONAL DE ENFERMEDADES NEOPLASICAS', 315292), ('INSTITUTO REGIONAL DE ENFERMEDADES NEOPLASICAS - NORTE - DR. LUIS PINILLOS GANOZA', 53285), ('HOSPITAL REGIONAL LAMBAYEQUE', 17301)] 
+4 REGION 25 [('LIMA METROPOLITANA', 371296), ('LA LIBERTAD', 54092), ('AREQUIPA', 23824)] 
+5 DEPARTAMENTO 24 [('LIMA', 372392), ('LA LIBERTAD', 54092), ('AREQUIPA', 23824)] 
+6 PROVINCIA 41 [('LIMA', 371296), ('TRUJILLO', 54092), ('AREQUIPA', 23774)] 
+7 DISTRITO 63 [('SURQUILLO', 315292), ('TRUJILLO', 54092), ('AREQUIPA', 23774)] 
+8 UBIGEO 63 [('150141', 315292), ('130101', 54092), ('040101', 23774)] 
+9 CODIGO_DIAGNOSTICO 99 [('C509', 173187), ('C539', 61779), ('C910', 50205)] 
+10 DIAGNOSTICOS 99 [('TUMOR MALIGNO DE LA MAMA, PARTE NO ESPECIFICADA', 173187), ('TUMOR MALIGNO DEL CUELLO DEL UTERO, SIN OTRA ESPECIFICACION', 61779), ('LEUCEMIA LINFOBLASTICA AGUDA', 50205)] 
+11 GRUPO_DIAGNOSTICOS 7 [('CANCER DE MAMA', 185008), ('CANCER DE CUELLO UTERINO', 92811), ('LEUCEMIA', 74383)] 
+12 GRUPO_COBERTURA 1 ['ONCOLOGICAS'] 
+13 SEXO 2 [('Femenino', 372569), ('Masculino', 140561)] 
+14 EDAD 106 [('57', 12016), ('56', 11924), ('55', 11651)] 
+15 TIPO_SEGURO 5 [('SIS GRATUITO', 364938), ('SIS PARA TODOS', 112982), ('SIS INDEPENDIENTE', 25992)] 
+16 SERVICIO 17 [('Consulta externa', 257012), ('Apoyo al diagnóstico', 143221), ('Apoyo al Tratamiento', 43927)] 
+17 FECHA_ATENCION 124097 [('2022-10-10 00:00:00', 1243), ('2022-10-17 00:00:00', 1214), ('2022-10-24 00:00:00', 1195)] ('2021-07-14 09:18:00', '2022-12-30 09:42:00')
+18 MONTO_BRUTO 77706 [('0.0000', 23372), ('10.5500', 18104), ('5.5000', 13944)] 
+19 FECHA_CORTE 1 ['2026-12-11'] ('2026-12-11', '2026-12-11')
+GRUPO_DIAGNOSTICOS [('CANCER DE MAMA', 185008), ('CANCER DE CUELLO UTERINO', 92811), ('LEUCEMIA', 74383), ('LINFOMA', 52149), ('CANCER DE PROSTATA', 44136), ('CANCER DE ESTOMAGO', 33870), ('CANCER DE COLON', 30773)]
+SEXO [('Femenino', 372569), ('Masculino', 140561)]
+SERVICIO [('Consulta externa', 257012), ('Apoyo al diagnóstico', 143221), ('Apoyo al Tratamiento', 43927), ('Teleorientacion', 12703), ('Intervención médico-quirúrgica ambulatoria', 12443), ('Telemonitoreo con prescripción y entrega de Medicamentos', 10892), ('Atención por emergencia', 9432), ('Internamiento en EESS sin intervención quirúrgica', 8087), ('Consulta externa por profesionales no médicos ni odontólogos', 4091), ('Internamiento con intervención quirúrgica mayor', 3459), ('Atención en tópico', 3382), ('Atención por emergencia con observación', 2161), ('Internamiento con intervención quirúrgica menor', 960), ('Atención por Telesalud', 698), ('Internamiento con Estancia en la Unidad de Cuidados Intensivos (UCI)', 526), ('Atención domiciliaria', 104), ('Transfusión sanguínea o hemoderivados', 32)]
+fuera de 2022: 37135 2021-07-14 09:18:00 2021-12-31 23:30:00

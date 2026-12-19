@@ -1,0 +1,11 @@
+# nodo_04 | 2026-12-19 18:05:27 | base a652f1f + nodos/nodo_04/Fissal.hs | 8 nucleos
+$ hardware
+ProductName:		macOS
+ProductVersion:		26.2
+BuildVersion:		25C56
+      Model Name: MacBook Air
+      Chip: Apple M1
+      Total Number of Cores: 8 (4 performance and 4 efficiency)
+      Memory: 8 GB
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1   228Gi   128Gi    72Gi    64%    2.0M  755M    0%   /System/Volumes/Data
