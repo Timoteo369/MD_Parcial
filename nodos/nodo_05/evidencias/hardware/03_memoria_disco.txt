@@ -1,0 +1,8 @@
+== Memoria
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       638Mi       9.3Gi       4.0Mi       1.4Gi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
+
+== Disco
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G   11G  946G   2% /

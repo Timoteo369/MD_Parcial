@@ -1,0 +1,6 @@
+== Git
+git version 2.34.1
+nodo-05
+origin	https://github.com/Timoteo369/MD_Parcial.git (fetch)
+origin	https://github.com/Timoteo369/MD_Parcial.git (push)
+a652f1f feat: configure node 01 and document setup evidence
