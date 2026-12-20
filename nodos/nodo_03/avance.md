@@ -110,3 +110,58 @@ Ejecución con `+RTS -N1` y `+RTS -N8`.
 ### Siguiente actividad
 
 Etapa 4: instalación de Tailscale y prueba SSH/SCP con el nodo_01.
+
+## Registro 004 — 19/12/2026 20:15 (UTC-05:00)
+
+- Actividad: Pregunta 1 (a), (b) y (c) sobre `a3.csv`.
+- Estado: completada.
+- Commit de referencia: `7074c42`; scripts comunes copiados de `origin/nodo-01` (`a98d877`) sin modificar.
+
+### Comandos utilizados
+
+`python scripts\analizar_csv.py datos\raw\a3.csv 2021`,
+`python scripts\verificar_campos.py datos\raw\a3.csv`,
+`ghc -O2 scripts\prueba_readfile.hs` (salida en `%TEMP%\md_nodo03`) y ejecución con la
+página de códigos 850 y con `chcp 65001`. Python 3.12.0.
+
+### Resultados verificados
+
+**1.a**
+- 401 459 filas de datos; 39 358 pacientes distintos.
+- Fechas: 2013-03-25 12:58:00 a 2021-12-31 12:17:00.
+- Dentro de 2021: 377 129; fuera: 24 330 (6,06 %): 2013: 1, 2018: 2, 2019: 328, 2020: 23 999.
+- Columnas constantes: PERIODO = 2021, GRUPO_COBERTURA = ONCOLOGICAS, FECHA_CORTE = 2026-12-11.
+  TIPO_SEGURO no es constante en este periodo.
+
+**1.b**
+- Primeros bytes: `ef bb bf` (BOM UTF-8).
+- Página de códigos 850: codificación CP850, primer carácter 180, 401 460 líneas, código 0.
+  No hay error porque CP850 asigna un carácter a cada byte, pero el BOM y las tildes se decodifican mal
+  (la propia salida de `chcp` aparece como «Pßgina de c¾digos»).
+- `chcp 65001`: codificación UTF-8, primer carácter 65279 (BOM), 401 460 líneas, código 0.
+- Conclusión: el resultado de `readFile` depende del locale; ByteString lee bytes sin decodificar.
+
+**1.c**
+- Cabecera de 20 campos; 401 459 de 401 459 filas con 20 campos; 0 incorrectas.
+- 14 642 filas con comillas dobles: TIPO_SEGURO 12 249, IPRESS 2 408.
+- Ninguna comilla encierra un `;`: `B.split ';'` es seguro en este archivo.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Salida 1.a | `evidencias/pregunta_01/01_analisis_csv.txt` | Verificada |
+| Salida 1.b | `evidencias/pregunta_01/02_prueba_readfile.txt` | Verificada |
+| Salida 1.c | `evidencias/pregunta_01/03_verificacion_campos.txt` | Verificada |
+| Captura «Análisis del CSV 2021» | `evidencias/pregunta_01/01_analisis_csv.png` | Pendiente |
+| Captura «readFile con CP850 y UTF-8 en Windows» | `evidencias/pregunta_01/02_prueba_readfile.png` | Pendiente |
+| Captura «Verificación de 20 campos en a3.csv» | `evidencias/pregunta_01/03_verificacion_campos.png` | Pendiente |
+
+### Incidencias
+
+- Tailscale instalado, pero la sesión quedó en la tailnet `unsaac.edu.pe` («Needs admin approval")
+  en lugar de `timoteo369.github`. Pendiente de corregir la cuenta.
+
+### Siguiente actividad
+
+Unirse a la tailnet `timoteo369.github` y registrar `04_tailscale.txt`.
