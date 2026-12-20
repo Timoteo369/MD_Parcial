@@ -19,7 +19,7 @@ Estado: **hardware, GHC y dependencias verificados**; Tailscale y SSH pendientes
 | GHC / Cabal | GHC 9.10.3; cabal-install 3.16.1.0; GHCup 0.2.7.0 (instalado con GHCup) |
 | Dependencias | base 4.20.2.0; bytestring 0.12.2.0; containers 0.7; deepseq 1.5.0.0; parallel 3.3.0.0 (cabal store) |
 | Tailscale | 1.106.6; tailnet `timoteo369.github`; `desktop-bgdbmjq`, 100.71.234.16 |
-| OpenSSH | Cliente 9.5p2; Server instalado, `sshd` detenido (Manual); acceso restringido pendiente |
+| OpenSSH | Cliente 9.5p2; Server activo (Automatic); firewall solo 100.70.28.76 → 100.71.234.16; huella ED25519 `SHA256:dmZ/08P8Q6X7EIV3BLHzyp0X53m9xSE3XmV5+zU8MEY` |
 
 Fuente: [salida original del hardware](evidencias/hardware/01_hardware.txt).
 En el entorno de GHC de este nodo solo están expuestos base, parallel y monad-par; la compilación
