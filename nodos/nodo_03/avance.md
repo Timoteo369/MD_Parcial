@@ -28,7 +28,7 @@ Rama: `nodo-03`.
 | Evidencia | Ruta | Estado |
 |---|---|---|
 | Salida original | `evidencias/software/01_inspeccion_entorno.txt` | Verificada |
-| Captura «Repositorio en rama nodo-03 y dataset a3.csv verificado» | `evidencias/software/01_entorno_git.png` | Pendiente |
+| Captura «Repositorio en rama nodo-03 y dataset a3.csv verificado» (registro de la ejecución de las 19:44) | `evidencias/software/01_entorno_git.png` | Confirmada ||
 
 ### Siguiente actividad
 
@@ -59,7 +59,7 @@ PowerShell sin privilegios de administrador: `Get-CimInstance Win32_OperatingSys
 | Evidencia | Ruta | Estado |
 |---|---|---|
 | Salida original | `evidencias/hardware/01_hardware.txt` | Verificada |
-| Captura «Sistema operativo y hardware del nodo 03» | `evidencias/hardware/01_sistema_operativo_hardware.png` | Pendiente |
+| Captura «Sistema operativo y hardware del nodo 03» (registro de la ejecución de las 19:46) | `evidencias/hardware/01_sistema_operativo_hardware.png` | Confirmada |
 
 ### Incidencias
 
@@ -97,7 +97,7 @@ Ejecución con `+RTS -N1` y `+RTS -N8`.
 | Evidencia | Ruta | Estado |
 |---|---|---|
 | Salida original | `evidencias/software/02_ghc_dependencias.txt` | Verificada |
-| Captura «Compilación y prueba de dependencias de Fissal.hs con -N1 y -N8» | `evidencias/software/02_ghc_dependencias.png` | Pendiente |
+| Captura «Compilación y prueba de dependencias de Fissal.hs con -N1 y -N8» (registro de la ejecución de las 19:51) | `evidencias/software/02_ghc_dependencias.png` | Confirmada |
 
 ### Incidencias
 
@@ -153,10 +153,9 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 | Salida 1.a | `evidencias/pregunta_01/01_analisis_csv.txt` | Verificada |
 | Salida 1.b | `evidencias/pregunta_01/02_prueba_readfile.txt` | Verificada |
 | Salida 1.c | `evidencias/pregunta_01/03_verificacion_campos.txt` | Verificada |
-| Captura «Análisis del CSV 2021» | `evidencias/pregunta_01/01_analisis_csv.png` | Pendiente |
-| Captura «readFile con CP850 y UTF-8 en Windows» | `evidencias/pregunta_01/02_prueba_readfile.png` | Pendiente |
-| Captura «Verificación de 20 campos en a3.csv» | `evidencias/pregunta_01/03_verificacion_campos.png` | Pendiente |
-
+| Captura «Análisis del CSV 2021» (registro de la ejecución del 19/12/2026) | `evidencias/pregunta_01/01_analisis_csv.png` | Confirmada |
+| Captura «readFile con CP850 y UTF-8 en Windows» (registro de la ejecución de las 20:15) | `evidencias/pregunta_01/02_prueba_readfile.png` | Confirmada |
+| Captura «Verificación de 20 campos en a3.csv» (registro de la ejecución del 19/12/2026) | `evidencias/pregunta_01/03_verificacion_campos.png` | Confirmada |
 ### Incidencias
 
 - Tailscale instalado, pero la sesión quedó en la tailnet `unsaac.edu.pe` («Needs admin approval")
@@ -202,8 +201,9 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 | Intento 2 (error de origen) | `evidencias/software/07_instalacion_openssh_server_02.txt`, `08_verificacion_openssh_server_02.txt` | Verificada |
 | Intento 3 (instalación correcta) | `evidencias/software/07_instalacion_openssh_server_03.txt` | Verificada |
 | Verificación final y firewall | `evidencias/software/08_verificacion_openssh_server_03.txt` | Verificada |
-| Captura «Tailscale conectado a timoteo369.github con el nodo_01 visible» | `evidencias/software/05_tailscale_sshd.png` | Pendiente |
-| Captura «OpenSSH Server instalado y regla de firewall en el nodo 03» | `evidencias/software/08_verificacion_openssh_server.png` | Pendiente |
+| Captura «Tailscale conectado a timoteo369.github con el nodo_01 visible» (registro de la ejecución de las 21:10) | `evidencias/software/05_tailscale_sshd.png` | Confirmada |
+| Captura «OpenSSH Server instalado y regla de firewall en el nodo 03» (2 partes) | `evidencias/software/08_verificacion_openssh_server_01.png`, `08_verificacion_openssh_server_02.png` | Confirmada |
+| Captura «App de Tailscale conectada a timoteo369.github» | `evidencias/software/05_tailscale_app_conectado.png` | Confirmada |
 | Espacio en disco | evidencias/software/09_espacio_disco.txt | Verificada |
 
 ### Incidencias
@@ -248,9 +248,8 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 | Configuración sshd, firewall y huella | `evidencias/software/10_configuracion_sshd_firewall.txt` | Verificada |
 | Ping, intento 1 | `evidencias/software/06_tailscale_ping.txt` | Verificada |
 | Ping, intento 2 | `evidencias/software/06_tailscale_ping_02.txt` | Verificada |
-| Captura «sshd activo con acceso restringido al nodo_01» | `evidencias/software/10_configuracion_sshd_firewall.png` | Pendiente |
-| Captura «Conectividad Tailscale con el nodo_01» | `evidencias/software/06_tailscale_ping.png` | Pendiente |
-
+| Captura «sshd activo con acceso restringido al nodo_01» (2 partes) | `evidencias/software/10_configuracion_sshd_firewall_01.png`, `10_configuracion_sshd_firewall_02.png` | Confirmada |
+| Captura «Conectividad Tailscale con el nodo_01» | `evidencias/software/06_tailscale_ping.png` | Confirmada |
 ### Incidencias
 
 - Los primeros paquetes usaron el relé DERP de Miami antes de establecer conexión directa;
@@ -293,7 +292,7 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 |---|---|---|
 | Creación del usuario | `evidencias/software/11_usuario_fissal.txt` | Verificada |
 | Clave, permisos y corrección | `evidencias/software/12_authorized_keys_fissal.txt` | Verificada |
-| Captura «Clave del nodo_01 registrada para el usuario fissal» | `evidencias/software/12_authorized_keys_fissal.png` | Pendiente |
+| Captura «Clave del nodo_01 registrada para el usuario fissal» | `evidencias/software/12_authorized_keys_fissal.png` | Confirmada |
 
 ### Siguiente actividad
 
