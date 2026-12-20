@@ -14,7 +14,7 @@ Código: `nodos/nodo_04/Fissal.hs` (commit 351d62e); nodo_01 lo adoptó como `Fi
 | Escenario B, verificación | completada | unión = original, 0 pacientes repetidos | escenario_B/02 |
 | P5c periodo 2022 | completada | 184 reglas, 52 600 canastas, 0,850 s (-N8), 116 594 992 bytes | pregunta_05/01 |
 | Tailscale, SSH, SCP | completada | conexión probada por nodo_01 | software/02, 03 |
-| Copia a cuenta fissal | pendiente | `scripts/copiar_a_fissal.sh` | — |
+| Copia a cuenta fissal | completada | `.cnt` en `~/MD_Parcial/resultados/` y p0–p4 en `~/MD_Parcial/datos/particiones/`, comparados con `cmp`; acceso solo para fissal | `scripts/copiar_a_fissal.sh` |
 | Capturas PNG | completada | 11 PNG, verificados legibles; cada uno muestra un registro de ejecución anterior y lleva el nombre de su TXT | hardware, software, pregunta_01, escenario_A, escenario_B, pregunta_05 |
 | Escenario B, transferir y contar | pendiente (sesión conjunta) | esperar a1, a2, a3 y a5 `.p3` | — |
 
