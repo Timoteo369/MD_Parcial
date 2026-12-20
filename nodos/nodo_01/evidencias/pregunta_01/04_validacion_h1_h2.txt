@@ -1,0 +1,28 @@
+<interactive>:-15:48: warning: [GHC-63394] [-Wx-partial]
+    In the use of ‘head’
+    (imported from Prelude, but defined in GHC.Internal.List):
+    "This is a partial function, it throws an error on empty lists. Use pattern matching, 'Data.List.uncons' or 'Data.Maybe.listToMaybe' instead. Consider refactoring to use "Data.List.NonEmpty"."
+
+=== H1: Rangos de edad ===
+(0,"EDAD<18")
+(17,"EDAD<18")
+(18,"EDAD18-39")
+(39,"EDAD18-39")
+(40,"EDAD40-59")
+(59,"EDAD40-59")
+(60,"EDAD60+")
+(80,"EDAD60+")
+
+=== H2: Procesamiento de filas ===
+Cabecera rechazada:
+True
+Fila incompleta rechazada:
+True
+
+Primeras dos filas de datos:
+Edad: 70
+Items: ["G:PROSTATA","LIMA","S:CE","SEXO:M"]
+Categoria: EDAD60+
+Edad: 72
+Items: ["G:PROSTATA","LIMA","S:CE","SEXO:M"]
+Categoria: EDAD60+

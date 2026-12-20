@@ -1,0 +1,12 @@
+p0: 29979 atenciones, 5823 pacientes
+p1: 31768 atenciones, 5935 pacientes
+p2: 29433 atenciones, 5825 pacientes
+p3: 30522 atenciones, 5785 pacientes
+p4: 30900 atenciones, 5822 pacientes
+
+=== VALIDACION ===
+Atenciones totales: 152602
+Pacientes unicos: 29190
+Asignaciones hash incorrectas: 0
+Cruces de pacientes entre particiones: 0
+VALIDACION CORRECTA

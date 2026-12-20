@@ -904,3 +904,22 @@ Responsable: nodo_01.
 
 Pendiente: consolidar las restricciones de seguridad, preparar los
 directorios de trabajo, unificar Fissal.hs y ejecutar las preguntas 4 y 5.
+
+## 20/12/2026 — Validación experimental del nodo 01
+
+- Conectividad SSH/SCP previamente verificada con los cuatro nodos.
+- Preguntas 1.d, 2 y 3 validadas en el nodo coordinador.
+- Implementación común H1-H7 incorporada desde nodo_04, commit 351d62e.
+- Minería local: 130 973 canastas y 190 reglas.
+- N1: 6.291 s; N8: 2.946 s; aceleración: 2.1354.
+- Escenario A de referencia: 226 570 canastas y 172 reglas.
+- Escenario B de referencia: 130 973 canastas y 190 reglas.
+- Los resultados A/B de referencia corresponden a la simulación de William.
+- Conteo real del nodo 01: 29 190 canastas.
+- Particionamiento preliminar de a1.csv: 152 602 atenciones,
+  29 190 pacientes y cero cruces entre particiones.
+- Pregunta 5.c, periodo 2019: 136 reglas.
+- Entorno Haskell preparado y compilación verificada en los cinco equipos.
+- La desconexión del nodo 03 impidió completar su conteo remoto.
+- Pendiente: sesión distribuida definitiva con los cinco integrantes.
+- Cada integrante completará sus actividades individuales y evidencias.

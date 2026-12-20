@@ -1019,3 +1019,69 @@ Evidencias TXT y PNG:
 
 El resultado verifica la infraestructura de comunicacion,
 no la ejecucion computacional distribuida del examen.
+
+## 20/12/2026 — Desarrollo y validación experimental
+
+### Pregunta 1.d
+- H1 y H2 validados sobre a1.csv.
+- Rangos de edad, rechazo de cabecera y filas incompletas verificados.
+- Evidencia: pregunta_01/04_validacion_h1_h2.
+
+### Pregunta 2
+- mano.csv reconstruido a partir del enunciado.
+- 17 atenciones, 8 pacientes y 20 columnas.
+- Soporte mínimo: 0.375.
+- 24 reglas incluyendo región y 14 excluyendo región.
+- Resultados experimentales coherentes con el cálculo manual.
+- Evidencias: evidencias/pregunta_02/.
+
+### Pregunta 3
+- Procesamiento local de los cinco CSV: 2 201 746 atenciones.
+- 130 973 canastas, 24 ítems distintos y 190 reglas.
+- N1: 6.291 s; maximum residency: 527560064 bytes.
+- N8: 2.946 s; maximum residency: 605097200 bytes.
+- Aceleración: 2.1354.
+- Fracción paralelizable estimada mediante Amdahl: 60.77 %.
+- Las 190 reglas coinciden en ambas ejecuciones.
+- Evidencias: evidencias/pregunta_03/.
+
+### Código común
+- Incorporada en Fissal.hs la implementación H1-H7 del nodo 04.
+- Referencia de origen: commit 351d62e.
+- Código idéntico al utilizado en las pruebas verificadas.
+- Sin funciones undefined pendientes.
+
+### Pregunta 4 — Escenario A
+- Conteo real del nodo 01: 29 190 canastas.
+- Tiempo elapsed: 0.327 s.
+- Conteo remoto real del nodo 02: 42 336 canastas, 1.750 s.
+- Fusión de los conteos de referencia de William:
+  226 570 canastas y 172 reglas.
+- Tiempo de fusión de referencia: 0.015 s.
+- Pendiente: completar y reunir los cinco conteos reales.
+
+### Pregunta 4 — Escenario B
+- Fusión de conteos simulados de William:
+  130 973 canastas y 190 reglas.
+- Coincidencia exacta con las reglas de la pregunta 3.
+- Tiempo de fusión de referencia: 0.013 s.
+- Particionamiento preliminar real de a1.csv en cinco partes.
+- Tiempo elapsed: 0.296 s.
+- 152 602 atenciones y 29 190 pacientes conservados.
+- Tamaño total de las particiones: 45 758 830 bytes.
+- Asignaciones hash incorrectas: 0.
+- Cruces de pacientes entre particiones: 0.
+- Pendiente: intercambio y procesamiento distribuido definitivo.
+
+### Pregunta 5.c — Periodo 2019
+- 29 190 canastas, 24 ítems y 136 reglas.
+- Tiempo elapsed: 0.452 s.
+- Maximum residency: 43426264 bytes.
+- Regla de mayor lift: EDAD<18 -> G:LEUCEMIA.
+- Soporte: 0.0247; confianza: 0.7382; lift: 10.75.
+
+### Siguiente actividad
+- Revisar los avances publicados por los cuatro integrantes.
+- Coordinar la ejecución definitiva en cinco computadoras físicas.
+- Medir partición, transferencia, conteo y fusión.
+- Consolidar las respuestas y el informe final.

@@ -1,0 +1,19 @@
+=== Archivos generados ===
+-rw-r--r-- 1 timoteo timoteo 8,6M dic 20 01:28 datos/particiones/a1.csv.p0
+-rw-r--r-- 1 timoteo timoteo 9,2M dic 20 01:28 datos/particiones/a1.csv.p1
+-rw-r--r-- 1 timoteo timoteo 8,5M dic 20 01:28 datos/particiones/a1.csv.p2
+-rw-r--r-- 1 timoteo timoteo 8,8M dic 20 01:28 datos/particiones/a1.csv.p3
+-rw-r--r-- 1 timoteo timoteo 8,8M dic 20 01:28 datos/particiones/a1.csv.p4
+=== Cantidad de filas ===
+   29979 datos/particiones/a1.csv.p0
+   31768 datos/particiones/a1.csv.p1
+   29433 datos/particiones/a1.csv.p2
+   30522 datos/particiones/a1.csv.p3
+   30900 datos/particiones/a1.csv.p4
+  152602 total
+=== Tamanos exactos ===
+datos/particiones/a1.csv.p0 8971268 bytes
+datos/particiones/a1.csv.p1 9562719 bytes
+datos/particiones/a1.csv.p2 8826166 bytes
+datos/particiones/a1.csv.p3 9179091 bytes
+datos/particiones/a1.csv.p4 9219586 bytes
