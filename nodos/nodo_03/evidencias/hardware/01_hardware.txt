@@ -1,0 +1,42 @@
+﻿Fecha: 19/12/2026 19:46:46
+=== Sistema operativo
+
+
+Caption        : Microsoft Windows 11 Pro
+Version        : 10.0.26300
+BuildNumber    : 26300
+OSArchitecture : 64 bits
+
+
+
+=== Procesador
+
+
+Name                      : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+NumberOfCores             : 4
+NumberOfLogicalProcessors : 8
+MaxClockSpeed             : 2803
+
+
+
+=== Memoria
+RAM total (bytes): 12657680384
+RAM libre (bytes): 2995716096
+=== Almacenamiento
+
+
+FriendlyName : NVMe INTEL SSDPEKNW512GZL
+MediaType    : SSD
+Size         : 512110190592
+
+
+
+
+
+Usado(bytes) : 473218506752
+Libre(bytes) : 37601652736
+
+
+
+nproc equivalente: 8
+

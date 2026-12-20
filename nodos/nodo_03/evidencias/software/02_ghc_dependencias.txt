@@ -1,0 +1,37 @@
+﻿Fecha: 19/12/2026 19:51:29
+Commit: a652f1f
+=== Versiones
+The Glorious Glasgow Haskell Compilation System, version 9.10.3
+cabal-install version 3.16.1.0 
+compiled using version 3.16.1.0 of the Cabal library (in-tree)
+The GHCup Haskell installer, version 0.2.7.0
+=== Paquetes visibles
+ghc-pkg : ghc-pkg-9.10.3.exe: command-line syntax error
+En línea: 10 Carácter: 3
++   ghc-pkg list bytestring containers deepseq parallel
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ghc-pkg-9.10.3....ne syntax error:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+For usage information see 'ghc-pkg-9.10.3.exe --help'.
+=== Compilacion prueba de dependencias
+Loaded package environment from C:\Users\aracely\AppData\Roaming\ghc\x86_64-mingw32-9.10.3\environments\default
+[1 of 2] Compiling Main             ( nodos\nodo_01\evidencias\software\03_prueba_dependencias.hs, C:\Users\aracely\AppData\Local\Temp\md_nodo03\deps\Main.o )
+[2 of 2] Linking C:\\Users\\aracely\\AppData\\Local\\Temp\\md_nodo03\\prueba_dependencias.exe
+codigo de salida: 0
+=== Compilacion prueba parallel
+Loaded package environment from C:\Users\aracely\AppData\Roaming\ghc\x86_64-mingw32-9.10.3\environments\default
+[1 of 2] Compiling Main             ( nodos\nodo_01\evidencias\software\03_prueba_parallel.hs, C:\Users\aracely\AppData\Local\Temp\md_nodo03\par\Main.o )
+[2 of 2] Linking C:\\Users\\aracely\\AppData\\Local\\Temp\\md_nodo03\\prueba_parallel.exe
+codigo de salida: 0
+=== Ejecucion -N1
+deepseq: evaluacion profunda comprobada
+Capacidades RTS: 1
+OK: base, bytestring, containers y deepseq
+OK: parallel y deepseq; capacidades RTS: 1
+=== Ejecucion -N8
+deepseq: evaluacion profunda comprobada
+Capacidades RTS: 8
+OK: base, bytestring, containers y deepseq
+OK: parallel y deepseq; capacidades RTS: 8
+

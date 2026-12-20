@@ -1,0 +1,29 @@
+# Configuración del nodo 03
+
+Responsable: Aracely Fiorela Corampa Palacios. Trabajadora, periodo 2021 (`a3.csv`).
+Actualización: 19/12/2026, 19:46 (UTC-05:00). Rama: `nodo-03`.
+Commit de referencia: `a652f1f`.
+Estado: **hardware verificado**; GHC, dependencias, Tailscale y SSH pendientes.
+
+## Características verificadas
+
+| Componente | Resultado |
+|---|---|
+| Sistema | Microsoft Windows 11 Pro, versión 10.0.26300 (build 26300), 64 bits |
+| Procesador | 11th Gen Intel Core i7-1165G7 @ 2.80 GHz; 4 núcleos físicos, 8 lógicos |
+| RAM total | 12 657 680 384 bytes (11,79 GiB) |
+| RAM libre al medir | 2 995 716 096 bytes (2,79 GiB), 19/12/2026 19:46:46 |
+| Almacenamiento | NVMe INTEL SSDPEKNW512GZL, SSD, 512 110 190 592 bytes |
+| Unidad C: | 473 218 506 752 bytes usados; 37 601 652 736 bytes libres (35,02 GiB) |
+| Núcleos para `+RTS -N` | 8 (`NUMBER_OF_PROCESSORS`) |
+| GHC / Cabal | GHC 9.10.3; cabal-install 3.16.1.0; GHCup 0.2.7.0 (instalado con GHCup) |
+| Dependencias | base 4.20.2.0; bytestring 0.12.2.0; containers 0.7; deepseq 1.5.0.0; parallel 3.3.0.0 (cabal store) |
+| Tailscale / SSH / SCP | Pendiente |
+
+Fuente: [salida original del hardware](evidencias/hardware/01_hardware.txt).
+En el entorno de GHC de este nodo solo están expuestos base, parallel y monad-par; la compilación
+requiere `-package bytestring -package containers -package deepseq -package parallel`, igual que en el nodo_01.
+Fuentes: [pruebas de dependencias](evidencias/software/02_ghc_dependencias.txt),
+[versiones de paquetes](evidencias/software/03_versiones_paquetes.txt).
+
+La RAM libre varía con el uso; se volverá a medir antes de las ejecuciones del examen.

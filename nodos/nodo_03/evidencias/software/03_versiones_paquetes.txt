@@ -1,0 +1,13 @@
+﻿Fecha: 19/12/2026 19:53:25
+base-4.20.2.0
+bytestring-0.12.2.0
+containers-0.7
+deepseq-1.5.0.0
+=== Entorno de paquetes (incluye parallel instalado con cabal)
+clear-package-db
+global-package-db
+package-db C:\cabal\store\ghc-9.10.3-b42a\package.db
+package-id base-4.20.2.0-39f9
+package-id monad-par-0.3.6-bde2e0e67edf25d0cb1d2ed9868caa9ca30dad1e
+package-id parallel-3.3.0.0-f85f18c87a08e8b209ca81cca964ab5f3dd86900
+
