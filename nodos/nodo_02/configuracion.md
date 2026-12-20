@@ -15,7 +15,7 @@ Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Serve
 | Almacenamiento | WDC PC SN530 SDBPNPZ-512G-1006 (512 105 932 800 bytes) |
 | Espacio del proyecto (`C:\`) | 357 483 769 856 bytes totales; 130 843 365 376 bytes disponibles (~121,86 GiB) |
 | Git | `git version 2.52.0.windows.1` |
-| OpenSSH | Cliente (`ssh.exe`, `scp.exe`) y servidor **`sshd`** (OpenSSH Preview `10.4.0.0`, `Running`, inicio automático, TCP/22 `Listen` en `0.0.0.0` y `::`, regla firewall `OpenSSH-Server-In-TCP` habilitada, `127.0.0.1:22` `TcpTestSucceeded: True`) |
+| OpenSSH | Cliente (`ssh.exe`, `scp.exe`) y servidor **`sshd`** (OpenSSH Preview `10.4.0.0`, `Running`, inicio automático, TCP/22 `Listen` en `0.0.0.0` y `::`, `127.0.0.1:22` `TcpTestSucceeded: True`). Regla firewall `OpenSSH-Server-In-TCP` habilitada y restringida a `LocalAddress 100.89.203.74` ← `RemoteAddress 100.70.28.76`; regla duplicada `OpenSSH SSH Server Preview (sshd)` deshabilitada (`Enabled: False`). Usuario Windows: `desktop-5ae5ug5\user`. |
 | Python | `python.exe` (Python 3.11) |
 | GHC / Cabal | GHC 9.10.3; cabal-install 3.16.1.0 (instalado vía GHCup en `C:\ghcup`) |
 | Dependencias | `base-4.20.2.0`; `bytestring-0.12.2.0`; `containers-0.7`; `deepseq-1.5.0.0`; `parallel-3.3.0.0` |
@@ -27,4 +27,5 @@ Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Serve
 - [Verificación de GHC, Cabal y dependencias](evidencias/software/02_ghc_paquetes.txt)
 - [Instalación y estado de Tailscale](evidencias/software/04_conectividad.txt)
 - [Instalación y verificación de OpenSSH Server (sshd)](evidencias/software/05_openssh_server.txt)
+- [Restricción de firewall SSH a IPs de Tailscale](evidencias/software/06_firewall_ssh_tailscale.txt)
 - [Inventario de hardware y sistema operativo](evidencias/hardware/01_hardware.txt)

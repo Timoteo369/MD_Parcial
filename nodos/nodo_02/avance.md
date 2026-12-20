@@ -100,3 +100,22 @@ Coordinar con `nodo_01` y los demás integrantes la visibilidad de pares en Tail
 ### Siguiente actividad
 
 Coordinar con `nodo_01` la prueba de autenticación SSH/SCP entre equipos y el avance del apartado `1(d)` (`Fissal.hs`).
+
+## 19/12/2026, 21:18 (UTC-05:00) — Restricción de firewall SSH a Tailscale
+
+- Estado: **completada** (regla `OpenSSH-Server-In-TCP` restringida a `100.89.203.74` ← `100.70.28.76` y regla duplicada deshabilitada).
+
+### Resultados verificados
+
+- `OpenSSH-Server-In-TCP`: `Enabled = True`, `LocalAddress = 100.89.203.74`, `RemoteAddress = 100.70.28.76`.
+- `{6E616368-04ED-4240-9352-8167D72ED5D2}` (`OpenSSH SSH Server Preview (sshd)`): `Enabled = False`.
+- `sshd` (`Running`, `Automatic`) y `Tailscale` (`Running`, `Automatic`); TCP/22 en `Listen` en `::` y `0.0.0.0`.
+- `whoami`: `desktop-5ae5ug5\user`.
+
+### Evidencias generadas
+
+- `nodos/nodo_02/evidencias/software/06_firewall_ssh_tailscale.txt`
+
+### Siguiente actividad
+
+Esperar prueba de conexión SSH/SCP desde `nodo-01` (`100.70.28.76`) hacia `user@100.89.203.74`.
