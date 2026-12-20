@@ -1,0 +1,10 @@
+# nodo_04 | 2026-12-19 20:11:43
+$ tailscale switch --list
+ID Tailnet
+9b04 timoteo369.github
+$ tailscale ip -4
+<IP nodo_04>
+$ tailscale status
+<IP nodo_04>  macbook-air-hector  <cuenta>  macOS  -  
+$ nc -z <ip propia> 22
+Connection to <IP nodo_04> port 22 [tcp/ssh] succeeded!

@@ -1,0 +1,18 @@
+# nodo_04 | 2026-12-20 08:46:58 | codigo nodos/nodo_04/Fissal.hs (351d62e) | 8 nucleos
+$ python3 -I nodos/nodo_04/scripts/verificar_particiones.py datos/raw/a4.csv datos/particiones
+origen: filas 513130 bytes 154221031
+lineas con comillas 12186 | con ; dentro de comillas 0 | con comillas impares 0
+campos por linea {20: 513131}
+p0: filas 103562 bytes 30989599 pacientes 10517 filas_mal_asignadas 0 filas_sin_20_campos 0
+p1: filas 102234 bytes 30612524 pacientes 10631 filas_mal_asignadas 0 filas_sin_20_campos 0
+p2: filas 101679 bytes 30492803 pacientes 10441 filas_mal_asignadas 0 filas_sin_20_campos 0
+p3: filas 102163 bytes 30648703 pacientes 10308 filas_mal_asignadas 0 filas_sin_20_campos 0
+p4: filas 103492 bytes 30964041 pacientes 10703 filas_mal_asignadas 0 filas_sin_20_campos 0
+union de partes = origen (mismas filas y repeticiones): OK
+pacientes 52600 | pacientes en mas de una parte: 0
+$ shasum -a 256 (partes)
+2c5be3da6e4101f121b2fff937babee3c5138fc3b514c89422cd5886b5fddb76  a4.csv.p0
+878b35704925c964bae56eba53900ee3c31b06bf414012bb04eb38537836a460  a4.csv.p1
+4c30f1366e6295a34315a6a5ba525331715163e4f118867884c33c8ad3f23001  a4.csv.p2
+90a9e1c58fb6b3c527f2f5e0a079995de98b5cefa43a070d1b41a89140ed611b  a4.csv.p3
+3c1f4f44b2c23aa00a79bc73a4305844e1f49dcf0a1b0f606913146dcba5e210  a4.csv.p4

@@ -1,21 +1,30 @@
-# Avance nodo_04 — 2026-12-19
+# Avance nodo_04 — actualizado 2026-12-20
 
-`Fissal.hs` de la raíz no se modificó. Las ejecuciones usaron `nodos/nodo_04/Fissal.hs` (H1–H7 completos), **propuesta pendiente de que nodo_01 la apruebe** como versión común.
-
-Compilación desde la raíz: `ghc -O2 -threaded -rtsopts nodos/nodo_04/Fissal.hs -o Fissal`
+Código: `nodos/nodo_04/Fissal.hs` (commit 351d62e); nodo_01 lo adoptó como `Fissal.hs` raíz.
 
 | Actividad | Estado | Resultado | Evidencia (en evidencias/) |
 |---|---|---|---|
-| P1a análisis de a4.csv | completada | 513 130 filas, 52 600 pacientes, 2021-07-14 a 2022-12-30, 37 135 fuera de 2022 | pregunta_01/01_analisis_csv.txt |
-| P1b readFile | completada | 513 131 líneas, sin error en ambas configuraciones | pregunta_01/02_readfile_string.txt |
-| P1c 20 campos | completada | las 513 130 filas tienen 20 | pregunta_01/01_analisis_csv.txt |
-| P1d fila | completada | cabecera Nothing; dos filas válidas | pregunta_01/03_fila_dos_primeras.txt |
-| Escenario A, contar | completada | 52 600 canastas, 0,79 s; `cnt/escenario_A/nodo_04.cnt` idéntico al simulado por nodo_05 | escenario_A/01_contar_nodo_04.txt |
-| Escenario B, particionar 5 | completada | 0,61 s; partes en datos/particiones/ (locales) | escenario_B/01_particionar_nodo_04.txt |
-| Escenario B, transferir y contar | bloqueada | falta Tailscale/SSH y las partes de los otros nodos | — |
+| P1a análisis | completada | 513 130 filas, 52 600 pacientes, 2021-07-14 a 2022-12-30, 37 135 fuera de 2022 | pregunta_01/01 |
+| P1b readFile | completada | 513 131 líneas, sin error | pregunta_01/02 |
+| P1c campos y `;` | completada | 20 campos; 0 líneas con `;` entre comillas | pregunta_01/04 |
+| P1d fila | completada | cabecera Nothing y dos filas (documento ocultado) | pregunta_01/03 |
+| H3–H7 | completada | ver explicacion_H3_H7.md | — |
+| Escenario A | completada | 52 600 canastas, 0,786 s, 133 374 832 bytes de residency; .cnt recalculado e idéntico | escenario_A/01 |
+| Escenario B, particionar 5 | completada | 0,610 s, 157 816 bytes de residency; p3 reservada para este nodo | escenario_B/01 |
+| Escenario B, verificación | completada | unión = original, 0 pacientes repetidos | escenario_B/02 |
+| P5c periodo 2022 | completada | 184 reglas, 52 600 canastas, 0,850 s (-N8), 116 594 992 bytes | pregunta_05/01 |
+| Tailscale, SSH, SCP | completada | conexión probada por nodo_01 | software/02, 03 |
+| Copia a cuenta fissal | pendiente | `scripts/copiar_a_fissal.sh` | — |
+| Capturas PNG | pendiente | `scripts/capturar.sh` | — |
+| Escenario B, transferir y contar | pendiente (sesión conjunta) | esperar a1, a2, a3 y a5 `.p3` | — |
 
-## Pendiente
-- Capturas PNG: ninguna tomada todavía.
-- Instalar Tailscale y activar Sesión remota.
-- Enviar a4.csv.p0→nodo_01, p1→nodo_02, p2→nodo_03, p4→nodo_05; p3 se queda aquí.
-- Con las 5 partes `.p3`: `./Fissal contar nodos/nodo_04/cnt/escenario_B/nodoB_04.cnt <5 partes>`
+| Parte (datos/particiones/) | Bytes | Filas | Destino |
+|---|---|---|---|
+| a4.csv.p0 | 30 989 599 | 103 562 | nodo_01 |
+| a4.csv.p1 | 30 612 524 | 102 234 | nodo_02 |
+| a4.csv.p2 | 30 492 803 | 101 679 | nodo_03 |
+| a4.csv.p3 | 30 648 703 | 102 163 | se queda (nodo_04) |
+| a4.csv.p4 | 30 964 041 | 103 492 | nodo_05 |
+
+Cuando lleguen las partes, como `fissal` en `~/MD_Parcial`:
+`./Fissal contar resultados/nodoB_04.cnt datos/particiones/a{1,2,3,4,5}.csv.p3`

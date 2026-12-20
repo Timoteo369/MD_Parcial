@@ -1,5 +1,5 @@
 # nodo_04 | 2026-12-19 18:05:26 | base a652f1f + nodos/nodo_04/Fissal.hs | 8 nucleos
 $ ghc -e: fila sobre la cabecera y las dos primeras filas
 Nothing
-Just ("100004FISC6B4AAFAB94EA1D77D",58,["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"])
-Just ("100004FISC6B4AAFAB94EA1D77D",58,["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"])
+Just ("<documento>",58,["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"])
+Just ("<documento>",58,["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"])

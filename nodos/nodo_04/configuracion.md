@@ -7,7 +7,7 @@
 | Memoria | 8 GB |
 | GHC / cabal | 9.14.1 / 3.18.2.0 |
 | parallel, deepseq, containers, bytestring | instalados (`cabal install --lib`) |
-| Tailscale | **pendiente** (no instalado) |
-| SSH (Sesión remota) | **pendiente** (desactivada) |
+| Tailscale | 1.106.7, red timoteo369.github, conectado (20/12) |
+| SSH (Sesión remota) | activada solo para `fissal` (cuenta estándar); SSH y SCP probados por nodo_01 |
 
-Salidas: `evidencias/hardware/01_hardware.txt` y `evidencias/software/01_entorno.txt`.
+Salidas: `evidencias/hardware/01_hardware.txt` y `evidencias/software/` (01 es el estado inicial; 03, el actual).
