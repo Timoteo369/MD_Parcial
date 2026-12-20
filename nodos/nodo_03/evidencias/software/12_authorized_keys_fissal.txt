@@ -1,0 +1,19 @@
+﻿Fecha: 19/12/2026 22:48:28
+=== Perfil de fissal
+Existe C:\Users\fissal: True
+=== Registro de la clave publica del nodo_01
+archivo procesado: C:\Users\fissal\.ssh\authorized_keys
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+archivo procesado: C:\Users\fissal\.ssh\authorized_keys
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+=== Verificacion
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGnQO9wegj6n60qN7NmCHIE6xy6Qqmi48EGCyIP5N7K5 FISSAL-nodo-01
+C:\Users\fissal\.ssh\authorized_keys NT AUTHORITY\SYSTEM:(F)
+                                     BUILTIN\Administradores:(F)
+                                     DESKTOP-BGDBMJQ\fissal:(F)
+
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+DESKTOP-BGDBMJQ\fissal
+=== Cuenta aracely sin authorized_keys (correccion)
+False
+

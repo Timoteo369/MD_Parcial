@@ -1,0 +1,25 @@
+﻿Fecha: 19/12/2026 21:10:33
+=== tailscale status
+100.71.234.16  desktop-bgdbmjq  Aracely271004@  windows  -  
+100.70.28.76   tesla369         Timoteo369@     linux    -  
+=== tailscale ip -4
+100.71.234.16
+=== Get-Service sshd
+Get-Service : No se encuentra ningún servicio con el nombre 'sshd'.
+En línea: 9 Carácter: 3
++   Get-Service sshd | Format-List Name, Status, StartType
++   ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sshd:String) [Get-Service], ServiceCommandException
+    + FullyQualifiedErrorId : NoServiceFoundForGivenName,Microsoft.PowerShell.Commands.GetServiceCommand
+ 
+=== Puerto 22 en escucha
+Get-NetTCPConnection : Consulta CIM para instancias de la clase ROOT/StandardCimv2/MSFT_NetTCPConnection en el 
+servidor CIM : SELECT * FROM MSFT_NetTCPConnection  WHERE ((LocalPort = 22)) AND ((State = 2)) no encontró objetos 
+MSFT_NetTCPConnection que coincidan. Compruebe los parámetros de consulta e inténtelo de nuevo.
+En línea: 11 Carácter: 3
++   Get-NetTCPConnection -LocalPort 22 -State Listen
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (MSFT_NetTCPConnection:String) [Get-NetTCPConnection], CimJobException
+    + FullyQualifiedErrorId : CmdletizationQuery_NotFound,Get-NetTCPConnection
+ 
+

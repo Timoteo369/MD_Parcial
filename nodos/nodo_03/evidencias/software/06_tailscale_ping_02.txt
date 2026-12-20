@@ -1,0 +1,11 @@
+﻿Fecha: 19/12/2026 22:26:35
+=== tailscale status
+100.71.234.16  desktop-bgdbmjq  Aracely271004@  windows  -  
+100.70.28.76   tesla369         Timoteo369@     linux    -  
+=== tailscale ping tesla369
+pong from tesla369 (100.70.28.76) via DERP(mia) in 288ms
+pong from tesla369 (100.70.28.76) via DERP(mia) in 283ms
+pong from tesla369 (100.70.28.76) via DERP(mia) in 280ms
+pong from tesla369 (100.70.28.76) via DERP(mia) in 233ms
+pong from tesla369 (100.70.28.76) via 181.176.82.247:41641 in 189ms
+

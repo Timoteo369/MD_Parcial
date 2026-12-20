@@ -1,0 +1,37 @@
+﻿Fecha: 19/12/2026 22:11:36
+=== Estado de OpenSSH
+
+Name                          State
+----                          -----
+OpenSSH.Client~~~~0.0.1.0 Installed
+OpenSSH.Server~~~~0.0.1.0 Installed
+
+
+
+
+Name      : sshd
+Status    : Stopped
+StartType : Manual
+
+
+
+=== Regla de firewall creada por la instalacion
+
+
+Name      : OpenSSH-Server-In-TCP
+Enabled   : True
+Direction : Inbound
+Action    : Allow
+Profile   : Private
+
+
+
+
+
+RemoteAddress : Any
+
+
+
+=== Puerto 22 en escucha
+(sin resultados = nada escucha en el puerto 22)
+

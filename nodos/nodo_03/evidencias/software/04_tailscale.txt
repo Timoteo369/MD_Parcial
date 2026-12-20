@@ -1,0 +1,12 @@
+﻿Fecha: 19/12/2026 20:41:55
+=== Version
+1.106.6
+  tailscale commit: 30c547a207dbbdf5bf197462c568a952e7c75c9a
+  long version: 1.106.6-1-t30c547a20-g232ccd588
+  other commit: 232ccd5886784efbeb6ea46d595b5a93592a6671
+  go version: go1.27.4 (tailscale/go ee69129234)
+=== IP Tailscale de este nodo
+100.71.234.16
+=== Equipos de la tailnet
+100.71.234.16  desktop-bgdbmjq  Aracely271004@  windows  -  
+

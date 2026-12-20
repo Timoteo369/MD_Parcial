@@ -1,0 +1,22 @@
+﻿Fecha: 19/12/2026 21:19:22
+Ejecutando como administrador: True
+=== Paso 1: estado inicial de OpenSSH
+
+Name                           State
+----                           -----
+OpenSSH.Client~~~~0.0.1.0  Installed
+OpenSSH.Server~~~~0.0.1.0 NotPresent
+
+
+=== Paso 2: instalacion de OpenSSH Server
+Add-WindowsCapability : The source files could not be found.
+Use the "Source" option to specify the location of the files that are required to restore the feature. For more 
+information on specifying a source location, see https://go.microsoft.com/fwlink/?LinkId=243077.
+
+En línea: 8 Carácter: 3
++   Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Add-WindowsCapability], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.AddWindowsCapabilityCommand
+ 
+

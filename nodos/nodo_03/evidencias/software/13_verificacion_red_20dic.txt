@@ -1,0 +1,50 @@
+﻿Fecha: 20/12/2026 05:45:39
+=== Tailscale
+100.71.234.16
+100.71.234.16  desktop-bgdbmjq  Aracely271004@  windows  -                          
+100.70.28.76   tesla369         Timoteo369@     linux    offline, last seen 4h ago  
+=== Ping al nodo_01
+ping "100.70.28.76" timed out
+ping "100.70.28.76" timed out
+ping "100.70.28.76" timed out
+tailscale : no reply
+En línea: 7 Carácter: 3
++   tailscale ping -c 3 tesla369
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (no reply:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+=== Servicio sshd
+
+
+Name      : sshd
+Status    : Running
+StartType : Automatic
+
+
+
+=== Puerto 22
+
+LocalAddress LocalPort  State
+------------ ---------  -----
+::                  22 Listen
+0.0.0.0             22 Listen
+
+
+=== Regla de firewall (sin modificar)
+
+
+Name    : OpenSSH-Server-In-TCP
+Enabled : True
+Profile : Any
+Action  : Allow
+
+
+
+
+LocalAddress  RemoteAddress
+------------  -------------
+100.71.234.16 100.70.28.76 
+
+
+

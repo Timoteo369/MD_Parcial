@@ -1,0 +1,36 @@
+﻿Fecha: 19/12/2026 22:08:24 (despues de reiniciar)
+Ejecutando como administrador: True
+=== Estado antes del reintento
+
+Name                          State
+----                          -----
+OpenSSH.Client~~~~0.0.1.0 Installed
+OpenSSH.Server~~~~0.0.1.0    Staged
+
+
+=== Reintento de instalacion
+
+
+Path          : 
+Online        : True
+RestartNeeded : False
+
+=== Estado despues del reintento
+
+
+
+Name                          State
+----                          -----
+OpenSSH.Client~~~~0.0.1.0 Installed
+OpenSSH.Server~~~~0.0.1.0 Installed
+
+
+
+
+Name      : sshd
+Status    : Stopped
+StartType : Manual
+
+
+
+

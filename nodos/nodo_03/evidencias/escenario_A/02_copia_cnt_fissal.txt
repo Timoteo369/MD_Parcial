@@ -1,0 +1,29 @@
+﻿Fecha: 20/12/2026 09:12:09
+Ejecutando como administrador: True
+Existe C:\Users\fissal\MD_Parcial: True
+=== Origen
+
+
+Hash : A2A3FEF43B96E813C10C931AD190151F3D77AAA5AC03D109B2B4F85666DE0A3C
+Path : C:\Users\aracely\MD_Parcial\MD_Parcial\resultados\pregunta_04\escenario_A\nodo_03.cnt
+
+
+
+=== Destino
+
+
+Hash : A2A3FEF43B96E813C10C931AD190151F3D77AAA5AC03D109B2B4F85666DE0A3C
+Path : C:\Users\fissal\MD_Parcial\resultados\nodo_03.cnt
+
+
+
+Hashes identicos: True
+Tamano destino (bytes): 7066
+Primera linea: N;39358
+=== Permisos del destino (fissal debe poder leerlo)
+C:\Users\fissal\MD_Parcial\resultados\nodo_03.cnt NT AUTHORITY\SYSTEM:(F)
+                                                  BUILTIN\Administradores:(F)
+                                                  DESKTOP-BGDBMJQ\fissal:(F)
+
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+

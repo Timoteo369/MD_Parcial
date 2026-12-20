@@ -1,0 +1,22 @@
+﻿Fecha: 20/12/2026 05:50:33
+=== Origen: commit 351d62e, nodos/nodo_04/Fissal.hs
+Objeto Git del origen:    5931b44805548761fb686f5605e3de5aa4f62ae3
+Objeto Git en nodo-01:    5931b44805548761fb686f5605e3de5aa4f62ae3
+Objeto Git de la copia:   5931b44805548761fb686f5605e3de5aa4f62ae3
+SHA-256 de la copia:      00C15DB340E709F84F75A52B211C83148C109096950A5BB4A3753785178699E8
+Tamano (bytes):           8413
+Huecos 'undefined':       0
+=== Modulos importados
+import qualified Data.ByteString.Char8 as B
+import qualified Data.ByteString.Lazy.Char8 as L
+import qualified Data.Map.Strict as M
+import qualified Data.Set as S
+import Control.DeepSeq (NFData (..))
+import Control.Parallel.Strategies (parMap, rdeepseq)
+import Data.Char (ord)
+import Data.List (sortBy, tails, foldl')
+import Data.Ord (comparing, Down (..))
+import System.Environment (getArgs)
+import System.IO
+import Text.Printf (printf, hPrintf)
+

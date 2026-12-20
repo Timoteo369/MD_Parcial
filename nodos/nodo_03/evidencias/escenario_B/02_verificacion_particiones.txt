@@ -1,0 +1,37 @@
+﻿Fecha: 20/12/2026 06:43:03
+=== Particiones de a3.csv (5 partes, por hash de paciente)
+
+Parte    Bytes Filas Pacientes
+-----    ----- ----- ---------
+p0    23567788 78369      7811
+p1    24145962 80287      7900
+p2    24369049 81085      7845
+p3    24156195 80424      7806
+p4    24372703 81294      7996
+
+
+
+
+Parte  : p0
+SHA256 : 5E162CDFEC2D75A805A6E16AD08B95AE1FCD864C4B15B3842667B80564E5C185
+
+Parte  : p1
+SHA256 : B0587028F92B579A0D9588F301CB4E8F08AC6B2D506DC09B4D43E18BEFF3ED5D
+
+Parte  : p2
+SHA256 : CAE97A5C75E0266D6F288B8F5BE09A2AE2E84D468326F4CC662575E02B12E7B3
+
+Parte  : p3
+SHA256 : 3393A94A16D56E1D192FFA0D966745122D5DDD65190A7F844CFC96282876885A
+
+Parte  : p4
+SHA256 : 9B0B307B6E6CBD174246770F2A81B52DA366FA933DD26D2C3C7F22B7BF718D62
+
+
+
+Total filas en las partes: 401459  (atenciones validas en a3.csv: 401459)
+Total bytes en las partes: 120611697
+Pacientes distintos en total: 39358  (canastas del escenario A: 39358)
+Pacientes presentes en mas de una parte: 0
+Parte reservada para nodo_03: p2
+

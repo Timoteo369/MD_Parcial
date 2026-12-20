@@ -1,0 +1,18 @@
+﻿Fecha: 19/12/2026 21:45:17
+=== Paso 3: estado final de OpenSSH
+
+Name                          State
+----                          -----
+OpenSSH.Client~~~~0.0.1.0 Installed
+OpenSSH.Server~~~~0.0.1.0    Staged
+
+
+Get-Service : No se encuentra ningún servicio con el nombre 'sshd'.
+En línea: 5 Carácter: 3
++   Get-Service sshd | Format-List Name, Status, StartType
++   ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sshd:String) [Get-Service], ServiceCommandException
+    + FullyQualifiedErrorId : NoServiceFoundForGivenName,Microsoft.PowerShell.Commands.GetServiceCommand
+ 
+=== Regla de firewall creada por la instalacion
+
