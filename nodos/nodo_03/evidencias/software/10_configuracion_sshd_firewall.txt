@@ -1,0 +1,39 @@
+﻿Fecha: 19/12/2026 22:22:40
+Ejecutando como administrador: True
+=== Paso 1: restringir firewall
+codigo: True
+=== Paso 2: activar sshd
+=== Paso 3: verificacion
+
+
+Name    : OpenSSH-Server-In-TCP
+Enabled : True
+Profile : Any
+Action  : Allow
+
+
+
+
+LocalAddress  RemoteAddress
+------------  -------------
+100.71.234.16 100.70.28.76 
+
+
+
+
+Name      : sshd
+Status    : Running
+StartType : Automatic
+
+
+
+
+LocalAddress LocalPort  State
+------------ ---------  -----
+::                  22 Listen
+0.0.0.0             22 Listen
+
+
+=== Paso 4: huella del servidor
+256 SHA256:dmZ/08P8Q6X7EIV3BLHzyp0X53m9xSE3XmV5+zU8MEY system@DESKTOP-BGDBMJQ (ED25519)
+

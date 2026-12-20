@@ -214,4 +214,50 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 
 ### Siguiente actividad
 
-`tailscale ping` al nodo_01 y configuración del acceso SSH restringido según el coordinador.
+
+## Registro 006 — 19/12/2026 22:26 (UTC-05:00)
+
+- Actividad: activación de OpenSSH Server con acceso restringido y prueba de conectividad con el nodo_01.
+- Estado: completada; autenticación SSH y transferencia SCP pendientes (las realizará el coordinador).
+- Commit de referencia: `820cedc`.
+
+### Actividades y resultados verificados
+
+**Corrección de evidencia**
+- El archivo `07_insta` (nombre truncado) se renombró a
+  `07_instalacion_openssh_server_03_sin_elevacion.txt`. Contiene un intento de las 22:05:45, posterior al
+  reinicio, ejecutado sin privilegios de administrador («requiere elevación»). Contenido sin modificar.
+
+**Configuración de sshd y firewall** (22:22:40, administrador, según instrucciones del coordinador)
+- Regla `OpenSSH-Server-In-TCP`: habilitada, Allow, perfil Any, LocalAddress 100.71.234.16,
+  RemoteAddress 100.70.28.76 (solo `tesla369`, nodo_01, por Tailscale).
+- `sshd`: Running, inicio Automatic; escucha en el puerto 22 (`0.0.0.0` y `::`); el acceso lo limita la regla.
+- Huella de la clave de host: `256 SHA256:dmZ/08P8Q6X7EIV3BLHzyp0X53m9xSE3XmV5+zU8MEY (ED25519)`,
+  entregada al coordinador para verificar la primera conexión.
+
+**Conectividad Tailscale**
+- Intento 1 (22:08:00): Tailscale aún iniciando tras el reinicio («unexpected state: NoState»); sin ping.
+- Intento 2 (22:26:35): `tailscale ping -c 5 tesla369`: 5/5 respuestas. Cuatro vía relé DERP (mia),
+  233–288 ms; la quinta por conexión directa, 189 ms.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Intento sin elevación tras reinicio | `evidencias/software/07_instalacion_openssh_server_03_sin_elevacion.txt` | Verificada |
+| Configuración sshd, firewall y huella | `evidencias/software/10_configuracion_sshd_firewall.txt` | Verificada |
+| Ping, intento 1 | `evidencias/software/06_tailscale_ping.txt` | Verificada |
+| Ping, intento 2 | `evidencias/software/06_tailscale_ping_02.txt` | Verificada |
+| Captura «sshd activo con acceso restringido al nodo_01» | `evidencias/software/10_configuracion_sshd_firewall.png` | Pendiente |
+| Captura «Conectividad Tailscale con el nodo_01» | `evidencias/software/06_tailscale_ping.png` | Pendiente |
+
+### Incidencias
+
+- Los primeros paquetes usaron el relé DERP de Miami antes de establecer conexión directa;
+  considerar la latencia al medir transferencias (pregunta 5).
+- La regla admite solo al nodo_01; si otros nodos deben conectarse en el escenario B, el coordinador
+  deberá ampliar RemoteAddress.
+
+### Siguiente actividad
+
+Primera conexión SSH/SCP del coordinador hacia el nodo 03 y verificación de la huella.
