@@ -1,0 +1,25 @@
+﻿Fecha: 20/12/2026 09:51:23
+Ejecutando como administrador: True
+a3.csv.p0  origen=enviar\nodo_01  bytes=23567788  origen=destino:True  igual_a_referencia:True
+a3.csv.p1  origen=enviar\nodo_02  bytes=24145962  origen=destino:True  igual_a_referencia:True
+a3.csv.p2  origen=nodo_03_propia  bytes=24369049  origen=destino:True  igual_a_referencia:True
+a3.csv.p3  origen=enviar\nodo_04  bytes=24156195  origen=destino:True  igual_a_referencia:True
+a3.csv.p4  origen=enviar\nodo_05  bytes=24372703  origen=destino:True  igual_a_referencia:True
+=== Contenido del destino
+
+Name        Length
+----        ------
+a3.csv.p0 23567788
+a3.csv.p1 24145962
+a3.csv.p2 24369049
+a3.csv.p3 24156195
+a3.csv.p4 24372703
+
+
+=== Permisos de la parte propia (fissal debe poder leerla)
+C:\Users\fissal\MD_Parcial\datos\particiones\a3.csv.p2 NT AUTHORITY\SYSTEM:(F)
+                                                       BUILTIN\Administradores:(F)
+                                                       DESKTOP-BGDBMJQ\fissal:(F)
+
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+

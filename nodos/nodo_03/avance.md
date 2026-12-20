@@ -463,4 +463,31 @@ Ver registro 011.
 
 ### Siguiente actividad
 
-Transferencia SCP de `nodo_03.cnt` al nodo_01 y fusión global del escenario A (coordinador).
+Ver registro 012.
+
+## Registro 012 — 20/12/2026 09:51 (UTC-05:00)
+
+- Actividad: copia de las cinco particiones de a3.csv a la cuenta `fissal` para el escenario B.
+- Estado: completada; transferencia entre nodos pendiente (coordinador).
+- Commit de referencia: `b4ed2f0`.
+
+### Resultados verificados
+
+- Solicitud del coordinador: copiar `a3.csv.p0`–`p4` a `C:\Users\fissal\MD_Parcial\datos\particiones\`
+  con verificación de integridad. Ejecutado como administrador.
+- El bloque del coordinador se adaptó porque las partes del nodo 03 están en subcarpetas
+  (`enviar\nodo_0X\` y `nodo_03_propia\`); se copiaron, no se movieron.
+- Las cinco partes: SHA-256 de origen igual al de destino, e igual al registrado en el particionado (registro 010).
+  Bytes: p0 23 567 788; p1 24 145 962; p2 24 369 049; p3 24 156 195; p4 24 372 703.
+- Permisos de `a3.csv.p2` en el destino: SYSTEM, Administradores y `fissal` con control total.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Copia e integridad | `evidencias/escenario_B/04_copia_particiones_fissal.txt` | Verificada |
+| Captura «Copia de las particiones a la cuenta fissal» (2 partes) | `evidencias/escenario_B/04_copia_particiones_fissal_01.png`, `04_copia_particiones_fissal_02.png` | Confirmada |
+
+### Siguiente actividad
+
+Intercambio de particiones entre nodos, conteo de las partes recibidas y fusión global (coordinador).
