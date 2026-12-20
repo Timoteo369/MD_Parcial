@@ -119,3 +119,28 @@ Coordinar con `nodo_01` la prueba de autenticación SSH/SCP entre equipos y el a
 ### Siguiente actividad
 
 Esperar prueba de conexión SSH/SCP desde `nodo-01` (`100.70.28.76`) hacia `user@100.89.203.74`.
+
+## 19/12/2026, 23:55 (UTC-05:00) — Actividad 1.d: H1 y H2 sobre `a2.csv`
+
+- Estado: **completada**.
+- Fuente de `Fissal.hs`: recuperada de `origin/nodo-04:nodos/nodo_04/Fissal.hs` (commit `351d62e`) y guardada en `nodos/nodo_02/Fissal.hs` (sin modificar el `Fissal.hs` raíz).
+
+### Resultados verificados (bajo `desktop-5ae5ug5\user`)
+
+- **Dependencias GHC 9.10.3 verificadas:** `base-4.20.2.0`, `bytestring-0.12.2.0`, `containers-0.7`, `deepseq-1.5.0.0`, `parallel-3.3.0.0`.
+- **Compilación:** `ghc -O2 -threaded -rtsopts` sobre `nodos/nodo_02/Fissal.hs` completó sin errores ni advertencias (`exit code 0`).
+- **H1 (`edad`):** límites verificados correctamente: `0`/`17` -> `EDAD<18`, `18`/`39` -> `EDAD18-39`, `40`/`59` -> `EDAD40-59`, `60`/`120` -> `EDAD60+`.
+- **H2 (`fila`) — rechazos:** cabecera -> `Nothing`; `19` campos -> `Nothing`; `21` campos -> `Nothing`; edad `'abc'` -> `Nothing`; edad `'40x'` -> `Nothing`; edad vacía -> `Nothing`; línea vacía -> `Nothing`.
+- **H2 (`fila`) — dos primeras filas de `a2.csv` (documento redactado):**
+  - Línea 2: `Just (<DOCUMENTO_REDACTADO>, Canasta 56 (item edad="EDAD40-59") ["G:MAMA","LIMA","S:CE","SEXO:F"])`
+  - Línea 3: `Just (<DOCUMENTO_REDACTADO>, Canasta 67 (item edad="EDAD60+") ["G:MAMA","LIMA","S:CE","SEXO:F"])`
+- **H2 (`fila`) — procesamiento completo de `a2.csv`:** `472 631` líneas leídas (`leerFilas`), `472 630` filas válidas (`Just`), `1` rechazada (`Nothing`, cabecera). Edades entre `0` y `120`. `SEXO`: `Femenino` (`338 905`), `Masculino` (`133 725`).
+
+### Evidencias generadas
+
+- `nodos/nodo_02/Fissal.hs`
+- `nodos/nodo_02/evidencias/pregunta_01/03_pruebas_h1_h2.txt`
+
+### Siguiente actividad
+
+Esperar consolidación de la Pregunta 1 por parte de `nodo_01` e instrucciones para las siguientes preguntas.

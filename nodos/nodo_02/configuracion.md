@@ -3,7 +3,7 @@
 Responsable: Richard Braulio Puma Condori. Trabajador, periodo 2020 (`a2.csv`).
 Actualización: 19/12/2026, 18:13 (UTC-05:00). Rama: `nodo-02`.
 Commit base de referencia: `a652f1f948213257cc6980481c2ea86e32303931`.
-Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Server (`sshd`) configurados localmente**; `nodo-01` visible en Tailscale (`tesla369`, `100.70.28.76`); prueba de autenticación SSH/SCP entre nodos pendiente de coordinación.
+Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Server (`sshd`) configurados localmente**; `nodo-01` visible en Tailscale (`tesla369`, `100.70.28.76`); copia propuesta `nodos/nodo_02/Fissal.hs` (desde `origin/nodo-04@351d62e`) compilada y probada para actividad `1(d)` bajo `desktop-5ae5ug5\user`.
 
 ## Características verificadas
 
@@ -28,4 +28,5 @@ Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Serve
 - [Instalación y estado de Tailscale](evidencias/software/04_conectividad.txt)
 - [Instalación y verificación de OpenSSH Server (sshd)](evidencias/software/05_openssh_server.txt)
 - [Restricción de firewall SSH a IPs de Tailscale](evidencias/software/06_firewall_ssh_tailscale.txt)
+- [Pruebas H1 y H2 (actividad 1.d) sobre a2.csv](evidencias/pregunta_01/03_pruebas_h1_h2.txt)
 - [Inventario de hardware y sistema operativo](evidencias/hardware/01_hardware.txt)
