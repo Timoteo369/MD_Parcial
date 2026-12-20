@@ -61,3 +61,22 @@ Completar H1–H2 (apartado 1d) cuando el grupo coordine la edición de `Fissal.
 
 - `nodos/nodo_02/evidencias/software/02_ghc_paquetes.txt`
 - `nodos/nodo_02/evidencias/pregunta_01/02_prueba_readfile.txt`
+
+## 19/12/2026, 20:03 (UTC-05:00) — Instalación y conexión a Tailscale
+
+- Estado: **completada** (conectado a la tailnet `timoteo369.github`; verificación de pares/SSH/SCP entre computadoras pendiente).
+
+### Resultados verificados
+
+- **Tailscale `1.106.6`** instalado con `winget` (`Tailscale.Tailscale`) y conectado a `timoteo369.github`.
+- **Dispositivo:** `desktop-5ae5ug5`, usuario `RichardPumaC@`, IPv4 `100.89.203.74`, IPv6 `fd7a:115c:a1e0::ad38:cb4c`.
+- **Incidencia resuelta:** otra VPN activa (`polar`, `WireGuard Tunnel`) bloqueaba la conexión inicial hacia `controlplane.tailscale.com:443` por IPv6 (`socket access permissions`), impidiendo abrir el login desde la GUI; tras desconectarla se completó el inicio de sesión.
+- **Pares visibles (`tailscale status`):** por ahora solo aparece `desktop-5ae5ug5`.
+
+### Evidencias generadas
+
+- `nodos/nodo_02/evidencias/software/04_conectividad.txt`
+
+### Siguiente actividad
+
+Coordinar con `nodo_01` y los demás integrantes la visibilidad de pares en Tailscale, pruebas SSH/SCP entre nodos y el apartado `1(d)` (`Fissal.hs`).

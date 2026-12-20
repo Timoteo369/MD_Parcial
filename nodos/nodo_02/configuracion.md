@@ -3,7 +3,7 @@
 Responsable: Richard Braulio Puma Condori. Trabajador, periodo 2020 (`a2.csv`).
 Actualización: 19/12/2026, 18:13 (UTC-05:00). Rama: `nodo-02`.
 Commit base de referencia: `a652f1f948213257cc6980481c2ea86e32303931`.
-Estado: **hardware e inspección inicial registrados**; instalación de GHC/Haskell y Tailscale pendientes.
+Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`) y Tailscale configurados localmente**; conectividad con otros nodos (peers) y SSH/SCP entre equipos pendientes de coordinación grupal.
 
 ## Características verificadas
 
@@ -19,10 +19,11 @@ Estado: **hardware e inspección inicial registrados**; instalación de GHC/Hask
 | Python | `python.exe` (Python 3.11) |
 | GHC / Cabal | GHC 9.10.3; cabal-install 3.16.1.0 (instalado vía GHCup en `C:\ghcup`) |
 | Dependencias | `base-4.20.2.0`; `bytestring-0.12.2.0`; `containers-0.7`; `deepseq-1.5.0.0`; `parallel-3.3.0.0` |
-| Tailscale | Pendiente de instalación (coordinación grupal posterior) |
+| Tailscale | Tailscale `1.106.6` conectado a `timoteo369.github` (`desktop-5ae5ug5`, IPv4 `100.89.203.74`, IPv6 `fd7a:115c:a1e0::ad38:cb4c`, cuenta `RichardPumaC@`) |
 
 ## Evidencias
 
 - [Inspección inicial del entorno y Git](evidencias/software/01_inspeccion_entorno.txt)
 - [Verificación de GHC, Cabal y dependencias](evidencias/software/02_ghc_paquetes.txt)
+- [Instalación y estado de Tailscale](evidencias/software/04_conectividad.txt)
 - [Inventario de hardware y sistema operativo](evidencias/hardware/01_hardware.txt)

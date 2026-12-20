@@ -1,0 +1,22 @@
+Fecha: 2026-12-19 20:03 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+
+Comandos ejecutados:
+- & "C:\Program Files\Tailscale\tailscale.exe" version
+- & "C:\Program Files\Tailscale\tailscale.exe" ip
+- & "C:\Program Files\Tailscale\tailscale.exe" status
+
+Salidas observadas:
+1.106.6
+  tailscale commit: 30c547a207dbbdf5bf197462c568a952e7c75c9a
+  long version: 1.106.6-1-t30c547a20-g232ccd588
+  other commit: 232ccd5886784efbeb6ea46d595b5a93592a6671
+  go version: go1.27.4 (tailscale/go ee69129234)
+100.89.203.74
+fd7a:115c:a1e0::ad38:cb4c
+100.89.203.74  desktop-5ae5ug5  RichardPumaC@  windows  -
+
+Observaciones:
+- Tailscale 1.106.6 instalado mediante winget y conectado a la tailnet timoteo369.github.
+- Incidencia previa resuelta: la interfaz VPN activa "polar" (WireGuard Tunnel) bloqueaba el acceso IPv6 hacia controlplane.tailscale.com:443 al presionar Sign in. Al desconectarla se completó el inicio de sesión correctamente.
+- En el momento de la verificación solo aparece el propio dispositivo (desktop-5ae5ug5); aún no aparecen otros nodos pares (peers) en `tailscale status`. Pendiente verificar conectividad entre nodos cuando el coordinador y los demás integrantes estén en línea / compartan visibilidad en ACL.
