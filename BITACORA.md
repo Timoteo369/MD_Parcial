@@ -923,3 +923,13 @@ directorios de trabajo, unificar Fissal.hs y ejecutar las preguntas 4 y 5.
 - La desconexión del nodo 03 impidió completar su conteo remoto.
 - Pendiente: sesión distribuida definitiva con los cinco integrantes.
 - Cada integrante completará sus actividades individuales y evidencias.
+
+## 20/12/2026 — Ejecución distribuida definitiva
+
+- Nodo 01 coordinó la ejecución real en cinco computadoras.
+- Escenario A: 226570 canastas y 172 reglas.
+- Escenario B: 130973 canastas y 190 reglas.
+- Coincidencia exacta del escenario B con el procesamiento local.
+- Completadas las actividades experimentales de la pregunta 4.
+- Registradas las mediciones de la pregunta 5.a.
+- Pendiente consolidar 5.b, 5.c, 5.d y el informe final.

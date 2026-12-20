@@ -1,0 +1,202 @@
+Canastas: 226570   items distintos: 24   reglas: 172
+X                -> Y                 soporte confianza     lift
+EDAD<18          -> G:LEUCEMIA         0.0364   0.7998     9.02
+G:LEUCEMIA       -> EDAD<18            0.0364   0.4109     9.02
+G:PROSTATA       -> SEXO:M             0.1040   0.9996     3.54
+SEXO:M           -> G:PROSTATA         0.1040   0.3684     3.54
+G:LEUCEMIA       -> S:HOSP             0.0295   0.3326     2.84
+EDAD<18          -> S:HOSP             0.0148   0.3251     2.78
+S:CE_NOMED       -> S:EMERG            0.0189   0.3674     2.68
+S:HOSP           -> S:EMERG            0.0386   0.3297     2.40
+G:PROSTATA       -> EDAD60+            0.0944   0.9075     2.11
+EDAD<18          -> SEXO:M             0.0256   0.5618     1.99
+S:CE_NOMED       -> S:OTRO             0.0231   0.4491     1.95
+G:LEUCEMIA       -> SEXO:M             0.0470   0.5307     1.88
+S:EMERG          -> S:OTRO             0.0565   0.4120     1.79
+S:QX_INTERN      -> S:OTRO             0.0332   0.4050     1.76
+G:ESTOMAGO       -> SEXO:M             0.0512   0.4857     1.72
+G:LINFOMA        -> SEXO:M             0.0472   0.4781     1.69
+S:CE_NOMED       -> S:DX               0.0454   0.8835     1.69
+EDAD<18          -> S:OTRO             0.0176   0.3871     1.68
+S:HOSP           -> SEXO:M             0.0503   0.4300     1.52
+S:DX             -> S:OTRO             0.1809   0.3459     1.50
+S:OTRO           -> S:DX               0.1809   0.7854     1.50
+G:COLON          -> SEXO:M             0.0403   0.4223     1.50
+G:LEUCEMIA       -> S:OTRO             0.0298   0.3366     1.46
+S:QX_AMB         -> REGIONES           0.0578   0.5499     1.45
+G:ESTOMAGO       -> EDAD60+            0.0637   0.6045     1.41
+G:CUELLO_UTERINO -> SEXO:F             0.2475   0.9999     1.39
+SEXO:F           -> G:CUELLO_UTERINO   0.2475   0.3448     1.39
+EDAD60+          -> SEXO:M             0.1688   0.3931     1.39
+SEXO:M           -> EDAD60+            0.1688   0.5979     1.39
+G:MAMA           -> SEXO:F             0.2952   0.9756     1.36
+SEXO:F           -> G:MAMA             0.2952   0.4112     1.36
+EDAD40-59        -> G:MAMA             0.1610   0.4111     1.36
+G:MAMA           -> EDAD40-59          0.1610   0.5321     1.36
+S:HOSP           -> REGIONES           0.0599   0.5125     1.35
+LIMA             -> S:OTRO             0.2035   0.3077     1.34
+S:OTRO           -> LIMA               0.2035   0.8834     1.34
+EDAD18-39        -> G:CUELLO_UTERINO   0.0440   0.3294     1.33
+S:EMERG          -> S:DX               0.0946   0.6895     1.32
+EDAD<18          -> LIMA               0.0394   0.8653     1.31
+G:COLON          -> EDAD60+            0.0531   0.5569     1.30
+EDAD40-59        -> G:CUELLO_UTERINO   0.1247   0.3183     1.29
+G:CUELLO_UTERINO -> EDAD40-59          0.1247   0.5036     1.29
+S:QX_AMB         -> S:DX               0.0705   0.6711     1.28
+S:CE_NOMED       -> G:MAMA             0.0199   0.3871     1.28
+G:LEUCEMIA       -> LIMA               0.0748   0.8436     1.28
+S:QX_INTERN      -> S:DX               0.0535   0.6539     1.25
+S:OTRO           -> G:MAMA             0.0860   0.3735     1.23
+S:QX_INTERN      -> G:MAMA             0.0305   0.3725     1.23
+S:DX             -> G:MAMA             0.1920   0.3672     1.21
+G:MAMA           -> S:DX               0.1920   0.6347     1.21
+G:ESTOMAGO       -> REGIONES           0.0480   0.4561     1.20
+G:CUELLO_UTERINO -> REGIONES           0.1123   0.4537     1.20
+G:LINFOMA        -> S:DX               0.0612   0.6204     1.19
+EDAD40-59        -> SEXO:F             0.3333   0.8511     1.19
+SEXO:F           -> EDAD40-59          0.3333   0.4643     1.19
+S:CE_NOMED       -> S:CE               0.0503   0.9791     1.18
+S:EMERG          -> SEXO:M             0.0450   0.3278     1.16
+LIMA             -> S:DX               0.4006   0.6060     1.16
+S:DX             -> LIMA               0.4006   0.7662     1.16
+S:QX_INTERN      -> SEXO:M             0.0266   0.3246     1.15
+G:LEUCEMIA       -> S:DX               0.0532   0.6002     1.15
+EDAD18-39        -> REGIONES           0.0574   0.4296     1.13
+S:CE_NOMED       -> EDAD40-59          0.0227   0.4414     1.13
+G:LINFOMA        -> LIMA               0.0720   0.7298     1.10
+S:CE_NOMED       -> LIMA               0.0372   0.7248     1.10
+S:QX_INTERN      -> S:CE               0.0743   0.9072     1.10
+EDAD18-39        -> SEXO:F             0.1040   0.7784     1.08
+S:QX_INTERN      -> LIMA               0.0586   0.7158     1.08
+S:QX_AMB         -> S:CE               0.0933   0.8882     1.07
+S:OTRO           -> S:CE               0.2036   0.8841     1.07
+S:QX_AMB         -> SEXO:M             0.0315   0.3000     1.06
+S:EMERG          -> LIMA               0.0962   0.7015     1.06
+S:CE_NOMED       -> SEXO:F             0.0390   0.7587     1.06
+G:PROSTATA       -> S:CE               0.0908   0.8728     1.05
+EDAD<18          -> S:DX               0.0251   0.5508     1.05
+G:PROSTATA       -> REGIONES           0.0414   0.3979     1.05
+EDAD40-59        -> S:DX               0.2150   0.5490     1.05
+S:DX             -> EDAD40-59          0.2150   0.4111     1.05
+S:QX_INTERN      -> EDAD40-59          0.0336   0.4104     1.05
+S:OTRO           -> EDAD40-59          0.0938   0.4074     1.04
+G:CUELLO_UTERINO -> S:CE               0.2130   0.8604     1.04
+G:MAMA           -> LIMA               0.2079   0.6872     1.04
+LIMA             -> G:MAMA             0.2079   0.3145     1.04
+S:EMERG          -> S:CE               0.1178   0.8590     1.04
+S:EMERG          -> REGIONES           0.0534   0.3894     1.03
+LIMA             -> S:CE               0.5591   0.8457     1.02
+S:CE             -> LIMA               0.5591   0.6755     1.02
+G:MAMA           -> S:CE               0.2558   0.8456     1.02
+S:CE             -> G:MAMA             0.2558   0.3091     1.02
+SEXO:M           -> LIMA               0.1903   0.6740     1.02
+S:DX             -> SEXO:F             0.3826   0.7317     1.02
+SEXO:F           -> S:DX               0.3826   0.5330     1.02
+S:OTRO           -> SEXO:F             0.1679   0.7291     1.02
+G:LINFOMA        -> S:CE               0.0827   0.8390     1.01
+EDAD40-59        -> S:CE               0.3286   0.8390     1.01
+S:CE             -> EDAD40-59          0.3286   0.3969     1.01
+EDAD18-39        -> S:DX               0.0707   0.5294     1.01
+G:LINFOMA        -> EDAD60+            0.0428   0.4341     1.01
+EDAD60+          -> S:CE               0.3587   0.8356     1.01
+S:CE             -> EDAD60+            0.3587   0.4334     1.01
+S:CE             -> SEXO:F             0.5988   0.7235     1.01
+SEXO:F           -> S:CE               0.5988   0.8343     1.01
+REGIONES         -> SEXO:F             0.2739   0.7232     1.01
+SEXO:F           -> REGIONES           0.2739   0.3817     1.01
+EDAD40-59        -> REGIONES           0.1490   0.3806     1.00
+REGIONES         -> EDAD40-59          0.1490   0.3935     1.00
+G:COLON          -> REGIONES           0.0361   0.3786     1.00
+EDAD40-59        -> LIMA               0.2581   0.6591     1.00
+LIMA             -> EDAD40-59          0.2581   0.3904     1.00
+LIMA             -> SEXO:F             0.4709   0.7123     0.99
+SEXO:F           -> LIMA               0.4709   0.6561     0.99
+EDAD60+          -> REGIONES           0.1611   0.3752     0.99
+REGIONES         -> EDAD60+            0.1611   0.4253     0.99
+S:CE             -> S:DX               0.4286   0.5178     0.99
+S:DX             -> S:CE               0.4286   0.8196     0.99
+EDAD60+          -> LIMA               0.2809   0.6544     0.99
+LIMA             -> EDAD60+            0.2809   0.4249     0.99
+G:COLON          -> LIMA               0.0618   0.6487     0.98
+SEXO:M           -> REGIONES           0.1048   0.3714     0.98
+SEXO:M           -> S:CE               0.2289   0.8109     0.98
+S:CE             -> REGIONES           0.3062   0.3700     0.98
+REGIONES         -> S:CE               0.3062   0.8085     0.98
+S:QX_AMB         -> SEXO:F             0.0736   0.7000     0.98
+S:QX_INTERN      -> EDAD60+            0.0342   0.4179     0.97
+G:COLON          -> S:CE               0.0767   0.8049     0.97
+S:QX_AMB         -> EDAD40-59          0.0396   0.3771     0.96
+EDAD18-39        -> S:CE               0.1058   0.7919     0.96
+S:HOSP           -> EDAD60+            0.0480   0.4102     0.96
+G:PROSTATA       -> S:DX               0.0518   0.4977     0.95
+G:PROSTATA       -> LIMA               0.0654   0.6288     0.95
+SEXO:M           -> S:DX               0.1403   0.4972     0.95
+S:CE_NOMED       -> EDAD60+            0.0209   0.4075     0.95
+S:QX_INTERN      -> REGIONES           0.0293   0.3583     0.95
+S:DX             -> EDAD60+            0.2122   0.4057     0.95
+EDAD60+          -> S:DX               0.2122   0.4941     0.95
+S:QX_INTERN      -> SEXO:F             0.0553   0.6755     0.94
+S:EMERG          -> EDAD60+            0.0552   0.4024     0.94
+EDAD18-39        -> LIMA               0.0827   0.6194     0.94
+S:EMERG          -> SEXO:F             0.0922   0.6722     0.94
+S:EMERG          -> EDAD40-59          0.0501   0.3651     0.93
+G:ESTOMAGO       -> S:CE               0.0810   0.7689     0.93
+G:MAMA           -> REGIONES           0.1059   0.3501     0.92
+G:LEUCEMIA       -> S:CE               0.0675   0.7617     0.92
+EDAD<18          -> S:CE               0.0347   0.7611     0.92
+S:HOSP           -> S:DX               0.0556   0.4757     0.91
+S:HOSP           -> LIMA               0.0702   0.6004     0.91
+G:COLON          -> EDAD40-59          0.0339   0.3556     0.91
+S:OTRO           -> EDAD60+            0.0891   0.3867     0.90
+G:ESTOMAGO       -> LIMA               0.0614   0.5828     0.88
+G:CUELLO_UTERINO -> LIMA               0.1437   0.5806     0.88
+S:CE_NOMED       -> REGIONES           0.0171   0.3326     0.88
+S:QX_AMB         -> EDAD60+            0.0394   0.3752     0.87
+S:HOSP           -> S:CE               0.0835   0.7142     0.86
+EDAD60+          -> SEXO:F             0.2606   0.6069     0.85
+SEXO:F           -> EDAD60+            0.2606   0.3630     0.85
+G:LINFOMA        -> REGIONES           0.0316   0.3202     0.85
+G:CUELLO_UTERINO -> S:DX               0.1089   0.4398     0.84
+G:ESTOMAGO       -> EDAD40-59          0.0338   0.3206     0.82
+G:COLON          -> SEXO:F             0.0551   0.5777     0.80
+S:QX_AMB         -> LIMA               0.0555   0.5277     0.80
+S:HOSP           -> EDAD40-59          0.0364   0.3110     0.79
+S:HOSP           -> SEXO:F             0.0667   0.5701     0.79
+G:MAMA           -> EDAD60+            0.1032   0.3410     0.79
+G:LINFOMA        -> EDAD40-59          0.0301   0.3053     0.78
+REGIONES         -> S:DX               0.1536   0.4055     0.78
+G:COLON          -> S:DX               0.0383   0.4013     0.77
+G:ESTOMAGO       -> S:DX               0.0422   0.4005     0.77
+G:CUELLO_UTERINO -> EDAD60+            0.0785   0.3173     0.74
+G:LINFOMA        -> SEXO:F             0.0515   0.5220     0.73
+G:ESTOMAGO       -> SEXO:F             0.0542   0.5143     0.72
+G:LEUCEMIA       -> SEXO:F             0.0416   0.4693     0.65
+EDAD<18          -> SEXO:F             0.0199   0.4382     0.61
+      12,125,248 bytes allocated in the heap
+         168,216 bytes copied during GC
+         185,752 bytes maximum residency (2 sample(s))
+          43,624 bytes maximum slop
+               6 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0         1 colls,     0 par    0.000s   0.000s     0.0004s    0.0004s
+  Gen  1         2 colls,     0 par    0.001s   0.001s     0.0003s    0.0004s
+
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+
+  SPARKS: 0 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
+
+  INIT    time    0.001s  (  0.001s elapsed)
+  MUT     time    0.012s  (  0.022s elapsed)
+  GC      time    0.001s  (  0.001s elapsed)
+  EXIT    time    0.001s  (  0.000s elapsed)
+  Total   time    0.014s  (  0.024s elapsed)
+
+  Alloc rate    1,018,950,494 bytes per MUT second
+
+  Productivity  84.0% of total user, 91.8% of total elapsed
+
+
+real	0m0,027s
+user	0m0,010s
+sys	0m0,007s

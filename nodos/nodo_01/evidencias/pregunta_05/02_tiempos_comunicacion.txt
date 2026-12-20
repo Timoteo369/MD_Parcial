@@ -1,0 +1,18 @@
+=== VERIFICACION DE TIEMPOS DE COMUNICACION ===
+
+=== Escenario B - Recepcion de particiones ===
+Tiempo con formato incorrecto: Tiempo SCP: 110,:00 segundos
+Tiempos validos: 15
+Tiempos incorrectos: 1
+Suma de tiempos validos: 1271.809 segundos
+
+=== Escenario B - Envio de particiones ===
+=== ESCENARIO B: RESUMEN DE ENVIO ===
+Particiones enviadas: 16
+Bytes enviados: 406332557
+Verificaciones correctas: 16
+Suma de tiempos SCP: 1189.289 segundos
+
+=== Escenario B - Recepcion de conteos ===
+Transferencias: 4
+Tiempo acumulado: 29.463 segundos

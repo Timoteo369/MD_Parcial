@@ -1,0 +1,55 @@
+=== ESCENARIO B: CONTEO SIMULTANEO ===
+20/12/2026 10:52:51
+Nodo 01: EJECUCION CORRECTA
+Nodo 02: EJECUCION CORRECTA
+Nodo 03: EJECUCION CORRECTA
+Nodo 04: EJECUCION CORRECTA
+Nodo 05: EJECUCION CORRECTA
+
+=== TIEMPO CONJUNTO ===
+Tiempo conjunto: 10.828 segundos
+
+=== RESULTADOS INDIVIDUALES ===
+
+--- Nodo 01 ---
+resultados/escenario_B/real/nodoB_01.cnt: 26217 canastas
+      57,781,528 bytes maximum residency (10 sample(s))
+              98 MiB total memory in use (0 MiB lost due to fragmentation)
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+  Total   time    0.904s  (  0.935s elapsed)
+  Productivity  87.8% of total user, 88.1% of total elapsed
+
+--- Nodo 02 ---
+resultados\nodoB_02_real.cnt: 26502 canastas
+      58,428,792 bytes maximum residency (10 sample(s))
+             101 MiB total memory in use (0 MiB lost due to fragmentation)
+  TASKS: 3 (1 bound, 2 peak workers (2 total), using -N1)
+  Total   time    0.844s  (  0.932s elapsed)
+  Productivity  92.6% of total user, 87.0% of total elapsed
+
+--- Nodo 03 ---
+resultados\nodoB_03_real.cnt: 26123 canastas
+      58,241,240 bytes maximum residency (10 sample(s))
+             100 MiB total memory in use (0 MiB lost due to fragmentation)
+  TASKS: 3 (1 bound, 2 peak workers (2 total), using -N1)
+  Total   time    3.016s  (  3.284s elapsed)
+  Productivity  89.6% of total user, 88.6% of total elapsed
+
+--- Nodo 04 ---
+resultados/nodoB_04_real.cnt: 25999 canastas
+      59,715,344 bytes maximum residency (10 sample(s))
+             102 MiB total memory in use (0 MiB lost due to fragmentation)
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+  Total   time    0.675s  (  0.712s elapsed)
+  Productivity  90.3% of total user, 87.1% of total elapsed
+
+--- Nodo 05 ---
+resultados/nodoB_05_real.cnt: 26132 canastas
+      58,984,368 bytes maximum residency (10 sample(s))
+             101 MiB total memory in use (0 MiB lost due to fragmentation)
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+  Total   time    0.706s  (  0.663s elapsed)
+  Productivity  85.0% of total user, 85.0% of total elapsed
+
+Nodos con errores: 0
+20/12/2026 10:53:02

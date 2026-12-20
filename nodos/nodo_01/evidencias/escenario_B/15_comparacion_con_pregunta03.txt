@@ -1,0 +1,17 @@
+=== VALIDACION FINAL DEL ESCENARIO B ===
+
+=== Pregunta 3 - Ejecucion local ===
+Canastas: 130973   items distintos: 24   reglas: 190
+
+=== Escenario B - Ejecucion distribuida real ===
+Canastas: 130973   items distintos: 24   reglas: 190
+
+=== COMPARACION DE REGLAS ===
+Reglas locales: 190
+Reglas distribuidas: 190
+Coincidencias: 190
+Diferencias: 0
+RESULTADO: COINCIDENCIA EXACTA DE LAS 190 REGLAS
+
+=== COMPARACION TOP 15 ===
+TOP 15: IDENTICO

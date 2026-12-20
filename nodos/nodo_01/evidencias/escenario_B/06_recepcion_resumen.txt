@@ -1,0 +1,44 @@
+=== VALIDACION DE PARTICIONES RECIBIDAS ===
+
+=== Cantidad de archivos ===
+16
+
+=== Tamanios exactos ===
+ 27086925 datos/particiones/intercambio_B/recibidas/a2.csv.p0
+ 28266873 datos/particiones/intercambio_B/recibidas/a2.csv.p2
+ 29038639 datos/particiones/intercambio_B/recibidas/a2.csv.p3
+ 28401907 datos/particiones/intercambio_B/recibidas/a2.csv.p4
+ 23567788 datos/particiones/intercambio_B/recibidas/a3.csv.p0
+ 24145962 datos/particiones/intercambio_B/recibidas/a3.csv.p1
+ 24156195 datos/particiones/intercambio_B/recibidas/a3.csv.p3
+ 24372703 datos/particiones/intercambio_B/recibidas/a3.csv.p4
+ 30989599 datos/particiones/intercambio_B/recibidas/a4.csv.p0
+ 30612524 datos/particiones/intercambio_B/recibidas/a4.csv.p1
+ 30492803 datos/particiones/intercambio_B/recibidas/a4.csv.p2
+ 30964041 datos/particiones/intercambio_B/recibidas/a4.csv.p4
+ 40320906 datos/particiones/intercambio_B/recibidas/a5.csv.p0
+ 39101112 datos/particiones/intercambio_B/recibidas/a5.csv.p1
+ 39897602 datos/particiones/intercambio_B/recibidas/a5.csv.p2
+ 40094634 datos/particiones/intercambio_B/recibidas/a5.csv.p3
+491510213 total
+
+=== Transferencias con integridad correcta ===
+16
+
+=== SHA-256 de los archivos recibidos ===
+c7222e5cbd43449814dbd48067727a5f2de1d89115d7d24f36777e1722e09cf2  datos/particiones/intercambio_B/recibidas/a2.csv.p0
+0f71593474538d6a61aef9316db250d9f7cb88b331b969e11a4f5fb62b06424b  datos/particiones/intercambio_B/recibidas/a2.csv.p2
+4a5830c0c3c09d09a74643f422b604eea540ce2fe66bfc2c1c9cf40d1c57fb5e  datos/particiones/intercambio_B/recibidas/a2.csv.p3
+0ca2622f54aeaeade76f7569759d8e50f9618ef201c41be98030f48f6faf2b0a  datos/particiones/intercambio_B/recibidas/a2.csv.p4
+5e162cdfec2d75a805a6e16ad08b95ae1fcd864c4b15b3842667b80564e5c185  datos/particiones/intercambio_B/recibidas/a3.csv.p0
+b0587028f92b579a0d9588f301cb4e8f08ac6b2d506dc09b4d43e18beff3ed5d  datos/particiones/intercambio_B/recibidas/a3.csv.p1
+3393a94a16d56e1d192ffa0d966745122d5ddd65190a7f844cfc96282876885a  datos/particiones/intercambio_B/recibidas/a3.csv.p3
+9b0b307b6e6cbd174246770f2a81b52da366fa933dd26d2c3c7f22b7bf718d62  datos/particiones/intercambio_B/recibidas/a3.csv.p4
+2c5be3da6e4101f121b2fff937babee3c5138fc3b514c89422cd5886b5fddb76  datos/particiones/intercambio_B/recibidas/a4.csv.p0
+878b35704925c964bae56eba53900ee3c31b06bf414012bb04eb38537836a460  datos/particiones/intercambio_B/recibidas/a4.csv.p1
+4c30f1366e6295a34315a6a5ba525331715163e4f118867884c33c8ad3f23001  datos/particiones/intercambio_B/recibidas/a4.csv.p2
+3c1f4f44b2c23aa00a79bc73a4305844e1f49dcf0a1b0f606913146dcba5e210  datos/particiones/intercambio_B/recibidas/a4.csv.p4
+bfb68f91b7e3dd9d26c324cbc539fdcefc4bcdc029621f45b962cb1a7232745b  datos/particiones/intercambio_B/recibidas/a5.csv.p0
+4d2b0052e84db6a334139149c94aefc2ad30128112ed94d0e8d2aeda1ee40a64  datos/particiones/intercambio_B/recibidas/a5.csv.p1
+4533e5c45c47502434dc5bc4b0db086c5b4de86e593751201eb37e6cc32ada59  datos/particiones/intercambio_B/recibidas/a5.csv.p2
+a56059347c7e9bbd1f4212e4af977a1299802cdb62422b23be9320f673cbb9fc  datos/particiones/intercambio_B/recibidas/a5.csv.p3

@@ -1,0 +1,40 @@
+=== ESCENARIO B: DISPONIBILIDAD DE PARTICIONES ===
+20/12/2026 09:54:09
+
+=== Nodo 01 - Timoteo ===
+datos/particiones/a1.csv.p0
+datos/particiones/a1.csv.p1
+datos/particiones/a1.csv.p2
+datos/particiones/a1.csv.p3
+datos/particiones/a1.csv.p4
+
+=== Nodo 02 - Richard ===
+a2.csv.p0
+a2.csv.p1
+a2.csv.p2
+a2.csv.p3
+a2.csv.p4
+
+=== Nodo 03 - Aracely ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+a3.csv.p0
+a3.csv.p1
+a3.csv.p2
+a3.csv.p3
+a3.csv.p4
+
+=== Nodo 04 - Hector ===
+/Users/fissal/MD_Parcial/datos/particiones/a4.csv.p0
+/Users/fissal/MD_Parcial/datos/particiones/a4.csv.p1
+/Users/fissal/MD_Parcial/datos/particiones/a4.csv.p2
+/Users/fissal/MD_Parcial/datos/particiones/a4.csv.p3
+/Users/fissal/MD_Parcial/datos/particiones/a4.csv.p4
+
+=== Nodo 05 - William ===
+/home/fissal/MD_Parcial/datos/particiones/a5.csv.p0
+/home/fissal/MD_Parcial/datos/particiones/a5.csv.p1
+/home/fissal/MD_Parcial/datos/particiones/a5.csv.p2
+/home/fissal/MD_Parcial/datos/particiones/a5.csv.p3
+/home/fissal/MD_Parcial/datos/particiones/a5.csv.p4

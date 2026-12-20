@@ -1,0 +1,8 @@
+=== Transferencia SCP - Nodo 02 ===
+
+real	0m7,953s
+user	0m0,336s
+sys	0m0,006s
+7005 resultados/escenario_A/real/nodo_02.cnt
+N;42336
+cd42a656ba07f55b5bde89a1cea244d86ac744cd5d02583f53c5e443e286b86c  resultados/escenario_A/real/nodo_02.cnt

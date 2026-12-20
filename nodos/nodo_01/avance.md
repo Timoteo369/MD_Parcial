@@ -1085,3 +1085,40 @@ no la ejecucion computacional distribuida del examen.
 - Coordinar la ejecución definitiva en cinco computadoras físicas.
 - Medir partición, transferencia, conteo y fusión.
 - Consolidar las respuestas y el informe final.
+
+## 20/12/2026 — Ejecución definitiva del clúster
+
+### Pregunta 4 — Escenario A
+- Ejecución real en cinco computadoras físicas.
+- Recepción de cuatro conteos mediante SCP: 27617 bytes.
+- Fusión global: 226570 canastas, 24 items y 172 reglas.
+- Tiempo elapsed de fusión: 0.024 s.
+- Coincidencia exacta de las 172 reglas impresas con la referencia.
+
+### Pregunta 4 — Escenario B
+- Distribución real de las 25 particiones.
+- Transferencias de particiones: 897842770 bytes.
+- Integridad SHA-256 verificada.
+- Conteo concurrente en cinco computadoras: 10.828 s con coordinación SSH.
+- Recepción de conteos: 27601 bytes.
+- Fusión global: 130973 canastas, 24 items y 190 reglas.
+- Tiempo elapsed de fusión: 0.014 s.
+- Coincidencia exacta de las 190 reglas impresas con la pregunta 3.
+
+### Pregunta 4 — Análisis
+- Pacientes presentes en varios periodos: 50542 (38.59%).
+- Confianza media individual: 0.793808.
+- Confianza global: 0.799826.
+- Poda local: 38 pares afectados y 8 pares frecuentes perdidos.
+
+### Pregunta 5.a
+- Volumen original: 662026430 bytes.
+- Total de atenciones: 2201746.
+- Comunicación del escenario B: 897870371 bytes.
+- Un tiempo SCP de recepción presenta formato incorrecto;
+  se conserva el registro original y se informa la suma parcial.
+- Evidencias y conteos conservados tras un apagado inesperado.
+
+### Pendiente
+- Consolidación de las preguntas 5.b, 5.c y 5.d.
+- Integración de ramas e informe final.

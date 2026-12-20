@@ -1,0 +1,16 @@
+=== VALIDACION DE LOS CINCO CONTEOS - ESCENARIO B ===
+-rw-r--r-- 1 timoteo timoteo 6,6K dic 20 10:52 resultados/escenario_B/real/nodoB_01.cnt
+-rw------- 1 timoteo timoteo 7,0K dic 20 10:57 resultados/escenario_B/real/nodoB_02.cnt
+-rw------- 1 timoteo timoteo 6,9K dic 20 10:57 resultados/escenario_B/real/nodoB_03.cnt
+-rw-r--r-- 1 timoteo timoteo 6,6K dic 20 10:57 resultados/escenario_B/real/nodoB_04.cnt
+-rw-r--r-- 1 timoteo timoteo 6,7K dic 20 10:57 resultados/escenario_B/real/nodoB_05.cnt
+
+=== Canastas individuales ===
+nodoB_01.cnt: N;26217
+nodoB_02.cnt: N;26502
+nodoB_03.cnt: N;26123
+nodoB_04.cnt: N;25999
+nodoB_05.cnt: N;26132
+
+=== Total de canastas ===
+130973

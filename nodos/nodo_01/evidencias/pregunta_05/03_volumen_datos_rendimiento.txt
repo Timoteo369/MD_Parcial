@@ -1,0 +1,28 @@
+=== PREGUNTA 5.a - VOLUMEN DE DATOS ===
+
+=== Tamanio original de los cinco CSV ===
+ 45911663 datos/raw/a1.csv
+141341884 datos/raw/a2.csv
+121013387 datos/raw/a3.csv
+154221031 datos/raw/a4.csv
+199538465 datos/raw/a5.csv
+662026430 total
+
+=== Cantidad de atenciones por periodo ===
+a1.csv: 152602
+a2.csv: 472630
+a3.csv: 401459
+a4.csv: 513130
+a5.csv: 661925
+
+=== Rendimiento local ===
+--- 02_local_N1.txt ---
+Canastas: 130973   items distintos: 24   reglas: 190
+     527,560,064 bytes maximum residency (23 sample(s))
+  TASKS: 8 (1 bound, 7 peak workers (7 total), using -N1)
+  Total   time    6.394s  (  6.291s elapsed)
+--- 03_local_N8.txt ---
+Canastas: 130973   items distintos: 24   reglas: 190
+     605,097,200 bytes maximum residency (10 sample(s))
+  TASKS: 23 (1 bound, 22 peak workers (22 total), using -N8)
+  Total   time    7.767s  (  2.946s elapsed)

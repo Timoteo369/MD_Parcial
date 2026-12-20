@@ -1,0 +1,34 @@
+=== ESCENARIO A: VALIDACION DE LOS CINCO CONTEOS REALES ===
+20/12/2026 09:32:05
+
+=== Archivos recibidos ===
+total 40K
+-rw-r--r-- 1 timoteo timoteo 6,5K dic 20 09:25 nodo_01.cnt
+-rw------- 1 timoteo timoteo 6,9K dic 20 09:26 nodo_02.cnt
+-rw------- 1 timoteo timoteo 7,0K dic 20 09:26 nodo_03.cnt
+-rw------- 1 timoteo timoteo 6,7K dic 20 09:27 nodo_04.cnt
+-rw-r--r-- 1 timoteo timoteo 6,7K dic 20 09:27 nodo_05.cnt
+
+=== Canastas por nodo ===
+nodo_01.cnt: N;29190
+nodo_02.cnt: N;42336
+nodo_03.cnt: N;39358
+nodo_04.cnt: N;52600
+nodo_05.cnt: N;63086
+
+=== Total de canastas ===
+226570
+
+=== Total de bytes recibidos mediante SCP ===
+ 7005 resultados/escenario_A/real/nodo_02.cnt
+ 7066 resultados/escenario_A/real/nodo_03.cnt
+ 6763 resultados/escenario_A/real/nodo_04.cnt
+ 6783 resultados/escenario_A/real/nodo_05.cnt
+27617 total
+
+=== SHA-256 ===
+a7a435301018cc1019c1f3040a98dbb83e7aa5295bf5179df3ae47a46ce76744  resultados/escenario_A/real/nodo_01.cnt
+cd42a656ba07f55b5bde89a1cea244d86ac744cd5d02583f53c5e443e286b86c  resultados/escenario_A/real/nodo_02.cnt
+a2a3fef43b96e813c10c931ad190151f3d77aaa5ac03d109b2b4f85666de0a3c  resultados/escenario_A/real/nodo_03.cnt
+b85051f161f807d9310356ccbadb3a29e6aca08e4159c9cb7e128dcae2d9a0ac  resultados/escenario_A/real/nodo_04.cnt
+99b73f5d17f16165aaea46b475bff173e05aa90ce7ac23d208fa5241d1402af9  resultados/escenario_A/real/nodo_05.cnt

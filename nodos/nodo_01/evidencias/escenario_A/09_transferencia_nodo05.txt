@@ -1,0 +1,8 @@
+=== Transferencia SCP - Nodo 05 ===
+
+real	0m7,752s
+user	0m0,345s
+sys	0m0,008s
+6783 resultados/escenario_A/real/nodo_05.cnt
+N;63086
+99b73f5d17f16165aaea46b475bff173e05aa90ce7ac23d208fa5241d1402af9  resultados/escenario_A/real/nodo_05.cnt

@@ -1,0 +1,13 @@
+=== PACIENTES PRESENTES EN VARIOS PERIODOS ===
+Canastas por periodo: [29190,42336,39358,52600,63086]
+Suma de pacientes por periodo: 226570
+Pacientes unicos globales: 130973
+Pacientes en mas de un periodo: 50542
+Porcentaje de pacientes repetidos: 38.589632977789314
+
+=== DISTRIBUCION POR NUMERO DE PERIODOS ===
+1 periodo(s): 80431
+2 periodo(s): 24199
+3 periodo(s): 11600
+4 periodo(s): 10774
+5 periodo(s): 3969

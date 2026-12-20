@@ -1,0 +1,44 @@
+=== ESCENARIO B: RECEPCION DE CONTEOS ===
+20/12/2026 10:56:58
+
+=== Nodo 02 ===
+Tiempo SCP: 5.199 segundos
+Canastas: 26502
+Tamanio: 7092 bytes
+SHA-256: b94ed91be29d64a2f74895838960b5bf4b1ed9b59dbfca3a6f2a48b5dfbe88ce
+Integridad: CORRECTA
+
+=== Nodo 03 ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tiempo SCP: 11.673 segundos
+Canastas: 26123
+Tamanio: 7005 bytes
+SHA-256: 33e62cc2ebd2ae11d82f752c7ca7c76a3689d951307f15e24ec401a546a26b4b
+Integridad: CORRECTA
+
+=== Nodo 04 ===
+Tiempo SCP: 5.219 segundos
+Canastas: 25999
+Tamanio: 6738 bytes
+SHA-256: 1a7b4ca9f7c69c238a8c12fad5bd50d15f91e880d21a9400e8de73bd84be7366
+Integridad: CORRECTA
+
+=== Nodo 05 ===
+Tiempo SCP: 7.372 segundos
+Canastas: 26132
+Tamanio: 6766 bytes
+SHA-256: 1ac8b79a00f8dbf4f06664d176ef9de755f493f34780bf37686a90410a19a945
+Integridad: CORRECTA
+
+=== TOTAL DE BYTES RECIBIDOS ===
+ 7092 resultados/escenario_B/real/nodoB_02.cnt
+ 7005 resultados/escenario_B/real/nodoB_03.cnt
+ 6738 resultados/escenario_B/real/nodoB_04.cnt
+ 6766 resultados/escenario_B/real/nodoB_05.cnt
+27601 total
+RECEPCION COMPLETADA

@@ -1,0 +1,6 @@
+=== VALIDACION FINAL DEL ESCENARIO A ===
+Reglas de referencia: 172
+Reglas de ejecucion distribuida real: 172
+Coincidencias: 172
+Diferencias: 0
+RESULTADO: COINCIDENCIA EXACTA DE LAS 172 REGLAS

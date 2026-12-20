@@ -1,0 +1,18 @@
+=== PREGUNTA 4.d: PODA DISTRIBUIDA ===
+Soporte minimo: 0.01
+Pares afectados por poda local: 38
+Pares globalmente frecuentes perdidos: 8
+
+Par seleccionado: EDAD18-39 + S:QX_INTERN
+Nodo | Canastas | Conteo par | Soporte | Estado
+1 | 29190 | 268 | 0.009181 | PODADO
+2 | 42336 | 532 | 0.012566 | CONSERVADO
+3 | 39358 | 442 | 0.011230 | CONSERVADO
+4 | 52600 | 532 | 0.010114 | CONSERVADO
+5 | 63086 | 654 | 0.010367 | CONSERVADO
+
+=== RESULTADO GLOBAL ===
+Conteo global real: 2428
+Conteo despues de poda local: 2160
+Soporte global real: 0.010716
+Soporte global despues de poda: 0.009533

@@ -1,0 +1,15 @@
+=== PREGUNTA 4.c: CONFIANZA DISTRIBUIDA ===
+Regla: EDAD<18 -> G:LEUCEMIA
+
+Nodo | Canastas | Conteo X | Conteo X,Y | Confianza
+1 | 29190 | 978 | 722 | 0.738241
+2 | 42336 | 2298 | 1896 | 0.825065
+3 | 39358 | 2090 | 1729 | 0.827273
+4 | 52600 | 2348 | 1878 | 0.799830
+5 | 63086 | 2602 | 2026 | 0.778632
+
+=== CONFIANZA GLOBAL ===
+(226570,10316,8251)
+Promedio de confianzas: 0.793808
+Confianza global: 0.799826
+Diferencia absoluta: 0.006017

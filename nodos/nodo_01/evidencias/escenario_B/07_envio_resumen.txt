@@ -1,0 +1,5 @@
+=== ESCENARIO B: RESUMEN DE ENVIO ===
+Particiones enviadas: 16
+Bytes enviados: 406332557
+Verificaciones correctas: 16
+Suma de tiempos SCP: 1189.289 segundos

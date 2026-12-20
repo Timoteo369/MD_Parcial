@@ -1,0 +1,8 @@
+=== Transferencia SCP - Nodo 04 ===
+
+real	0m8,074s
+user	0m0,331s
+sys	0m0,008s
+6763 resultados/escenario_A/real/nodo_04.cnt
+N;52600
+b85051f161f807d9310356ccbadb3a29e6aca08e4159c9cb7e128dcae2d9a0ac  resultados/escenario_A/real/nodo_04.cnt

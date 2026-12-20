@@ -1,0 +1,122 @@
+=== ESCENARIO B: ENVIO DE PARTICIONES ===
+20/12/2026 10:26:16
+
+=== Envio al nodo 02 - a1.csv.p1 ===
+Tiempo SCP: 19.939 segundos
+Tamanio: 9562719 bytes
+SHA-256: 5589ccf627b094b18b415da5f3afe7aee5e24a1cf1a9da3a1628f6288971f19a
+Integridad: CORRECTA
+
+=== Envio al nodo 02 - a3.csv.p1 ===
+Tiempo SCP: 53.793 segundos
+Tamanio: 24145962 bytes
+SHA-256: b0587028f92b579a0d9588f301cb4e8f08ac6b2d506dc09b4d43e18beff3ed5d
+Integridad: CORRECTA
+
+=== Envio al nodo 02 - a4.csv.p1 ===
+Tiempo SCP: 59.341 segundos
+Tamanio: 30612524 bytes
+SHA-256: 878b35704925c964bae56eba53900ee3c31b06bf414012bb04eb38537836a460
+Integridad: CORRECTA
+
+=== Envio al nodo 02 - a5.csv.p1 ===
+Tiempo SCP: 66.351 segundos
+Tamanio: 39101112 bytes
+SHA-256: 4d2b0052e84db6a334139149c94aefc2ad30128112ed94d0e8d2aeda1ee40a64
+Integridad: CORRECTA
+
+=== Envio al nodo 03 - a1.csv.p2 ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tiempo SCP: 22.665 segundos
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tamanio: 8826166 bytes
+SHA-256: 3ec088453d4f5ae30b70a14be3c4bd529d3d23bf568d64dd93a66ddb20fa696d
+Integridad: CORRECTA
+
+=== Envio al nodo 03 - a2.csv.p2 ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tiempo SCP: 88.908 segundos
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tamanio: 28266873 bytes
+SHA-256: 0f71593474538d6a61aef9316db250d9f7cb88b331b969e11a4f5fb62b06424b
+Integridad: CORRECTA
+
+=== Envio al nodo 03 - a4.csv.p2 ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tiempo SCP: 105.359 segundos
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tamanio: 30492803 bytes
+SHA-256: 4c30f1366e6295a34315a6a5ba525331715163e4f118867884c33c8ad3f23001
+Integridad: CORRECTA
+
+=== Envio al nodo 03 - a5.csv.p2 ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tiempo SCP: 102.659 segundos
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Tamanio: 39897602 bytes
+SHA-256: 4533e5c45c47502434dc5bc4b0db086c5b4de86e593751201eb37e6cc32ada59
+Integridad: CORRECTA
+
+=== Envio al nodo 04 - a1.csv.p3 ===
+Tiempo SCP: 32.099 segundos
+Tamanio: 9179091 bytes
+SHA-256: 418d3ac9fa320229c90be5412fdf7f0d86e9ecc43da879091a6405e018108965
+Integridad: CORRECTA
+
+=== Envio al nodo 04 - a2.csv.p3 ===
+Tiempo SCP: 75.941 segundos
+Tamanio: 29038639 bytes
+SHA-256: 4a5830c0c3c09d09a74643f422b604eea540ce2fe66bfc2c1c9cf40d1c57fb5e
+Integridad: CORRECTA
+
+=== Envio al nodo 04 - a3.csv.p3 ===
+Tiempo SCP: 74.365 segundos
+Tamanio: 24156195 bytes
+SHA-256: 3393a94a16d56e1d192ffa0d966745122d5ddd65190a7f844cfc96282876885a
+Integridad: CORRECTA
+
+=== Envio al nodo 04 - a5.csv.p3 ===
+Tiempo SCP: 106.420 segundos
+Tamanio: 40094634 bytes
+SHA-256: a56059347c7e9bbd1f4212e4af977a1299802cdb62422b23be9320f673cbb9fc
+Integridad: CORRECTA
+
+=== Envio al nodo 05 - a1.csv.p4 ===
+Tiempo SCP: 43.518 segundos
+Tamanio: 9219586 bytes
+SHA-256: 529dd070639836b5061f434771e8f60cf65e336b9fccf1eecae52970d7d265db
+Integridad: CORRECTA
+
+=== Envio al nodo 05 - a2.csv.p4 ===
+Tiempo SCP: 103.775 segundos
+Tamanio: 28401907 bytes
+SHA-256: 0ca2622f54aeaeade76f7569759d8e50f9618ef201c41be98030f48f6faf2b0a
+Integridad: CORRECTA
+
+=== Envio al nodo 05 - a3.csv.p4 ===
+Tiempo SCP: 102.528 segundos
+Tamanio: 24372703 bytes
+SHA-256: 9b0b307b6e6cbd174246770f2a81b52da366fa933dd26d2c3c7f22b7bf718d62
+Integridad: CORRECTA
+
+=== Envio al nodo 05 - a4.csv.p4 ===
+Tiempo SCP: 131.628 segundos
+Tamanio: 30964041 bytes
+SHA-256: 3c1f4f44b2c23aa00a79bc73a4305844e1f49dcf0a1b0f606913146dcba5e210
+Integridad: CORRECTA

@@ -1,0 +1,11 @@
+=== Transferencia SCP - Nodo 03 ===
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+
+real	0m9,031s
+user	0m0,333s
+sys	0m0,006s
+7066 resultados/escenario_A/real/nodo_03.cnt
+N;39358
+a2a3fef43b96e813c10c931ad190151f3d77aaa5ac03d109b2b4f85666de0a3c  resultados/escenario_A/real/nodo_03.cnt
