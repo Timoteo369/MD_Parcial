@@ -28,12 +28,11 @@ Rama: `nodo-03`.
 | Evidencia | Ruta | Estado |
 |---|---|---|
 | Salida original | `evidencias/software/01_inspeccion_entorno.txt` | Verificada |
-| Captura «Repositorio en rama nodo-03 y dataset a3.csv verificado» (registro de la ejecución de las 19:44) | `evidencias/software/01_entorno_git.png` | Confirmada ||
+| Captura «Repositorio en rama nodo-03 y dataset a3.csv verificado» (registro de la ejecución de las 19:44) | `evidencias/software/01_entorno_git.png` | Confirmada |
 
 ### Siguiente actividad
 
-Etapa 2: sistema operativo y hardware.
-
+Ver registro 002.
 
 ## Registro 002 — 19/12/2026 19:46 (UTC-05:00)
 
@@ -67,7 +66,7 @@ PowerShell sin privilegios de administrador: `Get-CimInstance Win32_OperatingSys
 
 ### Siguiente actividad
 
-Etapa 3: GHC y dependencias de Fissal.hs.
+Ver registro 003.
 
 ## Registro 003 — 19/12/2026 19:51 (UTC-05:00)
 
@@ -109,7 +108,7 @@ Ejecución con `+RTS -N1` y `+RTS -N8`.
 
 ### Siguiente actividad
 
-Etapa 4: instalación de Tailscale y prueba SSH/SCP con el nodo_01.
+Ver registro 004.
 
 ## Registro 004 — 19/12/2026 20:15 (UTC-05:00)
 
@@ -156,12 +155,15 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 | Captura «Análisis del CSV 2021» (registro de la ejecución del 19/12/2026) | `evidencias/pregunta_01/01_analisis_csv.png` | Confirmada |
 | Captura «readFile con CP850 y UTF-8 en Windows» (registro de la ejecución de las 20:15) | `evidencias/pregunta_01/02_prueba_readfile.png` | Confirmada |
 | Captura «Verificación de 20 campos en a3.csv» (registro de la ejecución del 19/12/2026) | `evidencias/pregunta_01/03_verificacion_campos.png` | Confirmada |
+
 ### Incidencias
 
 - Tailscale instalado, pero la sesión quedó en la tailnet `unsaac.edu.pe` («Needs admin approval")
-  en lugar de `timoteo369.github`. Pendiente de corregir la cuenta.
+    en lugar de `timoteo369.github`. Resuelto en el registro 005.
 
 ### Siguiente actividad
+
+Ver registro 005.
 
 ## Registro 005 — 19/12/2026 22:11 (UTC-05:00)
 
@@ -204,7 +206,7 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 | Captura «Tailscale conectado a timoteo369.github con el nodo_01 visible» (registro de la ejecución de las 21:10) | `evidencias/software/05_tailscale_sshd.png` | Confirmada |
 | Captura «OpenSSH Server instalado y regla de firewall en el nodo 03» (2 partes) | `evidencias/software/08_verificacion_openssh_server_01.png`, `08_verificacion_openssh_server_02.png` | Confirmada |
 | Captura «App de Tailscale conectada a timoteo369.github» | `evidencias/software/05_tailscale_app_conectado.png` | Confirmada |
-| Espacio en disco | evidencias/software/09_espacio_disco.txt | Verificada |
+| Espacio en disco (29,38 GiB libres a las 21:58) | Salida en consola, sin TXT guardado | Confirmada por la integrante |
 
 ### Incidencias
 
@@ -214,6 +216,7 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 
 ### Siguiente actividad
 
+Ver registro 006.
 
 ## Registro 006 — 19/12/2026 22:26 (UTC-05:00)
 
@@ -264,7 +267,7 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 
 - Actividad: usuario estándar `fissal` para el acceso SSH del coordinador y registro de su clave pública.
 - Estado: completada; primera conexión del coordinador pendiente.
-- Commit de referencia: `820cedc` (o el commit del registro 006).
+- Commit de referencia: `6d64278`.
 
 ### Actividades y resultados verificados
 
