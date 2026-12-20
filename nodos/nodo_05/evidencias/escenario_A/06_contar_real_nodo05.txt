@@ -1,0 +1,35 @@
+== escenario A REAL, nodo_05 ==
+fecha        : 2026-12-20T06:13:15-05:00
+commit codigo: 351d62e (nodos/nodo_04/Fissal.hs)
+SHA ejecutable: 19cd4a8204c0b457a3f488e896c010f529fb86764e269c912e4cecf24d0d6bfb
+SHA a5.csv   : 353bacf38852792c247f9501f12b92982f582ac53ae092547cde114fcb488a1f
+comando      : sudo -u fissal ./Fissal contar ../resultados/nodo_05.cnt ../datos/raw/a5.csv +RTS -N1 -s
+-----
+../resultados/nodo_05.cnt: 63086 canastas
+   3,660,123,144 bytes allocated in the heap
+      83,582,480 bytes copied during GC
+     124,105,296 bytes maximum residency (9 sample(s))
+       4,103,600 bytes maximum slop
+             211 MiB total memory in use (0 MiB lost due to fragmentation)
+
+                                     Tot time (elapsed)  Avg pause  Max pause
+  Gen  0       827 colls,     0 par    0.080s   0.078s     0.0001s    0.0010s
+  Gen  1         9 colls,     0 par    0.076s   0.073s     0.0081s    0.0310s
+
+  TASKS: 4 (1 bound, 3 peak workers (3 total), using -N1)
+
+  SPARKS: 0 (0 converted, 0 overflowed, 0 dud, 0 GC'd, 0 fizzled)
+
+  INIT    time    0.001s  (  0.001s elapsed)
+  MUT     time    1.086s  (  1.050s elapsed)
+  GC      time    0.156s  (  0.151s elapsed)
+  EXIT    time    0.001s  (  0.001s elapsed)
+  Total   time    1.244s  (  1.203s elapsed)
+
+  Alloc rate    3,368,784,319 bytes per MUT second
+
+  Productivity  87.3% of total user, 87.3% of total elapsed
+
+-----
+tamano nodo_05.cnt (bytes): 6783
+SHA-256 nodo_05.cnt       : 99b73f5d17f16165aaea46b475bff173e05aa90ce7ac23d208fa5241d1402af9

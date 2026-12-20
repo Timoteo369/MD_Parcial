@@ -1,0 +1,47 @@
+== 2026-12-20T06:18:34-05:00 clasificacion de reglas, codigo 351d62e, SHA ejecutable 19cd4a8204c0b457a3f488e896c010f529fb86764e269c912e4cecf24d0d6bfb
+Canastas: 130973   items distintos: 24   reglas: 190
+== 5.b CLASIFICACION DE REGLAS (5 periodos juntos, minsup 0.01, minconf 0.3): 190 reglas ==
+Criterios: UTIL lift>=2, conf>=0.35, sop>=0.02, no trivial | TRIVIAL conf>=0.95 (el consecuente casi esta determinado) | NEGATIVA lift<0.8
+
+UTILES (11 cumplen el criterio; se muestran las 6 de mayor lift):
+  G:LEUCEMIA -> EDAD<18   sop=0.0304 conf=0.3727 lift=9.03
+  EDAD<18 -> G:LEUCEMIA   sop=0.0304 conf=0.7373 lift=9.03
+  SEXO:M -> G:PROSTATA   sop=0.1047 conf=0.3516 lift=3.35
+  G:LEUCEMIA -> S:HOSP   sop=0.0404 conf=0.4942 lift=2.78
+  S:CE_NOMED -> S:QX_AMB   sop=0.0283 conf=0.3808 lift=2.62
+  S:CE_NOMED -> S:EMERG   sop=0.0381 conf=0.5126 lift=2.60
+
+TRIVIALES (4; se muestran las 5 de mayor confianza):
+  G:CUELLO_UTERINO -> SEXO:F   sop=0.2551 conf=0.9999 lift=1.42
+  G:PROSTATA -> SEXO:M   sop=0.1047 conf=0.9993 lift=3.35
+  S:CE_NOMED -> S:CE   sop=0.0737 conf=0.9906 lift=1.23
+  G:MAMA -> SEXO:F   sop=0.2690 conf=0.9600 lift=1.37
+
+NEGATIVAS (7 con lift<0.8; se muestran las 6 de menor lift):
+  EDAD<18 -> SEXO:F   sop=0.0186 conf=0.4505 lift=0.64
+  G:LEUCEMIA -> SEXO:F   sop=0.0387 conf=0.4745 lift=0.68
+  G:MAMA -> EDAD60+   sop=0.0849 conf=0.3028 lift=0.72
+  G:ESTOMAGO -> SEXO:F   sop=0.0713 conf=0.5129 lift=0.73
+  G:LINFOMA -> SEXO:F   sop=0.0499 conf=0.5101 lift=0.73
+  G:COLON -> S:DX   sop=0.0454 conf=0.3862 lift=0.74
+
+Caso G:PROSTATA -> SEXO:M:
+  G:PROSTATA -> SEXO:M   sop=0.1047 conf=0.9993 lift=3.35
+  Nota: la confianza 0.9993 deja unas pocas excepciones; se tratan como HIPOTESIS (posible error de registro u otra causa) a verificar, no como error automatico.
+
+== 5.c CONSOLIDACION CON LA COMPARACION DE 5 PERIODOS ==
+Reglas por periodo (2019..2023): [136, 152, 171, 184, 184]  | juntos: 190
+Reglas presentes en los 5 periodos: 112 de 195 distintas
+Reglas utiles/negativas/triviales seleccionadas y su estabilidad (lift por periodo):
+  G:LEUCEMIA -> EDAD<18: lifts [10.75, 8.01, 7.99, 9.22, 9.67]  ESTABLE (en los 5)
+  EDAD<18 -> G:LEUCEMIA: lifts [10.75, 8.01, 7.99, 9.22, 9.67]  ESTABLE (en los 5)
+  SEXO:M -> G:PROSTATA: lifts [3.25, 3.51, 3.53, 3.68, 3.61]  ESTABLE (en los 5)
+  G:LEUCEMIA -> S:HOSP: lifts [3.28, 2.61, None, 2.99, 3.1]  NO esta en todos
+  S:CE_NOMED -> S:QX_AMB: lifts [4.04, None, None, 3.32, None]  NO esta en todos
+  S:CE_NOMED -> S:EMERG: lifts [None, 1.98, 2.39, 2.82, 3.12]  NO esta en todos
+  G:CUELLO_UTERINO -> SEXO:F: lifts [1.44, 1.4, 1.39, 1.37, 1.38]  ESTABLE (en los 5)
+  G:PROSTATA -> SEXO:M: lifts [3.25, 3.51, 3.53, 3.68, 3.61]  ESTABLE (en los 5)
+  S:CE_NOMED -> S:CE: lifts [1.22, 1.09, 1.15, 1.2, 1.23]  ESTABLE (en los 5)
+  EDAD<18 -> SEXO:F: lifts [0.67, 0.6, 0.59, 0.61, 0.62]  ESTABLE (en los 5)
+  G:LEUCEMIA -> SEXO:F: lifts [0.69, 0.64, 0.64, 0.65, 0.66]  ESTABLE (en los 5)
+  G:MAMA -> EDAD60+: lifts [0.71, 0.82, 0.81, 0.81, 0.8]  ESTABLE (en los 5)

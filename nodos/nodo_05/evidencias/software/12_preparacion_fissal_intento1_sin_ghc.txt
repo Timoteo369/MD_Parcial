@@ -1,0 +1,6 @@
+== 2026-12-20T06:10:55-05:00 preparar cuenta fissal (nodo_05)
+-- entorno Haskell de fissal
+fissal
+bash: line 1: ghc: command not found
+bash: line 1: cabal: command not found
+FALTA GHC/CABAL en fissal

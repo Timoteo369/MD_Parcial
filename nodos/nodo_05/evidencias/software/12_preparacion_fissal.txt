@@ -1,0 +1,14 @@
+== 2026-12-20T06:12:11-05:00 preparar cuenta fissal (nodo_05), intento 2
+-- fissal no tiene GHC: se usa el ejecutable compilado en spark con el codigo del commit 351d62e
+-- SHA-256 de a5.csv
+original : 353bacf38852792c247f9501f12b92982f582ac53ae092547cde114fcb488a1f
+en fissal: 353bacf38852792c247f9501f12b92982f582ac53ae092547cde114fcb488a1f
+SHA-256 COINCIDE
+-- codigo fuente y ejecutable
+SHA-256 Fissal.hs: 00c15db340e709f84f75a52b211c83148c109096950a5bb4a3753785178699e8
+esperado         : 00c15db340e709f84f75a52b211c83148c109096950a5bb4a3753785178699e8
+SHA-256 ejecutable: 19cd4a8204c0b457a3f488e896c010f529fb86764e269c912e4cecf24d0d6bfb
+compilado con: The Glorious Glasgow Haskell Compilation System, version 9.10.3 ; ghc -O2 -threaded -rtsopts
+-- prueba rapida con mano.csv, ejecutada como fissal
+fissal
+Canastas: 8   items distintos: 16   reglas: 24

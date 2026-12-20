@@ -1,0 +1,14 @@
+== 2026-12-20T06:05:09-05:00
+commit 351d62e217b1bbf09f99943c1951ce38d7e4e80d
+autor Hector Barazorda
+fecha Sat Dec 19 18:06:19 2026 -0500
+asunto nodo_04: Pregunta 1, escenario A, particion B y Fissal.hs propuesto
+
+ nodos/nodo_04/Fissal.hs                            | 208 +++++++++++++++
+00c15db340e709f84f75a52b211c83148c109096950a5bb4a3753785178699e8  /home/spark/pruebas/Fissal_351d62e.hs
+[1 of 2] Compiling Main             ( Fissal_351d62e.hs, Fissal_351d62e.o )
+[2 of 2] Linking Fissal_351d62e
+Canastas: 8   items distintos: 16   reglas: 24
+X                -> Y                 soporte confianza     lift
+EDAD<18          -> G:LEUCEMIA         0.3750   1.0000     2.00
+SALIDA IDENTICA a mi version (a5.csv)

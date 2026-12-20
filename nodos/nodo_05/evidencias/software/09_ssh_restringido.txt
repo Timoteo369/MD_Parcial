@@ -1,0 +1,6 @@
+CONFIG OK, recargado
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+allowusers fissal@100.70.28.76

@@ -30,3 +30,11 @@
 ## Preguntas 4 y 5 (nodo_05)
 - P4: escenarios A y B simulados en una computadora (5 carpetas). A: 226 570 canastas, 172 reglas, .cnt 33 633 B en total. B: 130 973 canastas, 190 reglas, idéntico al modo local; 528 297 775 B por la red en un clúster real. 50 542 pacientes (38.6 %) están en más de un archivo. Evidencia: escenario_A/, escenario_B/, cnt/.
 - P5: reglas por periodo, caso G:PROSTATA -> SEXO:M (13 717 hombres, 10 mujeres), reglas negativas (63 de 190). Evidencia: pregunta_05/.
+
+## 20/12/2026 — Experimentos reales del nodo_05 (código común 351d62e)
+- Código común: commit 351d62e (`nodos/nodo_04/Fissal.hs`), SHA-256 `00c15db340e709f84f75a52b211c83148c109096950a5bb4a3753785178699e8`; salida idéntica a mi versión con mano.csv (8 canastas / 16 items / 24 reglas).
+- Cuenta dedicada `fissal`: a5.csv copiado con SHA-256 verificado contra el original (`353bacf3…8a1f`). En esa cuenta no hay GHC/Cabal; se usa el ejecutable compilado en `spark` a partir del commit 351d62e (SHA-256 del ejecutable `19cd4a82…6bfb`, ghc 9.10.3, `-O2 -threaded -rtsopts`). Evidencia: `software/12_preparacion_fissal*.txt`.
+- Escenario A real (`contar`, `-N1 -s`): 63 086 canastas, 1.203 s elapsed, residencia máxima 124 105 296 B, `nodo_05.cnt` 6 783 B (SHA-256 `99b73f5d…02af9`), idéntico al .cnt de la simulación. Evidencia: `escenario_A/06_*`, `07_*`.
+- Escenario B real (`particionar 5`): 1.015 s; partes p0..p4 = 40 320 906 / 39 101 112 / 39 897 602 / 40 094 634 / 39 462 055 B; 661 925 registros conservados; 63 086 pacientes, 0 repetidos entre partes; idénticas a la simulación. p4 reservada para el nodo_05. Evidencia: `escenario_B/08_*`, `09_*` (el intento 1 con errores de permisos se conserva como `…_intento1_permisos`).
+- Pregunta 5: clasificación de reglas (útiles/triviales/negativas) y consolidación con 5 periodos en `pregunta_05/06_*` y `07_recomendaciones_fissal.md`.
+- No se hizo una nueva fusión global; el nodo queda listo para recibir las cinco particiones p4. Los datos y particiones no se publican en el repositorio.

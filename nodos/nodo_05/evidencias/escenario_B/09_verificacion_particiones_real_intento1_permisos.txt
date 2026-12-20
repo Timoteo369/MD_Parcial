@@ -1,0 +1,22 @@
+== verificacion de particiones REALES, nodo_05 == 2026-12-20T06:14:50-05:00
+registros validos en a5.csv (20 campos y edad numerica): 661925
+/home/spark/pruebas/escenario_B_verificar.sh: line 7: /home/fissal/MD_Parcial/datos/particiones/a5.csv.p0: Permission denied
+p0: 40320906 bytes,  registros, 12646 pacientes distintos
+/home/spark/pruebas/escenario_B_verificar.sh: line 7: /home/fissal/MD_Parcial/datos/particiones/a5.csv.p1: Permission denied
+p1: 39101112 bytes,  registros, 12737 pacientes distintos
+/home/spark/pruebas/escenario_B_verificar.sh: line 7: /home/fissal/MD_Parcial/datos/particiones/a5.csv.p2: Permission denied
+p2: 39897602 bytes,  registros, 12534 pacientes distintos
+/home/spark/pruebas/escenario_B_verificar.sh: line 7: /home/fissal/MD_Parcial/datos/particiones/a5.csv.p3: Permission denied
+p3: 40094634 bytes,  registros, 12607 pacientes distintos
+/home/spark/pruebas/escenario_B_verificar.sh: line 7: /home/fissal/MD_Parcial/datos/particiones/a5.csv.p4: Permission denied
+p4: 39462055 bytes,  registros, 12562 pacientes distintos
+suma de registros en las 5 partes: 0  (debe ser 661925)
+suma de pacientes por parte      : 63086 (debe ser 63086)
+cat: '/home/fissal/MD_Parcial/resultados/ids_p?.tmp': No such file or directory
+pacientes repetidos entre partes : 0 (debe ser 0)
+comparacion con la simulacion (misma funcion hash):
+  p0 identica a la simulacion
+  p1 identica a la simulacion
+  p2 identica a la simulacion
+  p3 identica a la simulacion
+  p4 identica a la simulacion
