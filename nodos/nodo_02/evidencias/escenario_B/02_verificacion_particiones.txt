@@ -1,0 +1,20 @@
+Fecha: 2026-12-20 00:46 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+Archivo origen: datos/raw/a2.csv (472 630 filas validas, 42 336 pacientes distintos, 141 341 884 bytes)
+Codigo: nodos/nodo_02/Fissal.hs (identico a origin/nodo-04@351d62e)
+
+=== DETALLE DE PARTICIONES (datos/particiones/) ===
+Archivo             Filas          Bytes    Pacientes  Destino
+a2.csv.p0           90826       27086925         8267  nodo_01
+a2.csv.p1           94216       28074679         8615  nodo_02 (conservada local)
+a2.csv.p2           94714       28266873         8433  nodo_03
+a2.csv.p3           97519       29038639         8471  nodo_04
+a2.csv.p4           95355       28401907         8550  nodo_05
+
+=== VERIFICACION DE INTEGRIDAD ===
+Suma filas (p0..p4):               472630  (esperado: 472630) -> OK=True
+Suma bytes (p0..p4):               140869023
+Pacientes distintos totales:       42336  (esperado: 42336) -> OK=True
+Pacientes repetidos entre partes:  0  (esperado: 0) -> OK=True
+Registros validos perdidos:        0
+Estado: p1 conservada para nodo_02; p0, p2, p3 y p4 listas para distribucion coordinada (sin enviar aun).

@@ -11,7 +11,7 @@ Esta bitácora será consultada por los asistentes de IA para mantener la contin
 | Nodo | Periodo | Configuración | Desarrollo | Última actualización |
 |---|---|---|---|---|
 | nodo_01 | 2019 | Registro local finalizado; SCP local verificado; restricciones específicas e integración pendientes | En progreso | 19/12/2026 |
-| nodo_02 | 2020 | Pendiente | Pendiente | — |
+| nodo_02 | 2020 | Windows 11 Pro, GHC 9.10.3 + parallel, Tailscale y OpenSSH (`sshd`) configurados | Pregunta 1 (a, b, c, d) completada | 19/12/2026 |
 | nodo_03 | 2021 | Pendiente | Pendiente | — |
 | nodo_04 | 2022 | Pendiente | Pendiente | — |
 | nodo_05 | 2023 | Pendiente | Pendiente | — |
@@ -841,6 +841,37 @@ Actualizados configuracion.md y avance.md del nodo_01 y esta bitácora, preserva
 
 
 ## Formato obligatorio para nuevos registros
+
+### Registro 026 — 19/12/2026 23:55 (UTC-05:00)
+
+- Nodo responsable: nodo_02.
+- Integrante: Richard Braulio Puma Condori.
+- Pregunta o actividad: Pregunta 1, apartado 1.d (H1 y H2 sobre `a2.csv`).
+- Estado: completada.
+- Commit asociado: `origin/nodo-04@351d62e` (fuente de `Fissal.hs` propuesto); commit propio de publicación en `nodo-02`.
+
+#### Actividades realizadas
+
+Se ejecutó `git fetch origin`, se recuperó `origin/nodo-04:nodos/nodo_04/Fissal.hs` en `nodos/nodo_02/Fissal.hs` (sin modificar el `Fissal.hs` raíz), se verificaron dependencias bajo `desktop-5ae5ug5\user`, se compiló con GHC 9.10.3 (`-O2 -threaded -rtsopts`) y se ejecutaron pruebas de H1 y H2 sobre `datos/raw/a2.csv` (periodo 2020) redactando los documentos de identidad de pacientes.
+
+#### Resultados obtenidos
+
+- Compilación correcta sin errores ni advertencias.
+- H1 (`edad`): límites `0, 17 -> EDAD<18`, `18, 39 -> EDAD18-39`, `40, 59 -> EDAD40-59`, `60, 120 -> EDAD60+`.
+- H2 (`fila`): rechazo correcto de cabecera, 19 campos, 21 campos, edad no numérica (`'abc'`, `'40x'`), edad vacía y línea vacía.
+- Procesamiento completo de `a2.csv`: `472 631` líneas leídas, `472 630` válidas (`Just`), `1` rechazada (`Nothing`, cabecera). Rango de edad `0–120`; `SEXO`: `Femenino` (`338 905`), `Masculino` (`133 725`).
+
+#### Archivos creados o modificados
+
+`nodos/nodo_02/Fissal.hs`, `nodos/nodo_02/evidencias/pregunta_01/03_pruebas_h1_h2.txt`, `nodos/nodo_02/avance.md`, `nodos/nodo_02/configuracion.md` y `BITACORA.md`.
+
+#### Evidencias
+
+`nodos/nodo_02/evidencias/pregunta_01/03_pruebas_h1_h2.txt`.
+
+#### Próxima actividad
+
+Consolidación grupal de la Pregunta 1 por parte de `nodo_01`.
 
 ### Registro XXX — DD/MM/AAAA HH:MM
 

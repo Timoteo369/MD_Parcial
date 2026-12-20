@@ -1,0 +1,24 @@
+Fecha: 2026-12-19 21:11 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+
+Instalación de OpenSSH Server:
+- winget install --id Microsoft.OpenSSH.Preview --exact --accept-source-agreements --accept-package-agreements
+  (Versión instalada: OpenSSH Preview 10.4.0.0)
+- Start-Service sshd
+- Set-Service -Name sshd -StartupType Automatic
+- Regla de firewall OpenSSH-Server-In-TCP (Inbound, Allow, TCP 22) presente (PrimaryStatus: OK).
+  Nota: Add-WindowsCapability quedó sin registrar el servicio sshd, por lo que se instaló mediante winget.
+
+Verificación:
+- Usuario Windows: desktop-5ae5ug5\user
+- Get-Service Tailscale, sshd:
+  Running  sshd       OpenSSH SSH Server
+  Running  Tailscale  Tailscale
+- Get-NetTCPConnection -LocalPort 22 -State Listen:
+  LocalAddress ::      LocalPort 22  State Listen  OwningProcess 22180
+  LocalAddress 0.0.0.0 LocalPort 22  State Listen  OwningProcess 22180
+- Test-NetConnection -ComputerName 127.0.0.1 -Port 22:
+  TcpTestSucceeded : True
+- tailscale status:
+  100.89.203.74  desktop-5ae5ug5  RichardPumaC@  windows  -
+  100.70.28.76   tesla369         Timoteo369@    linux    -

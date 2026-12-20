@@ -1,0 +1,22 @@
+Fecha: 2026-12-19 21:18 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+
+Comandos ejecutados en PowerShell como Administrador:
+- Set-NetFirewallRule -Name "OpenSSH-Server-In-TCP" -Enabled True -LocalAddress 100.89.203.74 -RemoteAddress 100.70.28.76
+- Disable-NetFirewallRule -Name "{6E616368-04ED-4240-9352-8167D72ED5D2}"
+- Start-Service sshd
+- Set-Service -Name sshd -StartupType Automatic
+
+Verificación (solo lectura):
+Name                                   DisplayName                       Enabled LocalAddress  RemoteAddress
+----                                   -----------                       ------- ------------  -------------
+OpenSSH-Server-In-TCP                  OpenSSH Server (sshd)                True 100.89.203.74 100.70.28.76
+{6E616368-04ED-4240-9352-8167D72ED5D2} OpenSSH SSH Server Preview (sshd)   False Any           Any
+
+Status  Name      StartType
+------  ----      ---------
+Running sshd      Automatic
+Running Tailscale Automatic
+
+Puerto 22: Listen en :: y 0.0.0.0
+whoami: desktop-5ae5ug5\user

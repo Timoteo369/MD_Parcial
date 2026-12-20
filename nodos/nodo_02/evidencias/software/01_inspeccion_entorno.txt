@@ -1,0 +1,29 @@
+Fecha: 2026-12-19 18:13 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+Periodo asignado: 2020 (a2.csv)
+
+Comandos ejecutados:
+- git -C "c:\Users\user\Downloads\EXAMEN DE MINERIA\MD_Parcial" rev-parse --show-toplevel
+- git -C "c:\Users\user\Downloads\EXAMEN DE MINERIA\MD_Parcial" branch --show-current
+- git -C "c:\Users\user\Downloads\EXAMEN DE MINERIA\MD_Parcial" rev-parse HEAD
+- git -C "c:\Users\user\Downloads\EXAMEN DE MINERIA\MD_Parcial" status --short --branch
+- Verificación de herramientas: git, ssh, scp, tailscale, ghc, cabal, ghcup, python
+
+Salidas observadas:
+C:/Users/user/Downloads/EXAMEN DE MINERIA/MD_Parcial
+nodo-02
+a652f1f948213257cc6980481c2ea86e32303931
+## nodo-02...origin/nodo-02
+
+Herramientas:
+git       : C:\Program Files\Git\cmd\git.exe (git version 2.52.0.windows.1)
+ssh       : C:\WINDOWS\System32\OpenSSH\ssh.exe
+scp       : C:\WINDOWS\System32\OpenSSH\scp.exe
+python    : C:\Users\user\AppData\Local\Programs\Python\Python311\python.exe
+tailscale : NO_ENCONTRADO
+ghc       : NO_ENCONTRADO
+cabal     : NO_ENCONTRADO
+ghcup     : NO_ENCONTRADO
+
+Dataset:
+datos/raw/a2.csv -> 141341884 bytes (copiado sin modificaciones desde datasets/ periodo 2020)

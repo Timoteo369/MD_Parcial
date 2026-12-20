@@ -1,0 +1,46 @@
+Fecha: 2026-12-19 23:55 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+Archivo analizado: datos/raw/a2.csv (periodo 2020, 472 630 filas de datos)
+Fuente Fissal.hs: origin/nodo-04:nodos/nodo_04/Fissal.hs (commit 351d62e), copiado a nodos/nodo_02/Fissal.hs
+
+=== VERIFICACION DE ENTORNO Y COMPILACION (cuenta desktop-5ae5ug5\user) ===
+GHC: 9.10.3
+Dependencias: base-4.20.2.0, bytestring-0.12.2.0, containers-0.7, deepseq-1.5.0.0, parallel-3.3.0.0
+Compilacion:
+  ghc -O2 -threaded -rtsopts -package bytestring -package containers -package deepseq -package parallel -outputdir <scratch> -o <scratch>\Fissal.exe nodos/nodo_02/Fissal.hs
+Resultado: [1 of 2] Compiling Main ... / [2 of 2] Linking ... Fissal.exe (exit code 0, sin errores ni advertencias)
+
+=== PRUEBA H1: limites de rangos de edad ===
+edad 0   -> "EDAD<18"
+edad 17  -> "EDAD<18"
+edad 18  -> "EDAD18-39"
+edad 39  -> "EDAD18-39"
+edad 40  -> "EDAD40-59"
+edad 59  -> "EDAD40-59"
+edad 60  -> "EDAD60+"
+edad 120 -> "EDAD60+"
+
+=== LECTURA DE datos/raw/a2.csv ===
+Total lineas (leerFilas): 472631
+
+=== PRUEBA H2: rechazo de cabecera ===
+cabecera -> Nothing
+
+=== PRUEBA H2: casos invalidos sinteticos ===
+19 campos     -> Nothing
+21 campos     -> Nothing
+edad 'abc'    -> Nothing
+edad '40x'    -> Nothing
+edad vacia '' -> Nothing
+linea vacia   -> Nothing
+
+=== PRUEBA H2: dos primeras filas de datos de a2.csv (documento redactado) ===
+fila 1 (linea 2 CSV): Just (<DOCUMENTO_REDACTADO>, Canasta 56 (item edad="EDAD40-59") ["G:MAMA","LIMA","S:CE","SEXO:F"])
+fila 2 (linea 3 CSV): Just (<DOCUMENTO_REDACTADO>, Canasta 67 (item edad="EDAD60+") ["G:MAMA","LIMA","S:CE","SEXO:F"])
+
+=== PRUEBA H2: procesamiento completo de a2.csv ===
+Filas validas (Just):       472630
+Filas rechazadas (Nothing): 1
+Edad minima: 0 | Edad maxima: 120
+Valores columna SEXO (13): [("Femenino",338905),("Masculino",133725)]
+Items SERVICIO generados:  [("S:CE",332267),("S:CE_NOMED",7528),("S:DX",75557),("S:EMERG",15126),("S:HOSP",9071),("S:OTRO",20521),("S:QX_AMB",7824),("S:QX_INTERN",4101),("S:UCI",635)]
