@@ -260,4 +260,41 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 
 ### Siguiente actividad
 
-Primera conexión SSH/SCP del coordinador hacia el nodo 03 y verificación de la huella.
+
+## Registro 007 — 19/12/2026 22:48 (UTC-05:00)
+
+- Actividad: usuario estándar `fissal` para el acceso SSH del coordinador y registro de su clave pública.
+- Estado: completada; primera conexión del coordinador pendiente.
+- Commit de referencia: `820cedc` (o el commit del registro 006).
+
+### Actividades y resultados verificados
+
+- 22:36:17: creado el usuario local `fissal`, habilitado, miembro solo de Usuarios (S-1-5-32-545).
+  Contraseña definida por la responsable del nodo; no se registra ni se comparte.
+- Clave pública del nodo_01 (`ssh-ed25519 ... FISSAL-nodo-01`) registrada en
+  `C:\Users\fissal\.ssh\authorized_keys` (22:48:28): dueño `DESKTOP-BGDBMJQ\fissal`; permisos sin herencia,
+  solo SYSTEM, Administradores y fissal con control total.
+
+### Incidencias y soluciones
+
+- `Start-Process -Credential` falló tres veces con «usuario o contraseña incorrectos»: probable error al teclear
+  la contraseña en `Read-Host` (no pide confirmación). Se redefinió con `net user fissal *` (con confirmación).
+- Luego falló con «El nombre del directorio no es válido»: `fissal` no puede acceder a la carpeta del proyecto;
+  se resolvió con `-WorkingDirectory C:\Windows\System32`, lo que creó el perfil `C:\Users\fissal`.
+- La clave se registró por error una vez en `C:\Users\aracely\.ssh\authorized_keys` (comandos ejecutados en la
+  ventana propia). El archivo contenía solo esa línea y se eliminó; verificado `False`.
+- La consola de `fissal` no admitió el pegado de varias líneas, y `-EncodedCommand` superó el límite de 1024
+  caracteres de la línea de comandos al ejecutar como otro usuario. La clave se registró desde la sesión de
+  administrador, asignando dueño y permisos a `fissal` con `icacls`.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Creación del usuario | `evidencias/software/11_usuario_fissal.txt` | Verificada |
+| Clave, permisos y corrección | `evidencias/software/12_authorized_keys_fissal.txt` | Verificada |
+| Captura «Clave del nodo_01 registrada para el usuario fissal» | `evidencias/software/12_authorized_keys_fissal.png` | Pendiente |
+
+### Siguiente actividad
+
+Primera conexión SSH del coordinador (`ssh fissal@100.71.234.16`) con verificación de la huella ED25519.
