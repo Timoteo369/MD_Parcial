@@ -144,3 +144,45 @@ Esperar prueba de conexión SSH/SCP desde `nodo-01` (`100.70.28.76`) hacia `user
 ### Siguiente actividad
 
 Esperar consolidación de la Pregunta 1 por parte de `nodo_01` e instrucciones para las siguientes preguntas.
+
+## 20/12/2026, 00:55 (UTC-05:00) — Escenario A, Escenario B (partición), Pregunta 5.c y capturas PNG completas
+
+- Estado: **completada** hasta la preparación de particiones (detenido antes de distribución/conteo recibido/fusión global, pendientes de coordinación con `nodo_01`).
+- Verificación de código: `nodos/nodo_02/Fissal.hs` (`8 413` bytes, SHA-256 `00c15db340e709f84f75a52b211c83148c109096950a5bb4a3753785178699e8`) confirmado idéntico byte a byte a `origin/nodo-04:nodos/nodo_04/Fissal.hs` (`351d62e`).
+
+### Resultados verificados
+
+- **Escenario A (`Fissal.exe contar resultados/pregunta_04/escenario_A/nodo_02.cnt datos/raw/a2.csv +RTS -N1 -s`):**
+  - `nodo_02.cnt`: `7 005` bytes, **`42 336` canastas** (coincidencia exacta con la referencia del coordinador).
+  - Tiempo elapsed: `1.027s` (`MUT 0.918s`, `GC 0.108s`, productividad `89.4%`).
+  - `maximum residency`: `112 221 040` bytes (`141 MiB` total memory in use).
+- **Escenario B (`Fissal.exe particionar 5 datos/particiones/a2.csv +RTS -N1 -s`):**
+  - Tiempo elapsed: `1.053s` (`MUT 1.042s`, `GC 0.010s`, productividad `98.9%`).
+  - `maximum residency`: `151 008` bytes (`7 MiB` total memory in use).
+  - `a2.csv.p0`: `90 826` filas / `27 086 925` bytes / `8 267` pacientes (`nodo_01`).
+  - `a2.csv.p1`: `94 216` filas / `28 074 679` bytes / `8 615` pacientes (**`nodo_02`, conservada local**).
+  - `a2.csv.p2`: `94 714` filas / `28 266 873` bytes / `8 433` pacientes (`nodo_03`).
+  - `a2.csv.p3`: `97 519` filas / `29 038 639` bytes / `8 471` pacientes (`nodo_04`).
+  - `a2.csv.p4`: `95 355` filas / `28 401 907` bytes / `8 550` pacientes (`nodo_05`).
+  - Integridad: suma `472 630` filas (`0` registros válidos perdidos), `42 336` pacientes distintos totales, `0` pacientes repetidos entre partes.
+- **Pregunta 5.c (`Fissal.exe local 0.01 0.3 datos/raw/a2.csv +RTS -N1 -s`):**
+  - `42 336` canastas, `24` ítems distintos, **`152` reglas**.
+  - Tiempo elapsed: `1.329s` (`MUT 1.201s`, `GC 0.127s`, productividad `90.3%`).
+  - `maximum residency`: `113 104 936` bytes (`141 MiB` total memory in use).
+  - Top 3 por lift: `EDAD<18 -> G:LEUCEMIA` (`sop=0.0448`, `conf=0.8251`, `lift=8.01`), `G:LEUCEMIA -> EDAD<18` (`sop=0.0448`, `conf=0.4347`, `lift=8.01`), `G:PROSTATA -> SEXO:M` (`sop=0.1025`, `conf=1.0000`, `lift=3.51`).
+
+### Capturas PNG verificadas y asociadas a sus TXT
+
+- `hardware/01_hardware.png` (registro previo `01_hardware.txt`).
+- `software/02_ghc_paquetes.png` (registro previo `02_ghc_paquetes.txt`).
+- `pregunta_01/01_analisis_a2_csv.png` (registro previo `01_analisis_a2_csv.txt` — 1.a y 1.c).
+- `pregunta_01/02_prueba_readfile.png` (registro previo `02_prueba_readfile.txt` — 1.b).
+- `pregunta_01/03_pruebas_h1_h2.png` (registro previo `03_pruebas_h1_h2.txt` — 1.d).
+- `escenario_A/01_contar_real.png` (`01_contar_real.txt`).
+- `escenario_B/01_particionar_real.png` (`01_particionar_real.txt`).
+- `escenario_B/02_verificacion_particiones.png` (`02_verificacion_particiones.txt`).
+- `pregunta_05/01_reglas_periodo_a2.png` (`01_reglas_periodo_a2.txt`).
+
+### Siguiente actividad
+
+Coordinar con Timoteo (`nodo_01`) la distribución de `p0, p2, p3, p4`, el conteo de las 5 particiones recibidas en `nodo_02` y la fusión global.

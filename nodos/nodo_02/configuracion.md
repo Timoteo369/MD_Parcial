@@ -3,7 +3,7 @@
 Responsable: Richard Braulio Puma Condori. Trabajador, periodo 2020 (`a2.csv`).
 Actualización: 19/12/2026, 18:13 (UTC-05:00). Rama: `nodo-02`.
 Commit base de referencia: `a652f1f948213257cc6980481c2ea86e32303931`.
-Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Server (`sshd`) configurados localmente**; `nodo-01` visible en Tailscale (`tesla369`, `100.70.28.76`); copia propuesta `nodos/nodo_02/Fissal.hs` (desde `origin/nodo-04@351d62e`) compilada y probada para actividad `1(d)` bajo `desktop-5ae5ug5\user`.
+Estado: **configuración local, Pregunta 1 (a–d), Escenario A (`nodo_02.cnt`), partición Escenario B (`p0..p4`, `p1` conservada) y Pregunta 5.c completados con TXT y PNG verificados**; distribución coordinada de particiones, conteo recibido y fusión global pendientes con `nodo_01`.
 
 ## Características verificadas
 
@@ -21,12 +21,11 @@ Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Serve
 | Dependencias | `base-4.20.2.0`; `bytestring-0.12.2.0`; `containers-0.7`; `deepseq-1.5.0.0`; `parallel-3.3.0.0` |
 | Tailscale | Tailscale `1.106.6` conectado a `timoteo369.github` (`desktop-5ae5ug5`, IPv4 `100.89.203.74`, IPv6 `fd7a:115c:a1e0::ad38:cb4c`, cuenta `RichardPumaC@`) |
 
-## Evidencias
+## Evidencias (TXT + PNG verificados)
 
-- [Inspección inicial del entorno y Git](evidencias/software/01_inspeccion_entorno.txt)
-- [Verificación de GHC, Cabal y dependencias](evidencias/software/02_ghc_paquetes.txt)
-- [Instalación y estado de Tailscale](evidencias/software/04_conectividad.txt)
-- [Instalación y verificación de OpenSSH Server (sshd)](evidencias/software/05_openssh_server.txt)
-- [Restricción de firewall SSH a IPs de Tailscale](evidencias/software/06_firewall_ssh_tailscale.txt)
-- [Pruebas H1 y H2 (actividad 1.d) sobre a2.csv](evidencias/pregunta_01/03_pruebas_h1_h2.txt)
-- [Inventario de hardware y sistema operativo](evidencias/hardware/01_hardware.txt)
+- Hardware: [01_hardware.txt](evidencias/hardware/01_hardware.txt) | [01_hardware.png](evidencias/hardware/01_hardware.png)
+- Software: [01_inspeccion_entorno.txt](evidencias/software/01_inspeccion_entorno.txt) | [02_ghc_paquetes.txt](evidencias/software/02_ghc_paquetes.txt) | [02_ghc_paquetes.png](evidencias/software/02_ghc_paquetes.png) | [04_conectividad.txt](evidencias/software/04_conectividad.txt) | [05_openssh_server.txt](evidencias/software/05_openssh_server.txt) | [06_firewall_ssh_tailscale.txt](evidencias/software/06_firewall_ssh_tailscale.txt)
+- Pregunta 1 (a–d): [01_analisis_a2_csv.txt](evidencias/pregunta_01/01_analisis_a2_csv.txt) | [01_analisis_a2_csv.png](evidencias/pregunta_01/01_analisis_a2_csv.png) | [02_prueba_readfile.txt](evidencias/pregunta_01/02_prueba_readfile.txt) | [02_prueba_readfile.png](evidencias/pregunta_01/02_prueba_readfile.png) | [03_pruebas_h1_h2.txt](evidencias/pregunta_01/03_pruebas_h1_h2.txt) | [03_pruebas_h1_h2.png](evidencias/pregunta_01/03_pruebas_h1_h2.png)
+- Escenario A: [01_contar_real.txt](evidencias/escenario_A/01_contar_real.txt) | [01_contar_real.png](evidencias/escenario_A/01_contar_real.png) | [nodo_02.cnt](../../resultados/pregunta_04/escenario_A/nodo_02.cnt)
+- Escenario B (partición): [01_particionar_real.txt](evidencias/escenario_B/01_particionar_real.txt) | [01_particionar_real.png](evidencias/escenario_B/01_particionar_real.png) | [02_verificacion_particiones.txt](evidencias/escenario_B/02_verificacion_particiones.txt) | [02_verificacion_particiones.png](evidencias/escenario_B/02_verificacion_particiones.png)
+- Pregunta 5.c (periodo 2020): [01_reglas_periodo_a2.txt](evidencias/pregunta_05/01_reglas_periodo_a2.txt) | [01_reglas_periodo_a2.png](evidencias/pregunta_05/01_reglas_periodo_a2.png)
