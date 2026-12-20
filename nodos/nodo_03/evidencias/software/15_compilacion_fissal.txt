@@ -1,0 +1,27 @@
+﻿Fecha: 20/12/2026 06:04:01
+Fuente: nodos\nodo_03\Fissal.hs  SHA-256 00C15DB340E709F84F75A52B211C83148C109096950A5BB4A3753785178699E8
+Comando: ghc -O2 -threaded -rtsopts -fforce-recomp -package bytestring -package containers -package deepseq -package parallel -outputdir %TEMP%\md_nodo03\fissal -o Fissal.exe nodos\nodo_03\Fissal.hs
+=== Compilacion
+Loaded package environment from C:\Users\aracely\AppData\Roaming\ghc\x86_64-mingw32-9.10.3\environments\default
+[1 of 2] Compiling Main             ( nodos\nodo_03\Fissal.hs, C:\Users\aracely\AppData\Local\Temp\md_nodo03\fissal\Main.o )
+[2 of 2] Linking Fissal.exe
+codigo de salida: 0
+=== Ejecutable
+
+
+Name          : Fissal.exe
+Length        : 17980416
+LastWriteTime : 20/12/2026 06:04:07
+
+
+
+SHA-256: 06C4E411A82008C584A8E9DFAD61CDF682388B8EC8FD4BCEB1377F6196A05EF0
+=== RTS (debe indicar version threaded)
+
+ ,("GHC version", "9.10.3")
+ ,("RTS way", "rts_thr")
+=== Ejecucion sin argumentos
+uso: local | particionar | contar | fusionar (ver enunciado)
+
+
+

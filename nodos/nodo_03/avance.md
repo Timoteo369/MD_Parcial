@@ -301,4 +301,140 @@ Ver registro 007.
 
 ### Siguiente actividad
 
-Primera conexión SSH del coordinador (`ssh fissal@100.71.234.16`) con verificación de la huella ED25519.
+Ver registro 008.
+
+## Registro 008 — 20/12/2026 05:45 (UTC-05:00)
+
+- Actividad: revisión del repositorio y verificación de red (actividades 1 y 2).
+- Estado: completada.
+- Commit de referencia: `feb494a`.
+
+### Resultados verificados
+
+- `git fetch origin`: rama `nodo-03` sincronizada con `origin/nodo-03` (`feb494a`), sin cambios locales.
+  Referencias: `origin/nodo-01` en `66ff640`, `origin/nodo-04` en `351d62e`.
+- Según la bitácora del coordinador (19–20/12): SSH y SCP con el nodo 03 verificados, `a3.csv` transferido a la
+  cuenta `fissal` con SHA-256 coincidente; la desconexión del nodo 03 impidió el conteo remoto del escenario A.
+- 05:45:39: Tailscale activo (100.71.234.16); `tesla369` offline (visto hace 4 h), ping sin respuesta.
+  `sshd` Running/Automatic, puerto 22 en escucha; regla de firewall sin cambios
+  (perfil Any, 100.71.234.16 ← 100.70.28.76).
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Verificación de red | `evidencias/software/13_verificacion_red_20dic.txt` | Verificada |
+| Captura «Verificación de Tailscale y SSH del 20/12» (2 partes) | `evidencias/software/13_verificacion_red_20dic_01.png`, `13_verificacion_red_20dic_02.png` | Confirmada |
+
+### Incidencias
+
+- Nodo_01 desconectado durante la verificación; no afecta las actividades locales del nodo 03.
+
+### Siguiente actividad
+
+Ver registro 009.
+
+## Registro 009 — 20/12/2026 06:04 (UTC-05:00)
+
+- Actividad: implementación común de Fissal.hs, pregunta 1.d y compilación (actividades 3 a 5).
+- Estado: completada.
+- Commit de referencia: `feb494a`.
+
+### Resultados verificados
+
+**Fissal.hs común** (05:50:33)
+- Copiado de `351d62e:nodos/nodo_04/Fissal.hs` a `nodos/nodo_03/Fissal.hs` (copia binaria con `cmd /c git show`).
+- Objeto Git `5931b44805548761fb686f5605e3de5aa4f62ae3`, idéntico al de `351d62e` y al `Fissal.hs` de `origin/nodo-01`.
+- SHA-256 `00C15DB340E709F84F75A52B211C83148C109096950A5BB4A3753785178699E8`; 8 413 bytes; 0 `undefined`.
+- Módulos importados: bytestring, containers, deepseq, parallel y base (verificados en el registro 003).
+
+**Pregunta 1.d** (05:55:03; `ghci` con `nodos/nodo_03/pruebas/prueba_h1_h2.ghci`)
+- H1: 0 y 17 → `EDAD<18`; 18 y 39 → `EDAD18-39`; 40 y 59 → `EDAD40-59`; 60 y 95 → `EDAD60+`.
+- H2 rechaza (`Nothing`): cabecera real de a3.csv, filas de 19 y 21 campos, edad `abc`, vacía y `45a`, línea vacía.
+- Observación: H2 acepta una edad negativa (`-5` → `Just`, rango `EDAD<18`) porque `B.readInt` admite signo;
+  a3.csv no contiene edades negativas, por lo que no afecta los resultados.
+- Dos primeras filas reales (documento oculto, 27 caracteres): LIMA METROPOLITANA, CANCER DE MAMA, Femenino,
+  edades 57 y 58, «Apoyo al diagnóstico» → items `["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"]`.
+
+**Compilación** (06:04:01)
+- `ghc -O2 -threaded -rtsopts -fforce-recomp -package bytestring -package containers -package deepseq -package parallel`
+  `-outputdir %TEMP%\md_nodo03\fissal -o Fissal.exe nodos\nodo_03\Fissal.hs`: código 0.
+- `Fissal.exe`: 17 980 416 bytes; SHA-256 `06C4E411A82008C584A8E9DFAD61CDF682388B8EC8FD4BCEB1377F6196A05EF0`;
+  RTS `rts_thr`, GHC 9.10.3. Se eliminó antes el `Fissal.exe` compilado el 19/12 desde el esqueleto.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Copia y verificación de Fissal.hs | `evidencias/software/14_fissal_comun.txt` | Verificada |
+| Validación H1 y H2 | `evidencias/pregunta_01/04_validacion_h1_h2.txt` | Verificada |
+| Script de prueba | `pruebas/prueba_h1_h2.ghci` | Verificada |
+| Compilación | `evidencias/software/15_compilacion_fissal.txt` | Verificada |
+| Captura «Fissal.hs común idéntico a 351d62e» | `evidencias/software/14_fissal_comun.png` | Confirmada |
+| Captura «Validación de H1 y H2 sobre a3.csv» | `evidencias/pregunta_01/04_validacion_h1_h2.png` | Confirmada |
+| Captura «Compilación de Fissal.hs con -O2 -threaded -rtsopts» | `evidencias/software/15_compilacion_fissal.png` | Confirmada |
+
+### Incidencias
+
+- El `:quit` del script no cerró GHCi; se escribió manualmente. El aviso `[-Wx-partial]` por `head` proviene
+  del script de prueba, no de Fissal.hs.
+
+### Siguiente actividad
+
+Ver registro 010.
+
+## Registro 010 — 20/12/2026 07:04 (UTC-05:00)
+
+- Actividad: escenario A, escenario B (particionado local) y pregunta 5.c (actividades 6 a 9).
+- Estado: completada; intercambio de particiones y fusión global pendientes (coordinador).
+- Commit de referencia: `feb494a`. Ejecutable `Fissal.exe` SHA-256 `06C4E411…5EF0`.
+
+### Resultados verificados
+
+**Escenario A** (06:16:06): `.\Fissal.exe contar resultados\pregunta_04\escenario_A\nodo_03.cnt datos\raw\a3.csv +RTS -N1 -s`
+- Código 0; **39 358 canastas**; 24 ítems y 268 pares.
+- `nodo_03.cnt`: 7 066 bytes; SHA-256 `A2A3FEF43B96E813C10C931AD190151F3D77AAA5AC03D109B2B4F85666DE0A3C`.
+- `+RTS -s`: elapsed 1,183 s (MUT 1,067 s; GC 0,115 s); maximum residency 119 014 032 bytes;
+  141 MiB → 140 MiB en uso; 2 512 168 288 bytes asignados; productividad 90,2 %. RAM libre previa: 3 571 208 192 bytes.
+
+**Escenario B** (06:41:59): copia de `a3.csv` en `datos\particiones\` y `.\Fissal.exe particionar 5 datos\particiones\a3.csv +RTS -N1 -s`
+- Código 0; original sin cambios (SHA-256 `DBFBEB2A…FDB7`).
+- `+RTS -s`: elapsed 0,897 s; maximum residency 143 264 bytes; 7 MiB en uso.
+- Partes (bytes / filas / pacientes): p0 23 567 788 / 78 369 / 7 811; p1 24 145 962 / 80 287 / 7 900;
+  p2 24 369 049 / 81 085 / 7 845; p3 24 156 195 / 80 424 / 7 806; p4 24 372 703 / 81 294 / 7 996.
+- Total 401 459 filas (= atenciones válidas) y 39 358 pacientes (= canastas del escenario A);
+  **0 pacientes en más de una parte**.
+- 06:55:58: p2 reservada en `datos\particiones\nodo_03_propia\`; p0, p1, p3 y p4 en `datos\particiones\enviar\nodo_0X\`
+  con SHA-256 íntegro. Sin transferencia. Git no rastrea `datos/particiones`.
+
+**Pregunta 5.c** (07:04:05): `.\Fissal.exe local 0.01 0.3 datos\raw\a3.csv +RTS -N1 -s`
+- Código 0; 39 358 canastas; 24 ítems; **171 reglas**.
+- Mayor lift: `EDAD<18 → G:LEUCEMIA` (soporte 0,0439; confianza 0,8273; lift 7,99); menor lift: `EDAD<18 → SEXO:F` (0,59).
+- `+RTS -s`: elapsed 1,229 s; maximum residency 120 185 392 bytes; 141 MiB en uso.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Conteo real escenario A | `evidencias/escenario_A/01_contar_real.txt` | Verificada |
+| Archivo de conteos | `../../resultados/pregunta_04/escenario_A/nodo_03.cnt` | Verificada |
+| Particionado real | `evidencias/escenario_B/01_particionar_real.txt` | Verificada |
+| Verificación de particiones | `evidencias/escenario_B/02_verificacion_particiones.txt` | Verificada |
+| Preparación para distribución | `evidencias/escenario_B/03_preparacion_distribucion.txt` | Verificada |
+| Reglas del periodo 2021 | `evidencias/pregunta_05/01_reglas_periodo_a3.txt` | Verificada |
+| Captura «Conteo real del escenario A en el nodo 03» (2 partes) | `evidencias/escenario_A/01_contar_real_01.png`, `01_contar_real_02.png` | Confirmada |
+| Captura «Particionado real de a3.csv» (2 partes) | `evidencias/escenario_B/01_particionar_real_01.png`, `01_particionar_real_02.png` | Confirmada |
+| Captura «Verificación de las cinco particiones» (2 partes) | `evidencias/escenario_B/02_verificacion_particiones_01.png`, `02_verificacion_particiones_02.png` | Confirmada |
+| Captura «Particiones preparadas, p2 reservada» (2 partes) | `evidencias/escenario_B/03_preparacion_distribucion_01.png`, `03_preparacion_distribucion_02.png` | Confirmada |
+| Captura «Reglas del periodo 2021» | `evidencias/pregunta_05/01_reglas_periodo_a3.png` | Confirmada |
+
+### Incidencias
+
+- La preparación de distribución falló una vez por un error de sintaxis de PowerShell (`foreach` canalizado);
+  no se ejecutó ningún comando. Se repitió con el bloque corregido.
+- El guardado de 5.c falló porque no existía `evidencias/pregunta_05`; se creó la carpeta y se guardó la misma salida
+  ya obtenida, sin repetir la ejecución.
+
+### Siguiente actividad
+
+Intercambio de particiones p2 y fusión global, coordinados por el nodo_01.

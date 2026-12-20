@@ -1,0 +1,43 @@
+﻿Fecha: 20/12/2026 05:55:03
+Fissal.hs SHA-256: 00C15DB340E709F84F75A52B211C83148C109096950A5BB4A3753785178699E8
+Comando: ghci -v0 -package bytestring -package containers -package deepseq -package parallel -ghci-script nodos\nodo_03\pruebas\prueba_h1_h2.ghci
+=== H1: limites de los cuatro rangos de edad
+edad 0 -> EDAD<18
+edad 17 -> EDAD<18
+edad 18 -> EDAD18-39
+edad 39 -> EDAD18-39
+edad 40 -> EDAD40-59
+edad 59 -> EDAD40-59
+edad 60 -> EDAD60+
+edad 95 -> EDAD60+
+=== H2: lineas que deben rechazarse
+ghci : <interactive>:10:50: warning: [GHC-63394] [-Wx-partial]
+En línea: 6 Carácter: 3
++   ghci -v0 -package bytestring -package containers -package deepseq - ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<interactive>:1...] [-Wx-partial]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    In the use of `head'
+    (imported from Prelude, but defined in GHC.Internal.List):
+    "This is a partial function, it throws an error on empty lists. Use pattern matching, 'Data.List.uncons' or 
+'Data.Maybe.listToMaybe' instead. Consider refactoring to use "Data.List.NonEmpty"."
+
+Cabecera real de a3.csv  -> Nothing (rechazada)
+Fila con 19 campos       -> Nothing (rechazada)
+Fila con 21 campos       -> Nothing (rechazada)
+Edad 'abc'               -> Nothing (rechazada)
+Edad vacia               -> Nothing (rechazada)
+Edad '45a'               -> Nothing (rechazada)
+Edad negativa (-5)       -> Just: paciente oculto (27 caracteres), edad -5, items ["G:MAMA","LIMA","S:DX","SEXO:F"]
+Linea vacia              -> Nothing (rechazada)
+=== H2: transformacion de las dos primeras filas reales
+--- Fila real 1 de a3.csv (columnas usadas; documento oculto)
+region=LIMA METROPOLITANA | grupo=CANCER DE MAMA | sexo=Femenino | edad=57 | servicio=Apoyo al diagnóstico
+fila  -> Just: paciente oculto (27 caracteres), edad 57, items ["G:MAMA","LIMA","S:DX","SEXO:F"]
+items -> ["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"]
+--- Fila real 2 de a3.csv (columnas usadas; documento oculto)
+region=LIMA METROPOLITANA | grupo=CANCER DE MAMA | sexo=Femenino | edad=58 | servicio=Apoyo al diagnóstico
+fila  -> Just: paciente oculto (27 caracteres), edad 58, items ["G:MAMA","LIMA","S:DX","SEXO:F"]
+items -> ["EDAD40-59","G:MAMA","LIMA","S:DX","SEXO:F"]
+

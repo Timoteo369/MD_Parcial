@@ -3,7 +3,7 @@
 Responsable: Aracely Fiorela Corampa Palacios. Trabajadora, periodo 2021 (`a3.csv`).
 Actualización: 19/12/2026, 19:46 (UTC-05:00). Rama: `nodo-03`.
 Commit de referencia: `a652f1f`.
-Estado: **hardware, GHC y dependencias verificados**; Tailscale y SSH pendientes.
+Estado: **nodo operativo**; Fissal.hs común compilado; escenarios A y B locales completados; intercambio y fusión pendientes.
 
 ## Características verificadas
 
@@ -21,6 +21,8 @@ Estado: **hardware, GHC y dependencias verificados**; Tailscale y SSH pendientes
 | Tailscale | 1.106.6; tailnet `timoteo369.github`; `desktop-bgdbmjq`, 100.71.234.16 |
 | OpenSSH | Cliente 9.5p2; Server activo (Automatic); firewall solo 100.70.28.76 → 100.71.234.16; huella ED25519 `SHA256:dmZ/08P8Q6X7EIV3BLHzyp0X53m9xSE3XmV5+zU8MEY` |
 | Acceso SSH | Usuario estándar `fissal` con clave pública del nodo_01; sin contraseña compartida |
+| Fissal.hs común | `nodos/nodo_03/Fissal.hs`, idéntico a `351d62e:nodos/nodo_04/Fissal.hs`; SHA-256 `00C15DB3…99E8` |
+| Ejecutable | `Fissal.exe` (raíz, ignorado por Git), `-O2 -threaded -rtsopts`, RTS `rts_thr`; SHA-256 `06C4E411…5EF0` |
 
 Fuente: [salida original del hardware](evidencias/hardware/01_hardware.txt).
 En el entorno de GHC de este nodo solo están expuestos base, parallel y monad-par; la compilación

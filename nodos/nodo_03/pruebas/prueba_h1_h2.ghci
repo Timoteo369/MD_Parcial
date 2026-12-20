@@ -1,0 +1,22 @@
+:load nodos/nodo_03/Fissal.hs
+putStrLn "=== H1: limites de los cuatro rangos de edad"
+mapM_ (\e -> putStrLn ("edad " ++ show e ++ " -> " ++ B.unpack (edad e))) [0, 17, 18, 39, 40, 59, 60, 95]
+ls <- take 3 <$> leerFilas "datos/raw/a3.csv"
+let ver l = case fila l of { Nothing -> "Nothing (rechazada)"; Just (p, Canasta e s) -> "Just: paciente oculto (" ++ show (B.length p) ++ " caracteres), edad " ++ show e ++ ", items " ++ show (S.toList s) }
+let campos = B.split ';' (ls !! 1)
+let unir = B.intercalate (B.pack ";")
+let conEdad x = unir (take 14 campos ++ [B.pack x] ++ drop 15 campos)
+putStrLn "=== H2: lineas que deben rechazarse"
+putStrLn ("Cabecera real de a3.csv  -> " ++ ver (head ls))
+putStrLn ("Fila con 19 campos       -> " ++ ver (unir (take 19 campos)))
+putStrLn ("Fila con 21 campos       -> " ++ ver (unir (campos ++ [B.pack "extra"])))
+putStrLn ("Edad 'abc'               -> " ++ ver (conEdad "abc"))
+putStrLn ("Edad vacia               -> " ++ ver (conEdad ""))
+putStrLn ("Edad '45a'               -> " ++ ver (conEdad "45a"))
+putStrLn ("Edad negativa (-5)       -> " ++ ver (conEdad "-5"))
+putStrLn ("Linea vacia              -> " ++ ver B.empty)
+let mostrarFila i l = do { let { cs = B.split ';' l }; putStrLn ("--- Fila real " ++ show i ++ " de a3.csv (columnas usadas; documento oculto)"); B.putStrLn (B.concat [B.pack "region=", cs !! 4, B.pack " | grupo=", cs !! 11, B.pack " | sexo=", cs !! 13, B.pack " | edad=", cs !! 14, B.pack " | servicio=", cs !! 16]); putStrLn ("fila  -> " ++ ver l); case fila l of { Just (_, c) -> putStrLn ("items -> " ++ show (items c)); Nothing -> return () } }
+putStrLn "=== H2: transformacion de las dos primeras filas reales"
+mostrarFila 1 (ls !! 1)
+mostrarFila 2 (ls !! 2)
+:quit

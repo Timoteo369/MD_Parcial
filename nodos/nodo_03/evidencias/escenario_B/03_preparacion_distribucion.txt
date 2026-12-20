@@ -1,0 +1,46 @@
+﻿Fecha: 20/12/2026 06:55:58
+=== Preparacion local de las particiones de a3.csv (sin transferencia)
+Correspondencia: pX -> nodo_0(X+1); nodo_03 conserva p2
+
+
+Parte   : p0
+Destino : enviar\nodo_01
+Bytes   : 23567788
+SHA256  : 5E162CDFEC2D75A805A6E16AD08B95AE1FCD864C4B15B3842667B80564E5C185
+Integra : True
+
+Parte   : p1
+Destino : enviar\nodo_02
+Bytes   : 24145962
+SHA256  : B0587028F92B579A0D9588F301CB4E8F08AC6B2D506DC09B4D43E18BEFF3ED5D
+Integra : True
+
+Parte   : p2
+Destino : nodo_03_propia
+Bytes   : 24369049
+SHA256  : CAE97A5C75E0266D6F288B8F5BE09A2AE2E84D468326F4CC662575E02B12E7B3
+Integra : True
+
+Parte   : p3
+Destino : enviar\nodo_04
+Bytes   : 24156195
+SHA256  : 3393A94A16D56E1D192FFA0D966745122D5DDD65190A7F844CFC96282876885A
+Integra : True
+
+Parte   : p4
+Destino : enviar\nodo_05
+Bytes   : 24372703
+SHA256  : 9B0B307B6E6CBD174246770F2A81B52DA366FA933DD26D2C3C7F22B7BF718D62
+Integra : True
+
+
+
+=== Contenido de datos\particiones
+datos\particiones\enviar\nodo_01\a3.csv.p0  23567788
+datos\particiones\enviar\nodo_02\a3.csv.p1  24145962
+datos\particiones\enviar\nodo_04\a3.csv.p3  24156195
+datos\particiones\enviar\nodo_05\a3.csv.p4  24372703
+datos\particiones\nodo_03_propia\a3.csv.p2  24369049
+=== Git no rastrea particiones
+(sin salida = ninguna particion se subira a GitHub)
+
