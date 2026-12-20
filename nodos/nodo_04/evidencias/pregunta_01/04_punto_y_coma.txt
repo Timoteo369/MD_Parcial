@@ -1,0 +1,14 @@
+# nodo_04 | 2026-12-20 08:47:31
+$ grep -E "^origen|comillas|campos" ../escenario_B/02_verificacion_particiones.txt
+origen: filas 513130 bytes 154221031
+lineas con comillas 12186 | con ; dentro de comillas 0 | con comillas impares 0
+campos por linea {20: 513131}
+p0: filas 103562 bytes 30989599 pacientes 10517 filas_mal_asignadas 0 filas_sin_20_campos 0
+p1: filas 102234 bytes 30612524 pacientes 10631 filas_mal_asignadas 0 filas_sin_20_campos 0
+p2: filas 101679 bytes 30492803 pacientes 10441 filas_mal_asignadas 0 filas_sin_20_campos 0
+p3: filas 102163 bytes 30648703 pacientes 10308 filas_mal_asignadas 0 filas_sin_20_campos 0
+p4: filas 103492 bytes 30964041 pacientes 10703 filas_mal_asignadas 0 filas_sin_20_campos 0
+
+Conclusion: ninguna linea tiene ";" dentro de comillas y todas tienen 20 campos; las comillas son 
+parte del nombre del hospital y no delimitan campos. Por eso B.split ';' es seguro en a4.csv. No 
+vale como garantia para otros archivos.

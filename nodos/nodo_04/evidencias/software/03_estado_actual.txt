@@ -1,0 +1,18 @@
+# nodo_04 | 2026-12-20 08:47:31 | estado actual
+$ tailscale status
+<IP> macbook-air-hector <cuenta> macOS -
+<IP> tesla369 <cuenta> linux offline, last seen 7h ago
+$ nc -z localhost 22
+Connection to localhost port 22 [tcp/ssh] succeeded!
+$ dseditgroup checkmember fissal (ssh, admin)
+yes fissal is a member of com.apple.access_ssh
+no fissal is NOT a member of admin
+$ ghc --version
+The Glorious Glasgow Haskell Compilation System, version 9.14.1
+$ ls -l /Users/fissal/MD_Parcial
+22068456 Fissal
+16844 Fissal.hi
+8413 Fissal.hs
+210304 Fissal.o
+128 datos
+64 resultados

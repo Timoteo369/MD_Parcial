@@ -1,0 +1,9 @@
+# nodo_04 | 2026-12-19 18:05:27 | base a652f1f + nodos/nodo_04/Fissal.hs | 8 nucleos
+$ software
+The Glorious Glasgow Haskell Compilation System, version 9.14.1
+cabal-install version 3.18.2.0
+compiled using version 3.18.2.0 of the Cabal library 
+git version 2.45.0
+tailscale not found
+tailscale: no instalado
+SSH: Sesion remota desactivada
