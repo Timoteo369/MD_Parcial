@@ -1,0 +1,16 @@
+2026-12-19T22:52:15-05:00
+=== CONECTIVIDAD NODO 01 - NODO 03 ===
+Autenticacion SSH:
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+desktop-bgdbmjq\fissal
+Tamano de archivos:
+46 /tmp/tmp.EVPOqJNv1w/original.txt
+46 /tmp/tmp.EVPOqJNv1w/recibido.txt
+92 total
+Verificacion de contenido:
+Transferencia SCP correcta: archivos identicos
+Verificacion SHA-256:
+477cbf4fb489bc6a5ad434b4f5bdbd2f15332dc1378f9878d0c88c7f4f83cde8  /tmp/tmp.EVPOqJNv1w/original.txt
+477cbf4fb489bc6a5ad434b4f5bdbd2f15332dc1378f9878d0c88c7f4f83cde8  /tmp/tmp.EVPOqJNv1w/recibido.txt

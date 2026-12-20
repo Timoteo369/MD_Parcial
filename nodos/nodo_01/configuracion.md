@@ -62,3 +62,20 @@ Por decisión de Timoteo, la restricción específica se deja pendiente hasta in
 - Verificar autenticación del sshd principal y completar lectura administrativa de su configuración y firewall.
 - Conectividad entre computadoras: pendiente, no verificada.
 - Consulta remota GitHub pendiente de la etapa inicial; sin commits ni publicaciones autorizados.
+
+## Configuracion de la infraestructura distribuida
+
+- Coordinador: nodo_01.
+- Trabajadores: nodo_02, nodo_03, nodo_04 y nodo_05.
+- Topologia logica: estrella.
+- Red privada: Tailscale.
+- Ejecucion remota: SSH.
+- Transferencia de archivos: SCP.
+- Puerto autorizado por la politica Tailscale: TCP/22.
+- Autenticacion: clave publica ED25519.
+- Usuario remoto: fissal, sin privilegios administrativos.
+- Integridad: SHA-256.
+- Conexiones individuales verificadas: 4 de 4.
+
+Las restricciones adicionales de autenticacion pendientes se
+completaran antes del procesamiento distribuido definitivo.

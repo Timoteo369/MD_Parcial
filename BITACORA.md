@@ -890,3 +890,17 @@ Indicar el siguiente paso.
 - Referenciar las evidencias originales.
 - Evitar almacenar credenciales
 
+
+## 19/12/2026 - Infraestructura distribuida
+
+Responsable: nodo_01.
+
+- Cinco equipos registrados en Tailscale.
+- Cuatro conexiones SSH remotas autenticadas mediante clave publica.
+- Cuatro pruebas SCP bidireccionales exitosas.
+- Cuatro archivos recuperados identicos a sus originales.
+- Integridad verificada mediante SHA-256.
+- Ocho evidencias generadas por el coordinador: cuatro TXT y cuatro PNG.
+
+Pendiente: consolidar las restricciones de seguridad, preparar los
+directorios de trabajo, unificar Fissal.hs y ejecutar las preguntas 4 y 5.

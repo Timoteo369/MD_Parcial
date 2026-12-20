@@ -1,0 +1,28 @@
+=== CONECTIVIDAD NODO 01 - NODO 02 ===
+
+Fecha de la prueba: 19/12/2026.
+
+Fuente: registro consolidado a partir de las salidas reales
+de terminal obtenidas durante las pruebas SSH y SCP.
+
+Sistema origen: Arch Linux.
+Sistema destino: Windows.
+
+Autenticacion SSH: correcta.
+Usuario remoto: desktop-5ae5ug5\fissal
+
+Transferencia SCP nodo 01 -> nodo 02: 46 bytes.
+Transferencia SCP nodo 02 -> nodo 01: 46 bytes.
+
+Verificacion de contenido:
+Transferencia SCP correcta: archivos identicos.
+
+SHA-256 original:
+7ae2cdba61f401ea2a4a57c46a03e2c71bf299110e234af62e8e80b4d0235dd5
+
+SHA-256 recibido:
+7ae2cdba61f401ea2a4a57c46a03e2c71bf299110e234af62e8e80b4d0235dd5
+
+Resultado: comprobacion de integridad exitosa.
+
+Evidencia visual: 22_conectividad_nodo02.png

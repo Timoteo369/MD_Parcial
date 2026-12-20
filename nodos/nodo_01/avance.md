@@ -999,3 +999,23 @@ Publicar los avances, coordinar la conectividad real de los
 cinco nodos y revisar la implementación común de Fissal.hs.
 Pregunta 1.d pendiente.
 
+
+## Conectividad distribuida - 19/12/2026
+
+| Nodo | Sistema operativo | SSH | SCP | SHA-256 |
+|---|---|---|---|---|
+| 02 | Windows | Correcto | Correcto | Coincidente |
+| 03 | Windows | Correcto | Correcto | Coincidente |
+| 04 | macOS | Correcto | Correcto | Coincidente |
+| 05 | Linux / WSL2 | Correcto | Correcto | Coincidente |
+
+Las pruebas emplearon archivos de 46 bytes.
+
+Evidencias TXT y PNG:
+- evidencias/software/22_conectividad_nodo02
+- evidencias/software/23_conectividad_nodo05
+- evidencias/software/24_conectividad_nodo03
+- evidencias/software/25_conectividad_nodo04
+
+El resultado verifica la infraestructura de comunicacion,
+no la ejecucion computacional distribuida del examen.
