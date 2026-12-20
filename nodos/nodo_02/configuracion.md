@@ -1,0 +1,28 @@
+# Configuración del nodo 02
+
+Responsable: Richard Braulio Puma Condori. Trabajador, periodo 2020 (`a2.csv`).
+Actualización: 19/12/2026, 18:13 (UTC-05:00). Rama: `nodo-02`.
+Commit base de referencia: `a652f1f948213257cc6980481c2ea86e32303931`.
+Estado: **hardware e inspección inicial registrados**; instalación de GHC/Haskell y Tailscale pendientes.
+
+## Características verificadas
+
+| Componente | Resultado |
+|---|---|
+| Sistema | Microsoft Windows 11 Pro, versión `10.0.26300` (Build `26300`), 64 bits |
+| Procesador | 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz; 4 núcleos físicos, 8 lógicos |
+| RAM utilizable | 8 254 660 608 bytes (~7,69 GiB); libre al medir: 785 464 KB |
+| Almacenamiento | WDC PC SN530 SDBPNPZ-512G-1006 (512 105 932 800 bytes) |
+| Espacio del proyecto (`C:\`) | 357 483 769 856 bytes totales; 130 843 365 376 bytes disponibles (~121,86 GiB) |
+| Git | `git version 2.52.0.windows.1` |
+| OpenSSH | `ssh.exe` y `scp.exe` presentes en `C:\WINDOWS\System32\OpenSSH\` |
+| Python | `python.exe` (Python 3.11) |
+| GHC / Cabal | GHC 9.10.3; cabal-install 3.16.1.0 (instalado vía GHCup en `C:\ghcup`) |
+| Dependencias | `base-4.20.2.0`; `bytestring-0.12.2.0`; `containers-0.7`; `deepseq-1.5.0.0`; `parallel-3.3.0.0` |
+| Tailscale | Pendiente de instalación (coordinación grupal posterior) |
+
+## Evidencias
+
+- [Inspección inicial del entorno y Git](evidencias/software/01_inspeccion_entorno.txt)
+- [Verificación de GHC, Cabal y dependencias](evidencias/software/02_ghc_paquetes.txt)
+- [Inventario de hardware y sistema operativo](evidencias/hardware/01_hardware.txt)

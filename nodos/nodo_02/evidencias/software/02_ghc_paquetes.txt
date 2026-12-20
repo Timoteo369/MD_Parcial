@@ -1,0 +1,23 @@
+Fecha: 2026-12-20 00:05 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+
+Comandos ejecutados:
+- ghc --version
+- cabal --version
+- ghc-pkg latest base
+- ghc-pkg latest bytestring
+- ghc-pkg latest containers
+- ghc-pkg latest deepseq
+- parallel instalado con: cabal install --lib parallel
+- ghc -fno-code -O2 -threaded -rtsopts -package bytestring -package containers -package deepseq -package parallel Fissal.hs
+
+Salidas observadas:
+The Glorious Glasgow Haskell Compilation System, version 9.10.3
+cabal-install version 3.16.1.0
+compiled using version 3.16.1.0 of the Cabal library (in-tree)
+base-4.20.2.0
+bytestring-0.12.2.0
+containers-0.7
+deepseq-1.5.0.0
+parallel-3.3.0.0 (instalado en C:\Users\user\AppData\Roaming\ghc\x86_64-mingw32-9.10.3\environments\default)
+[1 of 1] Compiling Main             ( C:\Users\user\Downloads\EXAMEN DE MINERIA\MD_Parcial\Fissal.hs, nothing )

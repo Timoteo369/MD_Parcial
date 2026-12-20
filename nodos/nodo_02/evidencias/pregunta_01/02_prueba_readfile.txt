@@ -1,0 +1,19 @@
+Fecha: 2026-12-20 00:08 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+Archivo: datos/raw/a2.csv
+
+=== PREGUNTA 1(b) - Prueba con Prelude.readFile ===
+1) Conteo de líneas con Prelude.readFile:
+   runghc prueba_readfile.hs  (length (lines s))
+   Salida: 472631
+
+2) Inspección de localeEncoding y primeros 30 caracteres:
+   localeEncoding: CP850
+   Primeros 30 chars: "\180\9559\9488DOCUMENTO_ANONIMIZADO;PERIO"
+
+Explicación:
+- El archivo a2.csv está codificado en UTF-8 con BOM (bytes iniciales: ef bb bf).
+- En Windows 11, GHC usa por defecto localeEncoding = CP850 al leer con Prelude.readFile.
+- Como CP850 asigna un carácter a cada byte (0x00..0xFF), readFile no lanza excepción al contar líneas, pero decodifica mal el BOM UTF-8 (\180\9559\9488) y corrompe las tildes y caracteres no-ASCII presentes en 130 264 filas (mojibake).
+- Además, String ([Char]) representa cada carácter como un nodo enlazado en memoria; al retener la lista (por ejemplo, usando `lines s` más de una vez), el consumo de RAM se dispara y el GC se degrada.
+- Por eso Fissal.hs usa ByteString: lee bytes crudos de forma compacta y sin depender del locale del sistema operativo.

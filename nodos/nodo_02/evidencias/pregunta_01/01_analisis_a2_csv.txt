@@ -1,0 +1,29 @@
+Fecha: 2026-12-19 18:14 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+Archivo analizado: datos/raw/a2.csv (periodo 2020, 141 341 884 bytes)
+
+=== PREGUNTA 1(a) ===
+- Total de líneas (incluyendo cabecera): 472 631
+- Filas de datos (atenciones): 472 630
+- Pacientes distintos (DOCUMENTO_ANONIMIZADO, col 0): 42 336
+- Rango de FECHA_ATENCION (col 17):
+  * Mínima: 2018-10-05 15:35:00
+  * Máxima: 2020-12-30 12:01:00
+- Columnas con el mismo valor en todas las 472 630 filas:
+  * col 1  PERIODO         -> '2020'
+  * col 12 GRUPO_COBERTURA -> 'ONCOLOGICAS'
+  * col 19 FECHA_CORTE     -> '2026-12-14'
+- Atenciones con fecha fuera del periodo 2020: 234 236 filas
+  * 2018: 38
+  * 2019: 234 198
+
+=== PREGUNTA 1(b) - Inspección de bytes y codificación ===
+- Primeros 16 bytes (hex): ef bb bf 44 4f 43 55 4d 45 4e 54 4f 5f 41 4e 4f
+  (Contiene BOM UTF-8: EF BB BF seguido de "DOCUMENTO_ANO...")
+- Filas con bytes no-ASCII (>127, tildes/ñ/etc.): 130 264 filas
+- Prueba con readFile de Prelude en Haskell: pendiente tras instalar GHC.
+
+=== PREGUNTA 1(c) - Verificación de 20 campos ===
+- Filas con número de columnas distinto de 20 al separar por ';': 0
+- Todas las 472 630 filas de datos (y la cabecera) tienen exactamente 20 campos.
+- Apariciones de ';' dentro de comillas dobles ("..."): 0

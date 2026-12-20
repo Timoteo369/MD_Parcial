@@ -1,0 +1,12 @@
+Fecha: 2026-12-19 18:13 (UTC-05:00)
+Nodo: nodo_02 (Richard Braulio Puma Condori)
+
+Comando ejecutado (PowerShell / CIM):
+$os = Get-CimInstance Win32_OperatingSystem; $cpu = Get-CimInstance Win32_Processor; $cs = Get-CimInstance Win32_ComputerSystem; $disk = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='C:'"; $pd = Get-CimInstance Win32_DiskDrive; Write-Output "OS: $($os.Caption) | Version: $($os.Version) | Build: $($os.BuildNumber) | Arch: $($os.OSArchitecture)"; Write-Output "CPU: $($cpu.Name) | Cores: $($cpu.NumberOfCores) | Logical: $($cpu.NumberOfLogicalProcessors)"; Write-Output "RAM_Total_Bytes: $($cs.TotalPhysicalMemory) | RAM_Free_KB: $($os.FreePhysicalMemory)"; Write-Output "Disk_C_Size: $($disk.Size) | Disk_C_Free: $($disk.FreeSpace)"; $pd | ForEach-Object { Write-Output "PhysicalDisk: $($_.Model) | Size: $($_.Size)" }
+
+Salida observada:
+OS: Microsoft Windows 11 Pro | Version: 10.0.26300 | Build: 26300 | Arch: 64 bits
+CPU: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz | Cores: 4 | Logical: 8
+RAM_Total_Bytes: 8254660608 | RAM_Free_KB: 785464
+Disk_C_Size: 357483769856 | Disk_C_Free: 130843365376
+PhysicalDisk: WDC PC SN530 SDBPNPZ-512G-1006 | Size: 512105932800

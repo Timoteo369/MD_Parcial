@@ -1,0 +1,63 @@
+# Avance del nodo 02
+
+Responsable: Richard Braulio Puma Condori (`nodo-02`, periodo 2020, `a2.csv`).
+
+## 19/12/2026, 18:13 (UTC-05:00) — Etapas 1 y 2: clonación, organización de dataset e inspección de hardware/entorno
+
+- Estado: **completada** (pendiente: instalación de GHC/Haskell y capturas PNG del integrante).
+- Commit base: `a652f1f948213257cc6980481c2ea86e32303931`.
+
+### Actividades y resultados verificados
+
+- Clonación del repositorio en la rama `nodo-02` dentro de `c:\Users\user\Downloads\EXAMEN DE MINERIA\MD_Parcial`.
+- Copia sin modificaciones del archivo del periodo 2020 a `datos/raw/a2.csv` (`141 341 884` bytes), verificado como ignorado por `.gitignore`.
+- Medición real de sistema operativo, CPU (`i5-1135G7`, 4 núcleos físicos / 8 lógicos), RAM (`8 254 660 608` bytes) y disco (`130 843 365 376` bytes disponibles en `C:\`).
+- Verificación de herramientas: `git`, `ssh`, `scp` y `python` disponibles; `ghc`, `cabal`, `ghcup` y `tailscale` pendientes.
+
+### Archivos generados o modificados
+
+- `nodos/nodo_02/evidencias/software/01_inspeccion_entorno.txt`
+- `nodos/nodo_02/evidencias/hardware/01_hardware.txt`
+- `nodos/nodo_02/configuracion.md`
+- `nodos/nodo_02/avance.md`
+
+### Siguiente actividad
+
+Instalar Haskell (GHCup, GHC, Cabal y paquete `parallel`) y resolver los apartados a, b y c de la Pregunta 1 sobre `datos/raw/a2.csv`.
+
+## 19/12/2026, 18:14 (UTC-05:00) — Pregunta 1 (apartados a, c e inspección inicial de b)
+
+- Estado: **en progreso** (datos de 1a y 1c medidos sobre `a2.csv`; falta prueba de `readFile` en GHC para 1b).
+
+### Resultados verificados en `datos/raw/a2.csv` (periodo 2020)
+
+- **Filas de datos (atenciones):** `472 630` (`472 631` líneas contando la cabecera).
+- **Pacientes distintos (`DOCUMENTO_ANONIMIZADO`):** `42 336`.
+- **Rango de fechas (`FECHA_ATENCION`):** `2018-10-05 15:35:00` a `2020-12-30 12:01:00`.
+- **Atenciones fuera del periodo 2020:** `234 236` (`38` en 2018 y `234 198` en 2019).
+- **Columnas constantes en todo el archivo:** `PERIODO` (`2020`), `GRUPO_COBERTURA` (`ONCOLOGICAS`) y `FECHA_CORTE` (`2026-12-14`).
+- **Codificación y primeros bytes:** BOM UTF-8 (`ef bb bf`) y `130 264` líneas con caracteres no-ASCII.
+- **Verificación de 20 columnas (1c):** `0` filas con cantidad distinta de 20 campos al separar por `;`, y `0` punto y coma dentro de comillas dobles.
+
+### Evidencias generadas
+
+- `nodos/nodo_02/evidencias/pregunta_01/01_analisis_a2_csv.txt`
+
+### Siguiente actividad
+
+Completar H1–H2 (apartado 1d) cuando el grupo coordine la edición de `Fissal.hs`, y configurar Tailscale posteriormente.
+
+## 20/12/2026, 00:08 (UTC-05:00) — Instalación de Haskell (GHC 9.10.3) y cierre de Pregunta 1(b)
+
+- Estado: **completada** (instalación de GHC, Cabal, `parallel` y apartados `1a`, `1b` y `1c` resueltos sobre `a2.csv`).
+- `Fissal.hs` permanece **intacto** (verificado con `ghc -fno-code` y `git status`).
+
+### Resultados verificados
+
+- **Haskell instalado vía GHCup:** GHC `9.10.3`, `cabal-install` `3.16.1.0`, `base-4.20.2.0`, `bytestring-0.12.2.0`, `containers-0.7`, `deepseq-1.5.0.0` y `parallel-3.3.0.0`.
+- **Pregunta 1(b) (`Prelude.readFile`):** `length (lines s)` devuelve `472631`, con `localeEncoding: CP850`; los primeros bytes `ef bb bf` (BOM UTF-8) se decodifican erróneamente como `"\180\9559\9488"` y las tildes sufren mojibake, además del alto costo en memoria de `[Char]`.
+
+### Evidencias generadas
+
+- `nodos/nodo_02/evidencias/software/02_ghc_paquetes.txt`
+- `nodos/nodo_02/evidencias/pregunta_01/02_prueba_readfile.txt`
