@@ -971,3 +971,29 @@ directorios de trabajo, unificar Fissal.hs y ejecutar las preguntas 4 y 5.
 - Clasificacion y comparacion temporal verificadas en Haskell.
 - Recomendaciones sustentadas en los conteos reales del escenario B.
 - Pendiente integracion de las cinco ramas e informe final.
+
+## 20/12/2026 — Integración de los cinco nodos
+
+- Creación de la rama integracion-final.
+- Integración de las cinco ramas de trabajo sin conflictos.
+- Verificación del historial de contribuciones de los cinco integrantes.
+- Comprobación de integridad de los archivos individuales.
+- Código Haskell principal y diez conteos distribuidos definitivos intactos.
+- Compilación satisfactoria con GHC 9.10.3.
+- Implementación H1-H7 sin funciones undefined.
+- No se detectaron eliminaciones de archivos respecto a main.
+- No se detectaron datasets CSV, particiones ni archivos comprimidos
+  rastreados por Git mediante la verificación realizada.
+
+Pendiente: actualizar README.md, validar la reproducción de los
+resultados, publicar la integración y elaborar el informe final.
+
+## 20/12/2026 — Validación del proyecto integrado
+
+- Compilación satisfactoria de Fissal.hs.
+- Reproducción del escenario A: 226570 canastas y 172 reglas.
+- Reproducción del escenario B: 130973 canastas y 190 reglas.
+- Coincidencia exacta de las reglas reproducidas con las
+  evidencias de las ejecuciones distribuidas reales.
+- README.md actualizado con arquitectura, integrantes,
+  instrucciones de ejecución y resultados experimentales.
