@@ -1,0 +1,9 @@
+﻿Fecha: 19/12/2026 22:08:00
+=== tailscale status
+# Health check:
+#     - Tailscale is starting. Please wait.
+
+unexpected state: NoState
+=== tailscale ping tesla369
+unexpected state: NoState
+

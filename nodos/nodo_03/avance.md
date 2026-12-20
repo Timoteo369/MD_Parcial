@@ -164,4 +164,54 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 
 ### Siguiente actividad
 
-Unirse a la tailnet `timoteo369.github` y registrar `04_tailscale.txt`.
+## Registro 005 — 19/12/2026 22:11 (UTC-05:00)
+
+- Actividad: etapa 4, Tailscale e instalación de OpenSSH Server.
+- Estado: completada con alcance local; prueba de conectividad (ping) y configuración de acceso SSH pendientes.
+- Commit de referencia: `2042593`.
+
+### Actividades y resultados verificados
+
+**Tailscale**
+- Tailscale 1.106.6 para Windows (misma versión que el nodo_01).
+- Primer inicio de sesión con la cuenta institucional: el equipo quedó en la tailnet `unsaac.edu.pe`
+  («Needs admin approval»). Se cerró sesión y se conectó con la cuenta `Aracely271004@github`
+  a la tailnet `timoteo369.github`.
+- Equipo `desktop-bgdbmjq`, IP Tailscale 100.71.234.16.
+- 20:41:55: `tailscale status` mostraba solo este equipo. 21:10:33: ya aparece `tesla369`
+  (nodo_01, 100.70.28.76, linux).
+
+**OpenSSH Server**
+- 21:10:33: no existía el servicio `sshd` ni escucha en el puerto 22 (solo cliente OpenSSH 9.5p2).
+- Intento 1 (21:15): sin privilegios de administrador; «La operación solicitada requiere elevación».
+- Intento 2 (21:19, administrador): `Add-WindowsCapability` falló con «The source files could not be found»;
+  el componente quedó en estado `Staged`.
+- Se descartó la falta de espacio: 29,38 GiB libres en C:.
+- Tras reiniciar el equipo, intento 3 (22:08, administrador): OpenSSH.Server `Installed`, sin reinicio adicional.
+- Verificación (22:11:36): Client y Server `Installed`; `sshd` Stopped, inicio Manual (no iniciado,
+  por indicación del coordinador); regla `OpenSSH-Server-In-TCP` habilitada, Inbound, Allow,
+  perfil Private, RemoteAddress Any; ningún proceso escucha en el puerto 22.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Tailscale, primer estado | `evidencias/software/04_tailscale.txt` | Verificada |
+| Tailscale con nodo_01 y ausencia de sshd | `evidencias/software/05_tailscale_sshd.txt` | Verificada |
+| Intento 1 (sin elevación) | `evidencias/software/07_instalacion_openssh_server.txt`, `08_verificacion_openssh_server.txt` | Verificada |
+| Intento 2 (error de origen) | `evidencias/software/07_instalacion_openssh_server_02.txt`, `08_verificacion_openssh_server_02.txt` | Verificada |
+| Intento 3 (instalación correcta) | `evidencias/software/07_instalacion_openssh_server_03.txt` | Verificada |
+| Verificación final y firewall | `evidencias/software/08_verificacion_openssh_server_03.txt` | Verificada |
+| Captura «Tailscale conectado a timoteo369.github con el nodo_01 visible» | `evidencias/software/05_tailscale_sshd.png` | Pendiente |
+| Captura «OpenSSH Server instalado y regla de firewall en el nodo 03» | `evidencias/software/08_verificacion_openssh_server.png` | Pendiente |
+| Espacio en disco | evidencias/software/09_espacio_disco.txt | Verificada |
+
+### Incidencias
+
+- La instalación de OpenSSH Server requirió administrador y un reinicio para completar el estado `Staged`.
+- La regla de firewall admite cualquier dirección remota y solo el perfil Private; el coordinador
+  definirá la restricción de acceso. No se modificó el firewall ni se inició `sshd`.
+
+### Siguiente actividad
+
+`tailscale ping` al nodo_01 y configuración del acceso SSH restringido según el coordinador.

@@ -1,0 +1,19 @@
+﻿Fecha: 19/12/2026 21:15:46
+=== Paso 3: estado final de OpenSSH
+Get-WindowsCapability : La operación solicitada requiere elevación.
+
+En línea: 4 Carácter: 3
++   Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'  ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WindowsCapability], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.GetWindowsCapabilityCommand
+ 
+Get-Service : No se encuentra ningún servicio con el nombre 'sshd'.
+En línea: 5 Carácter: 3
++   Get-Service sshd | Format-List Name, Status, StartType
++   ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (sshd:String) [Get-Service], ServiceCommandException
+    + FullyQualifiedErrorId : NoServiceFoundForGivenName,Microsoft.PowerShell.Commands.GetServiceCommand
+ 
+=== Regla de firewall creada por la instalacion
+

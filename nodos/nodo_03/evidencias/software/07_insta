@@ -1,0 +1,30 @@
+﻿Fecha: 19/12/2026 22:05:45 (despues de reiniciar)
+Ejecutando como administrador: False
+=== Estado antes del reintento
+Get-WindowsCapability : La operación solicitada requiere elevación.
+
+En línea: 6 Carácter: 3
++   Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'  ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WindowsCapability], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.GetWindowsCapabilityCommand
+ 
+=== Reintento de instalacion
+Add-WindowsCapability : La operación solicitada requiere elevación.
+
+En línea: 8 Carácter: 3
++   Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Add-WindowsCapability], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.AddWindowsCapabilityCommand
+ 
+=== Estado despues del reintento
+Get-WindowsCapability : La operación solicitada requiere elevación.
+
+En línea: 10 Carácter: 3
++   Get-WindowsCapability -Online | Where-Object Name -like 'OpenSSH*'  ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WindowsCapability], COMException
+    + FullyQualifiedErrorId : Microsoft.Dism.Commands.GetWindowsCapabilityCommand
+ 
+
