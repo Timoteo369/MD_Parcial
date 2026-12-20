@@ -933,3 +933,10 @@ directorios de trabajo, unificar Fissal.hs y ejecutar las preguntas 4 y 5.
 - Completadas las actividades experimentales de la pregunta 4.
 - Registradas las mediciones de la pregunta 5.a.
 - Pendiente consolidar 5.b, 5.c, 5.d y el informe final.
+
+## 20/12/2026 — Cierre del desarrollo del examen
+
+- Completadas las preguntas 5.b, 5.c y 5.d.
+- Clasificacion y comparacion temporal verificadas en Haskell.
+- Recomendaciones sustentadas en los conteos reales del escenario B.
+- Pendiente integracion de las cinco ramas e informe final.

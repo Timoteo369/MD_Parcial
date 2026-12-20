@@ -1,0 +1,32 @@
+=== PREGUNTA 5.b: CLASIFICACION DE REGLAS ===
+Canastas globales: 130973
+
+UTIL: G:LEUCEMIA -> S:HOSP
+Conteo X: 10693 | Conteo Y: 23296 | Conteo X,Y: 5285
+Soporte: 0.040352 | Confianza: 0.494249 | Lift: 2.778727
+Canastas que contienen X pero no Y: 5408
+
+UTIL: S:CE_NOMED -> S:EMERG
+Conteo X: 9745 | Conteo Y: 25825 | Conteo X,Y: 4995
+Soporte: 0.038138 | Confianza: 0.512571 | Lift: 2.599532
+Canastas que contienen X pero no Y: 4750
+
+TRIVIAL: G:PROSTATA -> SEXO:M
+Conteo X: 13727 | Conteo Y: 39014 | Conteo X,Y: 13717
+Soporte: 0.104732 | Confianza: 0.999272 | Lift: 3.354631
+Canastas que contienen X pero no Y: 10
+
+TRIVIAL: G:CUELLO_UTERINO -> SEXO:F
+Conteo X: 33417 | Conteo Y: 91965 | Conteo X,Y: 33414
+Soporte: 0.255121 | Confianza: 0.999910 | Lift: 1.424034
+Canastas que contienen X pero no Y: 3
+
+NEGATIVA: EDAD<18 -> SEXO:F
+Conteo X: 5405 | Conteo Y: 91965 | Conteo X,Y: 2435
+Soporte: 0.018592 | Confianza: 0.450509 | Lift: 0.641597
+Canastas que contienen X pero no Y: 2970
+
+NEGATIVA: G:LEUCEMIA -> SEXO:F
+Conteo X: 10693 | Conteo Y: 91965 | Conteo X,Y: 5074
+Soporte: 0.038741 | Confianza: 0.474516 | Lift: 0.675787
+Canastas que contienen X pero no Y: 5619

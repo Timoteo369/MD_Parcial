@@ -1122,3 +1122,27 @@ no la ejecucion computacional distribuida del examen.
 ### Pendiente
 - Consolidación de las preguntas 5.b, 5.c y 5.d.
 - Integración de ramas e informe final.
+
+## 20/12/2026 — Finalizacion de la pregunta 5
+
+### Pregunta 5.b
+- Se verificaron en Haskell dos reglas utiles, dos triviales
+  y dos negativas utilizando los conteos reales del escenario B.
+- Regla prostata -> sexo masculino: 10 excepciones.
+- Regla cuello uterino -> sexo femenino: 3 excepciones.
+- Las excepciones requieren revision y no se consideran
+  automaticamente errores de registro.
+
+### Pregunta 5.c
+- Reglas por periodo: 136, 152, 171, 184 y 184.
+- 195 reglas distintas entre los cinco periodos.
+- 112 reglas presentes en todos los periodos.
+- Comparacion temporal del lift verificada en Haskell.
+
+### Pregunta 5.d
+- Dos recomendaciones fundamentadas para FISSAL.
+- Documento: resultados/pregunta_05/01_recomendaciones_fissal.md.
+
+### Estado final
+- Desarrollo experimental y analitico completado.
+- Pendiente auditoria, integracion de ramas e informe final.
