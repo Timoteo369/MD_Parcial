@@ -3,7 +3,7 @@
 Responsable: Aracely Fiorela Corampa Palacios. Trabajadora, periodo 2021 (`a3.csv`).
 Actualización: 19/12/2026, 19:46 (UTC-05:00). Rama: `nodo-03`.
 Commit de referencia: `a652f1f`.
-Estado: **hardware verificado**; GHC, dependencias, Tailscale y SSH pendientes.
+Estado: **hardware, GHC y dependencias verificados**; Tailscale y SSH pendientes.
 
 ## Características verificadas
 

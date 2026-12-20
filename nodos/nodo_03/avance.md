@@ -72,7 +72,7 @@ Etapa 3: GHC y dependencias de Fissal.hs.
 ## Registro 003 — 19/12/2026 19:51 (UTC-05:00)
 
 - Actividad: etapa 3, GHC y dependencias de Fissal.hs.
-- Estado: completada (versiones de paquetes en registro aparte).
+- Estado: completada.
 - Commit de referencia: `a652f1f`.
 
 ### Comandos utilizados
@@ -102,16 +102,11 @@ Ejecución con `+RTS -N1` y `+RTS -N8`.
 ### Incidencias
 
 - `ghc-pkg list` con varios paquetes produjo un error de sintaxis (acepta uno por llamada).
-  No afecta las pruebas; versiones registradas aparte en `03_versiones_paquetes.txt`.
-
-### Siguiente actividad
-
-Etapa 4: instalación de Tailscale y prueba SSH/SCP con el nodo_01.
-
-### Incidencias
-
-- `ghc-pkg list` con varios paquetes produjo un error de sintaxis (acepta uno por llamada).
   Se repitió por paquete a las 19:53:25: base 4.20.2.0, bytestring 0.12.2.0, containers 0.7,
   deepseq 1.5.0.0; parallel 3.3.0.0 figura en el entorno de paquetes (cabal store).
   Versiones idénticas al nodo_01. Evidencia: `evidencias/software/03_versiones_paquetes.txt`.
 - El entorno de GHC solo expone base, parallel y monad-par: compilar siempre con los cuatro `-package`.
+
+### Siguiente actividad
+
+Etapa 4: instalación de Tailscale y prueba SSH/SCP con el nodo_01.
