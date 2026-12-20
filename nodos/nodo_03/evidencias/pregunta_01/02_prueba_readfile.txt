@@ -1,0 +1,16 @@
+﻿Fecha: 19/12/2026 20:15:26
+=== Primeros tres bytes del CSV
+ef bb bf
+=== Pagina de codigos actual
+Pßgina de c¾digos activa: 850
+=== readFile con la configuracion normal
+Codificacion del entorno: CP850
+Primer caracter (codigo Unicode): [180]
+Cantidad de lineas: 401460
+codigo de salida: 0
+=== readFile con chcp 65001 (UTF-8)
+Codificacion del entorno: UTF-8
+Primer caracter (codigo Unicode): [65279]
+Cantidad de lineas: 401460
+codigo de salida: 0
+

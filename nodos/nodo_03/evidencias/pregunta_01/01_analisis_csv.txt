@@ -1,0 +1,23 @@
+﻿=== PREGUNTA 1.a: ANALISIS DEL CSV ===
+Archivo: a3.csv
+Periodo: 2021
+Tamano en bytes: 121013387
+Filas de datos: 401459
+Pacientes distintos: 39358
+Fecha minima: 2013-03-25 12:58:00
+Fecha maxima: 2021-12-31 12:17:00
+Atenciones dentro del periodo: 377129
+Atenciones fuera del periodo: 24330
+Porcentaje fuera del periodo: 6.06%
+
+ATENCIONES POR ANIO
+2013: 1
+2018: 2
+2019: 328
+2020: 23999
+2021: 377129
+
+COLUMNAS CONSTANTES
+PERIODO = 2021
+GRUPO_COBERTURA = ONCOLOGICAS
+FECHA_CORTE = 2026-12-11
