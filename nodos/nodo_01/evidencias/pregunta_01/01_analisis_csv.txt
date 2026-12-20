@@ -1,0 +1,21 @@
+=== PREGUNTA 1.a: ANALISIS DEL CSV ===
+Archivo: a1.csv
+Periodo: 2019
+Tamano en bytes: 45911663
+Filas de datos: 152602
+Pacientes distintos: 29190
+Fecha minima: 2018-01-02 07:02:00
+Fecha maxima: 2019-12-31 11:00:00
+Atenciones dentro del periodo: 142989
+Atenciones fuera del periodo: 9613
+Porcentaje fuera del periodo: 6.30%
+
+ATENCIONES POR ANIO
+2018: 9613
+2019: 142989
+
+COLUMNAS CONSTANTES
+PERIODO = 2019
+GRUPO_COBERTURA = ONCOLOGICAS
+TIPO_SEGURO = SIN DATO
+FECHA_CORTE = 2026-12-14

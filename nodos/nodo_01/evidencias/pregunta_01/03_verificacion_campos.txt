@@ -1,0 +1,16 @@
+=== PREGUNTA 1.c: VERIFICACION DE CAMPOS ===
+Archivo: a1.csv
+Separador: punto y coma (;)
+Campos de la cabecera: 20
+Total de filas de datos: 152602
+Filas con exactamente 20 campos: 152602
+Filas con cantidad incorrecta de campos: 0
+Filas que contienen comillas dobles: 3057
+
+DISTRIBUCION DE CAMPOS
+20 campos: 152602 filas
+
+COLUMNAS QUE CONTIENEN COMILLAS
+IPRESS: 3057 filas
+
+RESULTADO: Todas las filas tienen 20 campos.

@@ -20,7 +20,7 @@ Esta bitácora será consultada por los asistentes de IA para mantener la contin
 
 | Pregunta | Estado |
 |---|---|
-| 1. Datos y lectura | Pendiente |
+| 1. Datos y lectura | En progreso: nodo 01 completó 1.a, 1.b y 1.c |
 | 2. Cálculo manual | Pendiente |
 | 3. Minería local | Pendiente |
 | 4. Minería distribuida | Pendiente |
@@ -824,6 +824,21 @@ Timoteo confirmó en Access controls el grant general `src: ["*"]`, `dst: ["*"]`
 Por instrucción del coordinador, política y firewall permanecen sin cambios y la restricción específica se pospone hasta incorporar los cinco nodos. Conectividad entre computadoras, autenticación del sshd principal y lectura administrativa de configuración/firewall pendientes de integración; no quedan certificadas por el permiso de red o la prueba aislada.
 
 Actualizados configuracion.md y avance.md del nodo_01 y esta bitácora, preservando el historial. Fissal.hs intacto; sin commits, publicaciones, procesamiento de datasets ni desarrollo de preguntas. Cierre de la actividad local; sin nuevas acciones de configuración.
+
+
+### Registro 026 — 19/12/2026
+
+- Nodo responsable: nodo_01.
+- Actividad: preparación de datasets y pregunta 1.a, 1.b y 1.c.
+- Estado: completada.
+- Resultados: 152602 atenciones, 29190 pacientes distintos,
+  9613 atenciones fuera de 2019 y 20 campos en todas las filas.
+- Lectura UTF-8 correcta; ASCII produce error de decodificación.
+- Scripts reutilizables preparados en scripts/.
+- Evidencias TXT y PNG registradas en el avance del nodo 01.
+- Pendiente: pregunta 1.d y conectividad real del clúster.
+- Asistencia de IA: ChatGPT.
+
 
 ## Formato obligatorio para nuevos registros
 

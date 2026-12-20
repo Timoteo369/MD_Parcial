@@ -1,0 +1,21 @@
+=== PREGUNTA 1.b ===
+=== Configuracion regional ===
+LANG=es_PE.UTF-8
+LC_CTYPE="es_PE.UTF-8"
+=== Primeros tres bytes del CSV ===
+ ef bb bf
+=== readFile con configuracion normal ===
+Codificacion del entorno: UTF-8
+Primer caracter (codigo Unicode): [65279]
+Cantidad de lineas: 152603
+Codigo de salida: 0
+=== readFile con LC_ALL=C ===
+Codificacion del entorno: ASCII
+leer_string: datos/raw/a1.csv: hGetContents: invalid argument (cannot decode byte sequence starting from 239)
+HasCallStack backtrace:
+  collectBacktraces, called at libraries/ghc-internal/src/GHC/Internal/Exception.hs:169:13 in ghc-internal:GHC.Internal.Exception
+  toExceptionWithBacktrace, called at libraries/ghc-internal/src/GHC/Internal/Exception.hs:89:42 in ghc-internal:GHC.Internal.Exception
+  throw, called at libraries/ghc-internal/src/GHC/Internal/IO/Handle/Text.hs:442:35 in ghc-internal:GHC.Internal.IO.Handle.Text
+
+
+Codigo de salida: 1

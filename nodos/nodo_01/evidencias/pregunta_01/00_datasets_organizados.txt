@@ -1,0 +1,19 @@
+2026-12-19T19:24:18-05:00
+total 658M
+-rw-r--r-- 1 timoteo timoteo  44M dic 15 08:26 a1.csv
+-rw-r--r-- 1 timoteo timoteo 135M dic 15 08:38 a2.csv
+-rw-r--r-- 1 timoteo timoteo 116M dic 15 08:38 a3.csv
+-rw-r--r-- 1 timoteo timoteo 148M dic 15 08:36 a4.csv
+-rw-r--r-- 1 timoteo timoteo 191M dic 15 08:38 a5.csv
+-rw-r--r-- 1 timoteo timoteo  27M dic 19 13:20 datasets.rar
+ 45911663 datos/raw/a1.csv
+141341884 datos/raw/a2.csv
+121013387 datos/raw/a3.csv
+154221031 datos/raw/a4.csv
+199538465 datos/raw/a5.csv
+662026430 total
+datos/raw/a1.csv
+datos/raw/a2.csv
+datos/raw/a3.csv
+datos/raw/a4.csv
+datos/raw/a5.csv

@@ -952,3 +952,50 @@ Estado: en progreso, contenido de política aún no verificado. No se modifica e
 - Evidencia añadida: [21_politica_tailnet_declarada.txt](evidencias/software/21_politica_tailnet_declarada.txt). No se solicita otra captura de diagnóstico ni se altera la captura final existente.
 - Pendientes de integración: conectividad entre computadoras, autenticación del sshd principal del puerto 22, lectura administrativa de configuración/firewall y restricciones específicas autorizadas. El grant de red no sustituye ninguna de esas comprobaciones.
 - Actualizados configuracion.md, este avance y BITACORA.md (registro 025). Fissal.hs intacto; sin modificaciones de política o firewall, commits ni publicaciones. No se procesaron datasets ni se iniciaron preguntas del examen. Se detiene aquí la etapa local, conforme a la solicitud de Timoteo.
+
+## 19/12/2026 — Preparación de datos y pregunta 1.a, 1.b y 1.c
+
+Estado: completado.
+
+### Resultados
+
+- Cinco CSV extraídos y organizados como a1.csv a a5.csv.
+- Tamaño total de los CSV: 662026430 bytes.
+- Archivo asignado: a1.csv (2019).
+- Atenciones: 152602.
+- Pacientes distintos: 29190.
+- Fecha mínima: 2018-01-02 07:02:00.
+- Fecha máxima: 2019-12-31 11:00:00.
+- Atenciones fuera del periodo: 9613 (6.30%).
+- Columnas constantes: PERIODO, GRUPO_COBERTURA,
+  TIPO_SEGURO y FECHA_CORTE.
+- Codificación: UTF-8 con BOM.
+- readFile con UTF-8: 152603 líneas, ejecución correcta.
+- readFile con ASCII: error de decodificación del byte 239.
+- Las 152602 filas contienen exactamente 20 campos.
+- 3057 filas contienen comillas dobles en IPRESS.
+
+### Scripts generados
+
+- scripts/analizar_csv.py
+- scripts/prueba_readfile.hs
+- scripts/verificar_campos.py
+
+### Evidencias
+
+Carpeta: evidencias/pregunta_01/
+
+- 00_datasets_organizados.txt y .png
+- 01_analisis_csv.txt y .png
+- 02_prueba_readfile.txt y .png
+- 03_verificacion_campos.txt y .png
+
+Capturas confirmadas por el responsable del nodo.
+Los resultados coinciden con el análisis del nodo 05.
+
+### Siguiente actividad
+
+Publicar los avances, coordinar la conectividad real de los
+cinco nodos y revisar la implementación común de Fissal.hs.
+Pregunta 1.d pendiente.
+
