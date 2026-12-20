@@ -437,4 +437,30 @@ Ver registro 010.
 
 ### Siguiente actividad
 
-Intercambio de particiones p2 y fusión global, coordinados por el nodo_01.
+Ver registro 011.
+
+## Registro 011 — 20/12/2026 09:12 (UTC-05:00)
+
+- Actividad: copia del conteo del escenario A a la cuenta `fissal` para su recuperación por SCP desde el nodo_01.
+- Estado: completada; descarga por el coordinador pendiente.
+- Commit de referencia: `b4ed2f0`.
+
+### Resultados verificados
+
+- Solicitud del coordinador (paso 2): copiar `nodo_03.cnt` sin repetir el conteo.
+- Origen: `resultados\pregunta_04\escenario_A\nodo_03.cnt`. Destino: `C:\Users\fissal\MD_Parcial\resultados\nodo_03.cnt`
+  (carpeta existente; `resultados` creada si faltaba). Ejecutado como administrador.
+- SHA-256 de origen y destino: `A2A3FEF43B96E813C10C931AD190151F3D77AAA5AC03D109B2B4F85666DE0A3C`; idénticos.
+- Destino: 7 066 bytes; primera línea `N;39358`; permisos SYSTEM, Administradores y `fissal` con control total.
+- Ruta SCP para el coordinador: `fissal@100.71.234.16:MD_Parcial/resultados/nodo_03.cnt`.
+
+### Evidencias
+
+| Evidencia | Ruta | Estado |
+|---|---|---|
+| Copia y verificación | `evidencias/escenario_A/02_copia_cnt_fissal.txt` | Verificada |
+| Captura «Copia de nodo_03.cnt a la cuenta fissal» | `evidencias/escenario_A/02_copia_cnt_fissal.png` | Confirmada |
+
+### Siguiente actividad
+
+Transferencia SCP de `nodo_03.cnt` al nodo_01 y fusión global del escenario A (coordinador).
