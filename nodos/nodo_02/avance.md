@@ -80,3 +80,23 @@ Completar H1–H2 (apartado 1d) cuando el grupo coordine la edición de `Fissal.
 ### Siguiente actividad
 
 Coordinar con `nodo_01` y los demás integrantes la visibilidad de pares en Tailscale, pruebas SSH/SCP entre nodos y el apartado `1(d)` (`Fissal.hs`).
+
+## 19/12/2026, 21:11 (UTC-05:00) — Instalación y verificación de OpenSSH Server (`sshd`)
+
+- Estado: **completada** (`Tailscale` y `sshd` en `Running`, puerto TCP `22` en `Listen`, `127.0.0.1:22` verificado y `nodo-01` visible en Tailscale).
+
+### Resultados verificados
+
+- **OpenSSH Preview `10.4.0.0`** instalado vía `winget` (`Microsoft.OpenSSH.Preview`), tras no completarse el registro del servicio mediante `Add-WindowsCapability`.
+- **Servicios:** `Tailscale` (`Running`) y `sshd` (`Running`, inicio `Automatic`).
+- **Puerto `22`:** `Listen` en `::` y `0.0.0.0` (PID `22180`); `Test-NetConnection 127.0.0.1 -Port 22` -> `TcpTestSucceeded: True`.
+- **Usuario Windows local:** `desktop-5ae5ug5\user`.
+- **Pares en Tailscale:** `tesla369` (`100.70.28.76`, `Timoteo369@`, `linux`) ya visible junto a `desktop-5ae5ug5` (`100.89.203.74`).
+
+### Evidencias generadas
+
+- `nodos/nodo_02/evidencias/software/05_openssh_server.txt`
+
+### Siguiente actividad
+
+Coordinar con `nodo_01` la prueba de autenticación SSH/SCP entre equipos y el avance del apartado `1(d)` (`Fissal.hs`).

@@ -3,7 +3,7 @@
 Responsable: Richard Braulio Puma Condori. Trabajador, periodo 2020 (`a2.csv`).
 Actualización: 19/12/2026, 18:13 (UTC-05:00). Rama: `nodo-02`.
 Commit base de referencia: `a652f1f948213257cc6980481c2ea86e32303931`.
-Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`) y Tailscale configurados localmente**; conectividad con otros nodos (peers) y SSH/SCP entre equipos pendientes de coordinación grupal.
+Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`), Tailscale y OpenSSH Server (`sshd`) configurados localmente**; `nodo-01` visible en Tailscale (`tesla369`, `100.70.28.76`); prueba de autenticación SSH/SCP entre nodos pendiente de coordinación.
 
 ## Características verificadas
 
@@ -15,7 +15,7 @@ Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`) y Tailscale configurados l
 | Almacenamiento | WDC PC SN530 SDBPNPZ-512G-1006 (512 105 932 800 bytes) |
 | Espacio del proyecto (`C:\`) | 357 483 769 856 bytes totales; 130 843 365 376 bytes disponibles (~121,86 GiB) |
 | Git | `git version 2.52.0.windows.1` |
-| OpenSSH | `ssh.exe` y `scp.exe` presentes en `C:\WINDOWS\System32\OpenSSH\` |
+| OpenSSH | Cliente (`ssh.exe`, `scp.exe`) y servidor **`sshd`** (OpenSSH Preview `10.4.0.0`, `Running`, inicio automático, TCP/22 `Listen` en `0.0.0.0` y `::`, regla firewall `OpenSSH-Server-In-TCP` habilitada, `127.0.0.1:22` `TcpTestSucceeded: True`) |
 | Python | `python.exe` (Python 3.11) |
 | GHC / Cabal | GHC 9.10.3; cabal-install 3.16.1.0 (instalado vía GHCup en `C:\ghcup`) |
 | Dependencias | `base-4.20.2.0`; `bytestring-0.12.2.0`; `containers-0.7`; `deepseq-1.5.0.0`; `parallel-3.3.0.0` |
@@ -26,4 +26,5 @@ Estado: **hardware, Haskell (GHC 9.10.3 + `parallel`) y Tailscale configurados l
 - [Inspección inicial del entorno y Git](evidencias/software/01_inspeccion_entorno.txt)
 - [Verificación de GHC, Cabal y dependencias](evidencias/software/02_ghc_paquetes.txt)
 - [Instalación y estado de Tailscale](evidencias/software/04_conectividad.txt)
+- [Instalación y verificación de OpenSSH Server (sshd)](evidencias/software/05_openssh_server.txt)
 - [Inventario de hardware y sistema operativo](evidencias/hardware/01_hardware.txt)
