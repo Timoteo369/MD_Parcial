@@ -1,0 +1,10 @@
+== Tailscale
+1.106.6
+IP: 100.85.121.68
+100.85.121.68    nodo4                                       225421@              linux    -                            
+
+== SSH
+● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/lib/systemd/system/ssh.service; enabled; vendor preset: enabled)
+     Active: active (running) since Sat 2026-12-19 09:35:31 -05; 6h ago
+       Docs: man:sshd(8)

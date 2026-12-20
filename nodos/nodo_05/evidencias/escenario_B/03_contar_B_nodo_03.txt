@@ -1,0 +1,4 @@
+== nodo_03 contar (trozos recibidos)
+nodoB_03.cnt: 26123 canastas
+      60,134,128 bytes maximum residency (10 sample(s))
+  Total   time    0.566s  (  0.552s elapsed)

@@ -1,0 +1,17 @@
+== verificacion de particiones REALES, nodo_05 (intento 2) == 2026-12-20T06:16:53-05:00
+registros validos en a5.csv (20 campos y edad numerica): 661925
+p0: 40320906 bytes, 134129 registros, 12646 pacientes distintos
+p1: 39101112 bytes, 130300 registros, 12737 pacientes distintos
+p2: 39897602 bytes, 132767 registros, 12534 pacientes distintos
+p3: 40094634 bytes, 133238 registros, 12607 pacientes distintos
+p4: 39462055 bytes, 131491 registros, 12562 pacientes distintos
+suma de registros en las 5 partes: 661925  (debe ser 661925)
+suma de pacientes por parte      : 63086 (debe ser 63086)
+pacientes repetidos entre partes : 0 (debe ser 0)
+comparacion con la simulacion (misma funcion hash):
+  p0 identica a la simulacion
+  p1 identica a la simulacion
+  p2 identica a la simulacion
+  p3 identica a la simulacion
+  p4 identica a la simulacion
+(no se guardan identificadores de pacientes; archivos temporales borrados)

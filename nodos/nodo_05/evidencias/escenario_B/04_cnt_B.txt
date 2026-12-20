@@ -1,0 +1,5 @@
+-rw-r--r-- 1 spark spark 6722 Dec 19 17:23 recibido/nodo_01/nodoB_01.cnt
+-rw-r--r-- 1 spark spark 6798 Dec 19 17:23 recibido/nodo_02/nodoB_02.cnt
+-rw-r--r-- 1 spark spark 6714 Dec 19 17:23 recibido/nodo_03/nodoB_03.cnt
+-rw-r--r-- 1 spark spark 6738 Dec 19 17:23 recibido/nodo_04/nodoB_04.cnt
+-rw-r--r-- 1 spark spark 6766 Dec 19 17:23 recibido/nodo_05/nodoB_05.cnt

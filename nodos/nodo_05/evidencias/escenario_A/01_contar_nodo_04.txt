@@ -1,0 +1,4 @@
+== nodo_04 contar a4.csv
+nodo_04.cnt: 52600 canastas
+     116,044,560 bytes maximum residency (9 sample(s))
+  Total   time    0.745s  (  0.732s elapsed)

@@ -1,0 +1,7 @@
+== Procesador
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 260 w/ Radeon 780M Graphics
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+nproc: 16

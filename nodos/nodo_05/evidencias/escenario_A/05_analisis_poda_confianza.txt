@@ -1,0 +1,21 @@
+Nodos: 5  canastas totales: 226570  minsup: 0.01  umbral global: 2265.7
+
+Regla EDAD<18 -> G:LEUCEMIA
+  nodo_01.cnt: cuenta(X,Y)=722 cuenta(X)=978 confianza=0.7382
+  nodo_02.cnt: cuenta(X,Y)=1896 cuenta(X)=2298 confianza=0.8251
+  nodo_03.cnt: cuenta(X,Y)=1729 cuenta(X)=2090 confianza=0.8273
+  nodo_04.cnt: cuenta(X,Y)=1878 cuenta(X)=2348 confianza=0.7998
+  nodo_05.cnt: cuenta(X,Y)=2026 cuenta(X)=2602 confianza=0.7786
+  Promedio simple de confianzas = 0.7938
+  Confianza global = 8251/10316 = 0.7998
+
+Pares frecuentes globales: 198
+Pares que se PIERDEN si cada nodo poda con su propio soporte minimo: 8
+  S:CE_NOMED + SEXO:M: global=2811 (soporte 0.0124), tras poda local=2079 (soporte 0.0092)
+  G:COLON + S:QX_AMB: global=2704 (soporte 0.0119), tras poda local=1481 (soporte 0.0065)
+  G:ESTOMAGO + S:QX_AMB: global=2688 (soporte 0.0119), tras poda local=1894 (soporte 0.0084)
+  G:PROSTATA + S:EMERG: global=2558 (soporte 0.0113), tras poda local=1816 (soporte 0.0080)
+  EDAD<18 + REGIONES: global=2553 (soporte 0.0113), tras poda local=1625 (soporte 0.0072)
+  EDAD18-39 + S:QX_INTERN: global=2428 (soporte 0.0107), tras poda local=2160 (soporte 0.0095)
+  G:LINFOMA + S:QX_AMB: global=2424 (soporte 0.0107), tras poda local=1634 (soporte 0.0072)
+  G:PROSTATA + S:QX_AMB: global=2308 (soporte 0.0102), tras poda local=1564 (soporte 0.0069)

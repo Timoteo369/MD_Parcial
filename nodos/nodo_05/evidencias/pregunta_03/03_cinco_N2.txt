@@ -1,0 +1,7 @@
+== local 5 archivos, -N2
+     575,479,744 bytes maximum residency (20 sample(s))
+            1188 MiB total memory in use (0 MiB lost due to fragmentation)
+  MUT     time    3.494s  (  2.015s elapsed)
+  GC      time    1.523s  (  0.998s elapsed)
+  Total   time    5.074s  (  3.015s elapsed)
+  Alloc rate    3,306,487,744 bytes per MUT second

@@ -1,0 +1,10 @@
+== Dependencias (entorno de GHC)
+package-id containers-0.8.1-45f83fcb3619de67c7604325c5b99f4a4b144a801f06ccc03157ea1099ec4636
+package-id deepseq-1.5.0.0-c1f4
+package-id parallel-3.3.0.0-761bbc25fe2fca7777b6aa97511756de9a03f2f94cc7eea0ee77b66187071ec9
+package-id bytestring-0.12.2.0-bd49
+
+Loaded package environment from /home/spark/.ghc/x86_64-linux-9.10.3/environments/default
+[1 of 2] Compiling Main             ( Fissal.hs, Fissal.o )
+[2 of 2] Linking Fissal
+Fissal.hs compila correctamente

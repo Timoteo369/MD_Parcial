@@ -1,0 +1,4 @@
+== nodo_05 contar a5.csv
+nodo_05.cnt: 63086 canastas
+     126,318,176 bytes maximum residency (9 sample(s))
+  Total   time    1.037s  (  1.019s elapsed)

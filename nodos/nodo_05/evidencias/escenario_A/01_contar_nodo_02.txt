@@ -1,0 +1,4 @@
+== nodo_02 contar a2.csv
+nodo_02.cnt: 42336 canastas
+     118,884,400 bytes maximum residency (9 sample(s))
+  Total   time    0.686s  (  0.676s elapsed)

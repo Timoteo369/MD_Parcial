@@ -1,0 +1,13 @@
+== Locale de esta computadora
+LANG=C.UTF-8
+LANGUAGE=
+LC_CTYPE="C.UTF-8"
+== Primeros bytes del archivo
+ ef bb bf
+== readFile (String), locale actual
+661926
+         115,400 bytes maximum residency (2 sample(s))
+  Total   time    2.197s  (  2.219s elapsed)
+== readFile con LC_ALL=C
+LeerString: /home/spark/MD_Parcial/datos/raw/a5.csv: hGetContents: invalid argument (cannot decode byte sequence starting from 239)
+HasCallStack backtrace:

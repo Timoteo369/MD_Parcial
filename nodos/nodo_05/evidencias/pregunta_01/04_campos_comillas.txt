@@ -1,0 +1,7 @@
+== Verificación de campos en a5.csv
+  20 campos: 661926 filas
+Filas que contienen comillas dobles: 10601
+Ejemplos (columna IPRESS):
+HOSPITAL NACIONAL CAYETANO HEREDIA
+HOSPITAL NACIONAL CAYETANO HEREDIA
+HOSPITAL NACIONAL CAYETANO HEREDIA

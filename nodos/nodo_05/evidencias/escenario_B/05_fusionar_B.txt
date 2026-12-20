@@ -1,0 +1,4 @@
+== fusionar B
+Canastas: 130973   items distintos: 24   reglas: 190
+         183,976 bytes maximum residency (2 sample(s))
+  Total   time    0.006s  (  0.005s elapsed)

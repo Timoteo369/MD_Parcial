@@ -1,0 +1,6 @@
+nodo_01 recibe: 130936486 bytes
+nodo_02 recibe: 131496996 bytes
+nodo_03 recibe: 131852493 bytes
+nodo_04 recibe: 133117262 bytes
+nodo_05 recibe: 132420292 bytes
+TOTAL transferido: 659823529 bytes

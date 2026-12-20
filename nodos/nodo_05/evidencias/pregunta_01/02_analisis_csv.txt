@@ -1,0 +1,12 @@
+== Análisis de a5.csv (periodo 2023)
+Filas de datos (sin encabezado): 661925
+Pacientes distintos: 63086
+Fecha mínima de atención: 2022-07-20
+Fecha máxima de atención: 2023-12-28
+Atenciones por año de la fecha de atención:
+  45306 2022
+ 616619 2023
+Columnas con el mismo valor en todas las filas:
+  PERIODO = 2023
+  GRUPO_COBERTURA = ONCOLOGICAS
+  FECHA_CORTE = 2026-12-10
