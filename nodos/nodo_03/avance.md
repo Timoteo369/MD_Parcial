@@ -159,7 +159,7 @@ página de códigos 850 y con `chcp 65001`. Python 3.12.0.
 ### Incidencias
 
 - Tailscale instalado, pero la sesión quedó en la tailnet `unsaac.edu.pe` («Needs admin approval")
-    en lugar de `timoteo369.github`. Resuelto en el registro 005.
+  en lugar de `timoteo369.github`. Resuelto en el registro 005.
 
 ### Siguiente actividad
 
@@ -253,6 +253,7 @@ Ver registro 006.
 | Ping, intento 2 | `evidencias/software/06_tailscale_ping_02.txt` | Verificada |
 | Captura «sshd activo con acceso restringido al nodo_01» (2 partes) | `evidencias/software/10_configuracion_sshd_firewall_01.png`, `10_configuracion_sshd_firewall_02.png` | Confirmada |
 | Captura «Conectividad Tailscale con el nodo_01» | `evidencias/software/06_tailscale_ping.png` | Confirmada |
+
 ### Incidencias
 
 - Los primeros paquetes usaron el relé DERP de Miami antes de establecer conexión directa;
@@ -262,6 +263,7 @@ Ver registro 006.
 
 ### Siguiente actividad
 
+Ver registro 007.
 
 ## Registro 007 — 19/12/2026 22:48 (UTC-05:00)
 
